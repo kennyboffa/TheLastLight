@@ -1,0 +1,53 @@
+Name,Category,Asset,Priority,Status
+A001,Character,Parent (father + mother variant),P1,To do
+A002,Character,Lily,P1,To do
+A003,Character,Survivor A (plaid/camo),P1,To do
+A004,Character,Survivor B (blonde/jeans),P1,To do
+A005,Character,Survivor variants x4 (generated outfits),P2,To do
+A006,Character,Rex the dog,P2,To do
+A007,Character,Brother Aldo,P1,To do
+A008,Character,Vera,P1,To do
+A009,Character,Wandering trader,P2,To do
+A010,Enemy,Raider,P1,To do
+A011,Enemy,Armed raider,P1,To do
+A012,Enemy,Survivor bandit,P1,To do
+A013,Enemy,Singularity cultist,P1,To do
+A014,Enemy,Raider chief (boss),P2,To do
+A015,Enemy,Scout drone,P1,To do
+A016,Enemy,Hunter drone,P2,To do
+A017,Enemy,Patrol robot,P1,To do
+A018,Enemy,Heavy patrol unit (boss),P2,To do
+A019,Enemy,Feral wolf,P1,To do
+A020,Enemy,Wild dog,P1,To do
+A021,Animation,"Locomotion set: idle-breathe, walk, sneak, run, turn",P1,To do
+A022,Animation,"Search low/high, pick up, doors, stairs, ladder",P1,To do
+A023,Animation,"Melee x4 classes, pistol/shotgun/rifle, reload, hit, death, faint",P1,To do
+A024,Animation,"Takedown pairs x3 (blade, blunt, unarmed)",P1,To do
+A025,Animation,"Shelter: sleep, eat, cook, craft, sweep, garden, play, sit, draw",P1,To do
+A026,Animation,"Lily set incl. sick, scared, hug",P1,To do
+A027,Environment,Kit: Forest,P1,To do
+A028,Environment,"Kit: Rural (church, rectory, houses, shed)",P1,To do
+A029,Environment,Kit: Suburb,P1,To do
+A030,Environment,"Kit: Urban (blocks, mall, pharmacy, police, rooftop)",P1,To do
+A031,Environment,Kit: Medical,P2,To do
+A032,Environment,Kit: Industrial,P2,To do
+A033,Environment,Kit: Military bunker,P2,To do
+A034,Environment,"Shelter bunker + surface (hatch, rain catcher, garden)",P1,To do
+A035,Environment,"Interior room sets (kitchen, bathroom, bedroom, office, ward, crypt, ...)",P1,To do
+A036,Environment,Skyline/background layers per setting,P1,To do
+A037,Prop,"Containers x11 (crate, box, chest, locker, cabinet, shelf, bookshelf, bag, barrel, tent, body)",P1,To do
+A038,Prop,Shelter furniture per room x3 levels,P1,To do
+A039,Prop,"Set dressing: barrels w/ fire, car wrecks, debris, bones, trash, paper",P1,To do
+A040,Prop,"Weapons x10 (knife, pipe, bat, crowbar, machete, axe, spear, pistol, shotgun, rifle)",P1,To do
+A041,Prop,"Item world meshes (food, water, meds, materials, notes)",P2,To do
+A042,UI,Item icons x97,P1,To do
+A043,UI,"Fonts, panels, stat icons, input glyphs",P1,To do
+A044,UI,World map (paper) art,P1,To do
+A045,UI,"Portraits: parent, Lily, survivors, traders",P2,To do
+A046,VFX,"Rain, storm/lightning, fire/embers/smoke, dust motes, paper",P1,To do
+A047,VFX,"Blood, sparks, muzzle flash, tracers",P1,To do
+A048,VFX,"Flies, broom dust, stink, garden growth",P2,To do
+A049,Audio,"Music: Hearth, Ashes (day/night), Static, title, stingers",P1,To do
+A050,Audio,SFX set (see Audio doc §2),P1,To do
+A051,Audio,Ambience beds per setting + shelter,P1,To do
+A052,Audio,"VO: Lily (20 scenes + barks), Aldo, Vera",P1,To do

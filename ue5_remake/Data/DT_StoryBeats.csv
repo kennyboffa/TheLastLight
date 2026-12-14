@@ -1,0 +1,104 @@
+Name,Title,Body,Choices
+story_opening,Day One,"Three weeks since the AI sealed the district. I don't know how many people made it out. I stopped counting the sirens after the first week.
+
+Lily is asleep below. She trusts me completely — she always has — and some nights that's the most terrifying thing in the world.
+
+We have food for a few days. After that, I'll have to go up.
+
+I found this bunker months ago and told nobody. I still don't know if that was right.
+
+One day at a time.",
+story_first_out,First Time Out,"I left Lily at the hatch. Told her two hours, maybe three. She nodded like she understood — which was somehow worse.
+
+She's been underground long enough that the idea of me going up fills her with a dread she tries not to show. She's getting better at hiding it. I'm not sure that's a good thing.
+
+I moved fast. Kept low. The streets felt different. Emptier, or maybe I was just more afraid.
+
+I need to be better at this. I don't have the option of learning slowly.",
+story_first_room,Something New,"It's finished. My hands are wrecked and it took longer than it should have, but it's built.
+
+Lily walked through it twice, running her fingers along the new walls. Then she turned to me and said: ""It's starting to feel like somewhere real.""
+
+I hadn't thought of it that way. We've been surviving. But maybe that's the difference — between surviving in a place and actually living in one.
+
+We're still a long way from safe. But tonight it felt, just for a moment, like we might get there.",
+story_wounded,She Saw,"I tried to clean up before she noticed. I didn't manage it.
+
+Lily saw the blood the moment I came through the hatch. She didn't scream or ask what happened. She just went and got the cloth and held the bandage steady while I worked, her hands completely still.
+
+That stillness is what stays with me. She already knew not to ask.
+
+She slept in the room with me last night without saying a word about why. Just stayed close.
+
+She's carrying this kind of quiet that children shouldn't have to carry.",
+story_late_return,She Waited,"I came through the hatch at first light and she was sitting at the bottom of the ladder, knees pulled to her chest, watching the door.
+
+The moment she saw me — just alive, just me — something in her face that had been held in all night finally broke. Not the careful quiet kind of crying. The kind that had been building for hours.
+
+I sat down on the floor and held her until it stopped. It took a long time. Neither of us spoke.
+
+I can't do that to her again. Whatever it costs, I come home before dark.",
+story_suspicion,Something Has Changed,"Lily asked me last night why the drone routes have shifted. She'd been tracking them — sketched the patterns in the margins of her notebook.
+
+I told her it was probably routine recalibration. She looked at me the way she does when she knows I'm softening the truth, and then went back to her book without another word.
+
+I double-checked every seal, every sound source. I haven't been careless. But something has changed out there. The patterns are tighter. More deliberate.
+
+We need to be quieter. We need to be invisible. We cannot afford to be noticed.",
+story_children,Are There Others?,"While I was sorting supplies, Lily asked without looking up: ""Do you think there are other children? Hiding somewhere, like us?""
+
+I didn't answer right away. She filled the silence herself.
+
+""I know the honest answer,"" she said quietly. ""I'm not little anymore. I just... think about them sometimes. Hope they found somewhere safe."" She paused. ""Is that stupid?""
+
+I told her it wasn't. I told her hope is one of the few things that costs nothing.
+
+She smiled at that. Small, but real.
+
+I hope she never stops.",
+story_week_one,Seven Days,"Seven days. I didn't let myself think past today until after Lily fell asleep.
+
+Seven days of keeping her fed, keeping her warm, keeping her steady when the drones passed close. Seven days of going up and coming back.
+
+It's more than I expected when we started. I'm not sure that's something to be proud of, but it's something.
+
+I don't know what the end looks like. I'm not sure I'm allowed to think about that yet. But one week is real.
+
+We're still here.",
+story_lily_sick,Something Wrong,"It started as a low fever. Lily said it was nothing. She always says it's nothing.
+
+But it didn't break. Three days in and she's still warm to the touch, sleeping more than usual, moving more slowly. She tries to hide it — stacks cans with quiet precision, smiles when she catches me looking.
+
+The regular medicine helps. Painkillers bring the fever down for a few hours, antibiotics slow whatever this is. But it keeps coming back.
+
+Whatever she has, it's not a simple infection. Something specific, something resistant. The medicine manages it but doesn't end it.
+
+I've been avoiding the hospital. Deep in AI territory. Difficult, dangerous. But there are things in a hospital that can't be found anywhere else.
+
+She needs something stronger. I need to go.",
+story_lily_cured,The Fever Breaks,"By morning, the fever was gone.
+
+Not reduced — gone. Her forehead cool to the touch for the first time in weeks. She woke up before me and was already sorting the food stores when I opened my eyes. I watched her from across the room for a moment before she noticed.
+
+""What?"" she said.
+
+""Nothing,"" I said. ""You look better.""
+
+She considered this. ""I feel better."" Then, because she is who she is: ""The antiviral worked. I knew it would.""
+
+She didn't say thank you. She didn't have to. She just went back to sorting the cans with her small precise hands, and I sat there in the quiet and let myself, for once, believe things might be okay.
+
+She started humming again around noon. Something without a name. Something that was hers.",
+story_lily_worsening,Still Sick,"Five days now. Lily doesn't hum anymore while she works.
+
+She still talks, still asks questions, still watches me carefully with those eyes that have always seen too much. But the humming stopped. I didn't notice when. I noticed its absence.
+
+The medicine keeps her stable. Without it she'd be much worse — I can see that in the hours when the fever spikes before the next dose. But stable isn't better. Stable is just... not worse.
+
+She asked me last night if I was scared. I said no.
+
+She looked at me for a long moment. ""You're lying,"" she said softly. ""But it's okay. I know you're trying.""
+
+She fell asleep holding my hand. Her palm was warm.
+
+The hospital. I need to go to the hospital.",

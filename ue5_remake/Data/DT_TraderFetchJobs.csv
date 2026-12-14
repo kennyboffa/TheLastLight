@@ -1,0 +1,13 @@
+Name,Trader,Item,MinQty,MaxQty
+church_cloth,church,cloth,6,10
+church_bandage,church,bandage,3,5
+church_wood,church,wood,6,10
+church_canned_beans,church,canned_beans,3,4
+church_water_bottle,church,water_bottle,3,5
+church_rope,church,rope,1,2
+city_electronics,city,electronics,3,5
+city_batteries,city,batteries,4,6
+city_chemicals,city,chemicals,3,5
+city_metal,city,metal,6,10
+city_pistol_ammo,city,pistol_ammo,10,16
+city_tools,city,tools,1,1

@@ -1,0 +1,4 @@
+Name,DisplayName,GrowDays,OutputItem,YieldMin,YieldMax,FlowerColor
+seeds_potato,Potatoes,5,potato,3,5,#e8e4d0
+seeds_beans,Beans,4,green_beans,3,4,#7ab050
+seeds_herbs,Herbs,3,herbs,2,3,#a088c8

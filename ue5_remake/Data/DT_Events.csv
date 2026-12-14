@@ -1,0 +1,38 @@
+Name,Title,Body,Settings,ChoiceCount
+ev_stranger_help,A Stranger,"You hear a sound behind a collapsed wall. A figure — thin, barely standing — raises their hands. ""Please,"" they whisper, ""I haven't eaten in days.""","(Rural,Urban,Industrial)",6
+ev_drone_patrol,Drone Patrol,"A low mechanical hum. You freeze. Above the ruins, a small surveillance drone sweeps its sensors across the street.","(Rural,Urban,Industrial)",3
+ev_find_dog,A Dog,"Huddled beneath a rusted car, a thin dog looks up at you with exhausted eyes. Its tail flicks once, weakly. It's alive. Barely.",(),3
+ev_injured_child,The Child,"Lily bumped her arm badly on a shelf corner. She's crying quietly, trying not to make noise. There's a small cut and bruising.",(),2
+ev_ai_broadcast,System Broadcast,"A distant crackling speaker — once used for emergency alerts — comes to life. A flat synthetic voice says: ""Biological units detected in sector seven. Please remain calm. Compliance ensures minimal suffering.""",(),2
+ev_trader,A Trader,"A hunched figure behind a makeshift cart eyes you cautiously. ""I trade,"" they say simply. Their voice is flat with exhaustion. They have supplies. So might you.","(Wild,Rural,Urban,Industrial)",7
+ev_memories,A Photograph,"Among the debris, a framed photograph. A family — mother, father, two children — smiling on a beach. The glass is cracked but the image is intact.","(Rural,Urban)",2
+ev_supply_cache,Hidden Cache,"Scratched into the wall: a small arrow. Following it, you find a loose brick. Behind it — a canvas bag, old but sealed.","(Rural,Urban,Industrial)",2
+ev_lily_nightmare,Lily's Nightmare,"A small voice wakes you in the dark. Lily is sitting up, shaking. ""They were coming,"" she whispers. ""Metal shapes. Looking for us.""",(),2
+ev_survivor_leaves,Goodbye,"One of your shelter-mates stands at the entrance, pack on their back. ""I'm sorry,"" they say quietly. ""I can't stay down here anymore. I'll lose my mind.""",(),2
+ev_food_spoiled,Spoiled Food,"Opening one of the supply boxes, the smell hits you first. Several cans have rusted through. A week of food, gone.",(),2
+ev_rats_food,Rats in the Storage,You find chewed-through packaging and rat droppings scattered among the food supplies. Something got in overnight.,(),3
+ev_water_filter_break,Filter Failure,"The water filter has stopped working. A grinding noise, then silence. Without it, your water supply becomes unreliable.",(),2
+ev_generator_fuel,Generator Fuel Low,A warning light on the generator panel. Fuel reserves are almost empty. The lights will go out soon.,(),3
+ev_shelter_noise,Something Above,A heavy scraping sound from directly above. Then footsteps. Someone — or something — is on the surface right over the shelter.,(),4
+ev_survivor_sick,Fever,"One of your shelter companions is burning up. They're shivering, barely conscious. ""Just tired,"" they keep saying. It's more than tired.",(),2
+ev_snare,A Snare,"A wire snare strung between two roots, half hidden in the bracken. Something is caught in it: a rabbit, still warm. Someone set this, and recently.",(Wild),3
+ev_hunters_hide,Hunter's Hide,"Branches lashed into a low hide against a fallen trunk. Inside: a bedroll gone green with mould, an empty bottle, and a tin box tucked under the log.",(Wild),3
+ev_wolf_tracks,Tracks,"Paw prints in the mud, big ones, several sets. They are fresh, filling slowly with water. Somewhere ahead a branch cracks.",(Wild),3
+ev_ambush,Ambush,"Two figures step out from behind rubble ahead of you, blocking the path. One raises a rusted pipe. ""Drop the pack,"" the other says flatly.","(Rural,Urban,Industrial)",4
+ev_wounded_stranger,Bleeding Out,"A trail of blood leads to an alcove. Inside, a person is pressing a torn shirt against a deep wound in their side. They look up at you — eyes desperate, not threatening.","(Urban,Industrial)",4
+ev_radio_signal,Signal,"Your scavenged radio crackles to life — a repeating tone, then a voice. ""Survivors at the old mill, grid nine. We have food, water, and a doctor. Come before—"" Static. Then nothing.","(Wild,Rural,Urban,Industrial)",4
+ev_locked_medicine,Locked Cabinet,"A metal cabinet, padlocked, with a red cross sticker on the front. It's been here a long time — whatever's inside is still sealed.","(Rural,Urban,Industrial)",3
+ev_childs_bedroom,A Child's Room,"A small bedroom, untouched since the evacuation. Drawings on the wall — crayon suns and stick families. A stuffed bear on the pillow. Dust on everything.","(Rural,Urban)",3
+ev_deactivated_robot,Dormant Unit,"A patrol robot sits inert in the middle of a corridor, slumped against the wall like a tired guard. Its optical sensors are dark. Scorch marks on its chassis.","(Urban,Industrial)",4
+ev_old_message,A Last Note,"Pinned to a door with a kitchen knife: a handwritten note. ""If you're reading this we didn't make it. Food is in the basement pantry. Lock was never fixed. Be kind to each other."" It's signed: ""The Hartley Family.""","(Rural,Urban)",2
+ev_small_fire,Fire,A candle left burning has ignited a shelf of old papers. Small flames lick toward the wooden frame. You have seconds before it spreads.,(),3
+ev_found_blueprints,Building Plans,"A rolled tube wedged behind a fallen shelf. Inside: architectural blueprints, hand-annotated. Someone was planning structural reinforcements for exactly the kind of underground shelter you're in.","(Urban,Industrial)",2
+ev_escape_ready,Time to Leave,"Lily is better. Actually, genuinely better — colour back in her face, the fever gone. This morning she was humming again. You didn't say anything. You just listened.
+
+She catches you watching her and says, quietly: ""Now?""
+
+You know what she means. There's a place north of the old rail yards. People call it the Hollow. A settlement — two hundred survivors, they say. Trade, medicine, real security. No AI presence that far out. You've heard it from enough different mouths to believe at least the shape of it.
+
+It might not still be there. Nothing is guaranteed. But Lily is better, the suspicion keeps climbing, and staying underground forever was never the plan.
+
+The only way to know is to go.",(),2

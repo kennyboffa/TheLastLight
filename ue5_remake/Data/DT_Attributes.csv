@@ -1,0 +1,6 @@
+Name,DisplayName,Effects
+strength,Strength,"Carry weight, melee damage"
+agility,Agility,"Walk speed, who acts first, dodge, flee, lockpicking"
+perception,Perception,"Aim (guns most), spotting hidden items and enemies, lockpicking"
+intelligence,Intelligence,"Faster searching, crafting and building; more XP; extra skill pts (6+)"
+charisma,Charisma,"Talking enemies down, haggling, trade prices; others lose heart slower"

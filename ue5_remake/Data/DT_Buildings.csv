@@ -1,0 +1,32 @@
+Name,Location,Zone,Label,RelX,Floors,Theme,FloorPlan,LootQuality,EnemyChancePct,BossChancePct,bIsTent,bRequired
+forest_deep_AbandonedTent,forest,deep,Abandoned Tent,200,1,tent,,light,5,0,True,False
+forest_cabin_ForestCabin,forest,cabin,Forest Cabin,220,1,cabin,,cabin,20,0,False,False
+village_square_OldShop,village,square,Old Shop,150,2,house,shop,home,25,0,False,False
+village_square_VillageHall,village,square,Village Hall,380,2,office,hall,medium,30,0,False,False
+village_homes_HouseA,village,homes,House A,120,2,house,,home,22,0,False,False
+village_homes_HouseB,village,homes,House B,400,2,house,,home,22,0,False,False
+village_church2_Church,village,church2,Church,160,1,church,,home,15,0,False,False
+factory_floor1_FactoryBlockA,factory,floor1,Factory Block A,200,3,factory,,heavy,45,0,False,False
+factory_stores_StorageHall,factory,stores,Storage Hall,150,1,factory,,factory,30,0,False,False
+factory_control_ControlRoom,factory,control,Control Room,180,2,office,,rare,55,0,False,False
+mall_main_DepartmentStore,mall,main,Department Store,250,3,mall,,mall,28,0,False,False
+mall_food_Vera'sExchange,mall,food,Vera's Exchange,180,1,mall,shop,mall,0,0,False,True
+mall_back_StaffArea,mall,back,Staff Area,150,1,office,,medium,25,0,False,False
+hospital_wards_WardBlock,hospital,wards,Ward Block,180,3,hospital,,medical,42,0,False,False
+hospital_lab_LabBlock,hospital,lab,Lab Block,160,2,hospital,,rare,55,0,False,False
+pharmacy_frontage_PharmacyA,pharmacy,frontage,Pharmacy A,120,1,pharmacy,,pharma,18,0,False,False
+pharmacy_frontage_MedicalClinic,pharmacy,frontage,Medical Clinic,320,2,hospital,,medical,22,0,False,False
+pharmacy_stockroom_StorageDepot,pharmacy,stockroom,Storage Depot,160,1,pharmacy,,pharma_rare,25,0,False,False
+suburb_homes1_HouseNo.4,suburb,homes1,House No.4,100,2,house,,home,18,0,False,False
+suburb_homes1_HouseNo.7,suburb,homes1,House No.7,420,2,house,,home,14,0,False,False
+suburb_school_SchoolBuilding,suburb,school,School Building,220,2,office,school,medium,25,0,False,False
+police_lobby_StationBlock,police,lobby,Station Block,150,3,office,police,police,32,0,False,False
+police_armory_WeaponsLocker,police,armory,Weapons Locker,160,1,office,police,rare,55,12,False,False
+church_yard_TheRectory,church,yard,The Rectory,150,1,house,house,home,0,0,False,True
+church_hall_ChurchHall,church,hall,Church Hall,180,2,church,,home,10,0,False,False
+church_garden_ToolShed,church,garden,Tool Shed,120,1,cabin,shed,cabin,10,0,False,False
+church_graves_OldStorehouse,church,graves,Old Storehouse,140,1,house,storage,crypt,18,8,False,False
+bunker_command_CommandBlock,bunker,command,Command Block,180,2,factory,bunker,heavy,50,0,False,False
+bunker_vault_Vault,bunker,vault,Vault,140,1,office,bunker,rare,65,20,False,False
+bunker_power_ServerCore,bunker,power,Server Core,150,2,factory,bunker,factory,60,15,False,False
+rooftop_green_Greenhouse,rooftop,green,Greenhouse,170,1,tent,shed,light,5,0,False,False

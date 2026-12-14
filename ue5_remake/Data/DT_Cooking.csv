@@ -1,0 +1,5 @@
+Name,InputItem,OutputItem
+cook_raw_meat,raw_meat,cooked_meat
+cook_canned_soup,canned_soup,heated_soup
+cook_canned_beans,canned_beans,heated_beans
+cook_potato,potato,baked_potato

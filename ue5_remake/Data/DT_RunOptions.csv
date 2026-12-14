@@ -1,0 +1,3 @@
+Name,DisplayName,Description
+ironMan,Iron Man,"One life. When you die the game is over for good: this profile's morning autosave and saved game are erased, so you can't retry the day or load an older save. Every choice sticks."
+plotArmor,Plot Armor,"A story-first safety net. Companions who drop to 0 HP in a fight faint instead of dying and get back up with 5 HP afterwards. You faint too instead of dying, as long as a companion is still standing, and come round with 5 HP if they win. Bleeding can't take anyone below 5 HP. Without Plot Armor, companions who fall in combat are dead and gone, and bleeding can kill you."

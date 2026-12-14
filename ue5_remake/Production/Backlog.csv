@@ -1,0 +1,51 @@
+Name,Epic,Area,Story,Priority,Size
+S001,EP01,Pre-production,Lock visual target (2.5D 3D vs HD-2D sprites) with style frames,P1,M
+S002,EP01,Pre-production,"Camera & lane prototype (explore, interior, shelter cutaway)",P1,M
+S003,EP01,Pre-production,Import DataTables + row structs; data validator,P1,S
+S004,EP02,Time & needs,"UTLLTimeSubsystem: clock, time scale, day end, night factor",P1,S
+S005,EP02,Time & needs,Needs ticking for parent/Lily/survivors/dog (Spec §2) as GAS effects,P1,M
+S006,EP02,Time & needs,"Day transition, overnight update, nightfall outside",P1,S
+S007,EP02,Time & needs,Pacing re-tune: 1 s = 1 game min exploring,P1,S
+S008,EP03,Exploration,"Location loading, zones, seeded layout + persistence",P1,L
+S009,EP03,Exploration,"Buildings: floors, rooms, furniture, stairs, doors",P1,L
+S010,EP03,Exploration,"Containers, searching, locks, crowbar, loot rolling with find chance",P1,M
+S011,EP03,Exploration,"Random events: eligibility, cap, dialogue runner",P1,M
+S012,EP03,Exploration,"Companion AI (follow, search, call-outs)",P2,M
+S013,EP03,Exploration,Hunting,P3,S
+S014,EP04,Stealth,Awareness component (Spec §6) + vision cones + ?/! UI,P1,M
+S015,EP04,Stealth,Patrol/investigate StateTree; noise subsystem,P1,M
+S016,EP04,Stealth,"Takedowns (paired anims), opening shot",P1,M
+S017,EP04,Stealth,Light-based detection,P1,M
+S018,EP04,Stealth,"Cover/hiding spots, distractions",P2,M
+S019,EP05,Combat,"Turn manager, tiles, AP, initiative/ambush/surprise",P1,L
+S020,EP05,Combat,"Abilities: attack, move, reload, item, flee, talk; exec calcs per Spec §7",P1,L
+S021,EP05,Combat,"Armor, bleeding, infection, wounds, durability",P1,M
+S022,EP05,Combat,Enemy turn AI + intent display; path/AP preview,P1,M
+S023,EP05,Combat,Plot Armor / Iron Man rules,P1,S
+S024,EP05,Combat,"Cover, morale/surrender, called shots",P2,M
+S025,EP06,Shelter,"Cutaway shelter, rooms build/upgrade states",P1,L
+S026,EP06,Shelter,"Smart Object tasks: sleep, eat, cook, craft, build, play",P1,M
+S027,EP06,Shelter,"Chores: filth, cleaning route, toilet bucket",P1,M
+S028,EP06,Shelter,Garden,P2,M
+S029,EP06,Shelter,"Raids, survivor missions",P1,M
+S030,EP06,Shelter,Status tags (world-space widgets),P1,S
+S031,EP06,Shelter,"Power & warmth, water quality",P2,M
+S032,EP07,Character,Attributes/skills/traits/levels per Spec §3-4,P1,M
+S033,EP07,Character,"Equipment doll, inventory, carry weight",P1,M
+S034,EP07,Character,Perks,P2,M
+S035,EP08,World,"World map with fog, travel, bicycle, leave-area choices",P1,M
+S036,EP08,World,"Weather: rain, storms, lightning; rain catcher",P1,M
+S037,EP09,Traders,"Barter screen, markup, haggling, restock",P1,M
+S038,EP09,Traders,"Jobs (fetch/clear/courier), trust, premium stock",P1,M
+S039,EP09,Traders,Attackable traders,P2,S
+S040,EP10,Narrative,"Story beats, Lily dialogues, ending sequence",P1,L
+S041,EP10,Narrative,"Voice-over (Lily, traders)",P1,M
+S042,EP10,Narrative,"Alternative endings, survivor stories",P2,L
+S043,EP11,UI,"CommonUI shell: title, profiles, settings, pause",P1,M
+S044,EP11,UI,Character creation (5 steps),P1,M
+S045,EP11,UI,"Shelter/explore/combat HUDs, loot, trade, dialogue, journal",P1,L
+S046,EP11,UI,"Accessibility pass, controller glyphs, rebinding",P1,M
+S047,EP12,Audio,MetaSounds port of Hearth/Ashes/Static + music director,P1,M
+S048,EP12,Audio,"SFX set, ambience beds, mix",P1,L
+S049,EP13,Save,"Save game, profiles, morning autosave, retry, Iron Man erase",P1,M
+S050,EP14,Tech,Automated formula tests vs web game; perf budgets; Steam Deck,P1,M

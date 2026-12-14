@@ -1,0 +1,13 @@
+Name,DisplayName,OutputItem,OutputQty,Cost,bNeedsWorkshop,bNeedsTools,bNeedsBlueprint,RequiresUpgrade,CraftHours,Special,Description
+r_bandage,Bandage,bandage,2,"((cloth,3))",False,False,False,,0.25,,Tear cloth into bandages. Stops bleeding.
+r_torch,Torch,matches,3,"((wood,2),(cloth,1))",False,False,False,,0.25,,Improvised torch / matches. Provides light.
+r_repair,Repair Weapon,tools,0,"((metal,2))",True,True,False,,0.5,repairWeapon,Restore your equipped melee weapon to full durability.
+r_raincatcher,Rain Catcher,water_bottle,0,"((metal,4),(cloth,3),(rope,1))",False,False,False,,2,raincatcher,"A roofing sheet hidden in the rubble above, draining down a buried conduit into a jug. Drones see junk. Collects water whenever it rains."
+r_bike,Bicycle,bicycle,0,"((bike_wheels,1),(bike_frame,1),(bike_chain,1),(bike_handlebars,1),(screws_nuts,6))",False,False,False,,2,bike,Bolt the scavenged parts together. Halves travel time on the map.
+r_spear,Spear,spear,1,"((wood,3),(metal,2))",False,False,False,,0.75,,A wooden shaft with a sharpened metal tip. Good reach.
+r_sbackpack,Small Backpack,small_backpack,1,"((cloth,9),(rope,3))",True,False,True,,1.5,,Sew a small carrying pack. Adds carry weight.
+r_backpack,Backpack,backpack,1,"((cloth,15),(rope,6),(metal,3))",True,False,True,,2,,Standard backpack. Significantly increases carry capacity.
+r_pipe_wpn,Metal Pipe,pipe,1,"((metal,5))",True,False,True,,1,,Shape scrap into a heavy pipe weapon.
+r_crowbar,Crowbar,crowbar,1,"((metal,8))",True,True,True,,1.5,,Forge a crowbar. Opens doors and crates. Good melee weapon.
+r_purify,Purify Water,purified_water,2,"((dirty_water,3),(chemicals,1))",False,False,False,water_filter,0.5,,Filter dirty water into clean drinking water. Requires water filter.
+r_medkit,First Aid Kit,medkit,1,"((bandage,6),(chemicals,4),(cloth,3))",True,False,True,,1,,Assemble a comprehensive first aid kit. High healing value.

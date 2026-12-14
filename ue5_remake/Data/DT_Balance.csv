@@ -1,0 +1,66 @@
+Name,Value,Notes
+W,736,web CFG
+H,414,web CFG
+MINS_PER_REAL_SEC,4,web CFG
+DAY_START,360,web CFG
+DAY_END,1380,web CFG
+HUNGER_PER_HOUR,3.5,web CFG
+THIRST_PER_HOUR,5,web CFG
+TIRE_IDLE_PER_HOUR,1.5,web CFG
+TIRE_ACTIVE_PER_HOUR,6,web CFG
+TIRE_SLEEP_PER_HOUR,-10,web CFG
+DEPR_CHILD_ALONE_PER_HOUR,4,web CFG
+DEPR_CHILD_PARENT_PER_HOUR,-1.5,web CFG
+DEPR_PARENT_IDLE_PER_HOUR,0.5,web CFG
+HUNGER_WARN,60,web CFG
+HUNGER_DAMAGE,80,web CFG
+THIRST_WARN,55,web CFG
+THIRST_DAMAGE,75,web CFG
+TIRE_FORCED_SLEEP,92,web CFG
+DEPR_WARN,70,web CFG
+DEPR_LEAVE,88,web CFG
+HEALTH_DRAIN_PER_HOUR,0.6,web CFG
+SUSPICION_MAX,100,web CFG
+PANEL_W,200,web CFG
+ROOM_W,150,web CFG
+ROOM_H,121,web CFG
+ROOM_GAP,0,web CFG
+ROOM_COLS,3,web CFG
+SURFACE_H,130,web CFG
+WORLD_W,2800,web CFG
+SCROLL_SPEED,2.2,web CFG
+PLAYER_SPEED,1.575,web CFG
+BLDG_GROUND_Y,264,web CFG
+BLDG_CEIL_Y,63,web CFG
+FOG_RADIUS_OUT,218,web CFG
+FOG_RADIUS_IN,161,web CFG
+WEATHER_CHANGE_MIN,3,web CFG
+WEATHER_CHANGE_MAX,8,web CFG
+BASE_HIT_CHANCE,75,web CFG
+AP_Move,1,AP per tile moved
+AP_UseItem,1,AP to use an item in combat
+AP_Reload,2,AP to reload
+AP_Flee,2,AP to attempt flee
+AP_Talk,2,AP to talk enemies down
+CombatTilePx,40,one combat tile in web pixels
+TradeMarkupBase,3.0,traders sell at 3x value
+TraderRestockDays,3,
+DirtyAfterDays,2,room dirt level 1
+FilthyAfterDays,4,room dirt level 2
+BucketDueDays,2,toilet bucket
+CleanHoursPerRoom,0.5,
+MissingMinMinutes,360,collapse: missing duration
+MissingMaxMinutes,960,
+LastDepartureMinute,1020,no setting out after 17:00
+MaxExploreEventsPerDay,2,
+MinMinutesBetweenEvents,120,
+BleedHPPerHour,2,out of combat
+BleedHPPerRoundMin,1,
+BleedHPPerRoundMax,3,
+PlotArmorFloorHP,5,
+XPCurveBase,100,xp(lvl) = floor(100 * 1.4^(lvl-1))
+XPCurveGrowth,1.4,
+StartAttrPoints,2,
+StartSkillPoints,5,
+ParentStartHP,35,
+ChildStartHP,20,

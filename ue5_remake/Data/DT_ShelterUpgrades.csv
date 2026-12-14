@@ -1,0 +1,10 @@
+Name,DisplayName,Description,BuildCost,bNeedsTools,BuildNoise,BuildHours,RequiresRoom,UnlockFlag,Effect
+water_filter,Water Filter,Purify dirty water. Essential for clean supply.,"((metal,6),(cloth,3),(chemicals,5))",True,6,6,workshop,hasWaterFilter,
+campfire,Campfire / Stove,Cook food and boil water. Reduces depression.,"((metal,5),(wood,6))",False,5,4,,campfire,
+raincatcher,Rain Catcher,"A roofing sheet hidden in the rubble above, piped down into the bunker. Collects water whenever it rains.","((metal,6),(cloth,5))",False,4,3,,hasRaincatcher,
+generator,Generator,Power and warmth. Increases suspicion slightly each day.,"((metal,12),(electronics,8),(fuel,6))",True,20,14,workshop,hasGenerator,
+radio_dampener,Radio Dampener,Suppresses electronic signatures. Reduces daily suspicion.,"((metal,9),(electronics,12))",True,8,10,security,hasRadioDampener,
+defense_barrier,Defense Barrier,Reinforced entrance. Raises shelter defense level.,"((metal,18),(wood,10))",True,18,12,,,defense
+bedroom_bed2,Extra Bed (2nd),Build a second bed. Allows one more survivor to shelter here.,"((wood,9),(cloth,6))",False,4,3,bedroom,bedroomBed2,
+bedroom_bed3,Extra Bed (3rd),Build a third bed. Allows one more survivor to shelter here.,"((wood,9),(cloth,6))",False,4,3,bedroom,bedroomBed3,
+garden,Rubble Garden,"Three planting beds hidden in the rubble above. Grow potatoes, beans and herbs. Rain waters them. Plants show from the air: a little suspicion.","((wood,6),(metal,2),(cloth,2))",False,3,3,,hasGarden,

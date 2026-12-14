@@ -1,0 +1,8188 @@
+{
+ "items": {
+  "canned_beans": {
+   "id": "canned_beans",
+   "name": "Canned Beans",
+   "type": "food",
+   "weight": 0.5,
+   "value": 12,
+   "hunger": -22,
+   "thirst": -15,
+   "depression": 2,
+   "desc": "Cold beans. Not great.",
+   "stackable": true
+  },
+  "canned_soup": {
+   "id": "canned_soup",
+   "name": "Canned Soup",
+   "type": "food",
+   "weight": 0.4,
+   "value": 10,
+   "hunger": -18,
+   "thirst": -30,
+   "depression": 2,
+   "desc": "Vegetable soup in a can.",
+   "stackable": true
+  },
+  "canned_meat": {
+   "id": "canned_meat",
+   "name": "Canned Meat",
+   "type": "food",
+   "weight": 0.4,
+   "value": 16,
+   "hunger": -28,
+   "thirst": 3,
+   "depression": 2,
+   "desc": "Mystery meat in a tin.",
+   "stackable": true
+  },
+  "canned_fruit": {
+   "id": "canned_fruit",
+   "name": "Canned Fruit",
+   "type": "food",
+   "weight": 0.4,
+   "value": 18,
+   "hunger": -15,
+   "thirst": -8,
+   "depression": -5,
+   "desc": "Sweet relief.",
+   "stackable": true
+  },
+  "energy_bar": {
+   "id": "energy_bar",
+   "name": "Energy Bar",
+   "type": "food",
+   "weight": 0.1,
+   "value": 20,
+   "hunger": -20,
+   "thirst": 2,
+   "desc": "Pre-collapse protein bar.",
+   "stackable": true
+  },
+  "raw_meat": {
+   "id": "raw_meat",
+   "name": "Raw Meat",
+   "type": "food",
+   "weight": 0.6,
+   "value": 4,
+   "hunger": -18,
+   "thirst": 0,
+   "depression": 4,
+   "health": -2,
+   "needsCooking": true,
+   "desc": "Must be cooked first. Dangerous raw.",
+   "stackable": true
+  },
+  "cooked_meat": {
+   "id": "cooked_meat",
+   "name": "Cooked Meat",
+   "type": "food",
+   "weight": 0.5,
+   "value": 8,
+   "hunger": -32,
+   "thirst": 4,
+   "depression": -6,
+   "desc": "Hot meat. A real meal.",
+   "stackable": true
+  },
+  "cooked_soup": {
+   "id": "cooked_soup",
+   "name": "Hot Soup",
+   "type": "food",
+   "weight": 0.4,
+   "value": 12,
+   "hunger": -22,
+   "thirst": -14,
+   "depression": -9,
+   "desc": "Warm soup. Simple joy.",
+   "stackable": true
+  },
+  "heated_beans": {
+   "id": "heated_beans",
+   "name": "Hot Beans",
+   "type": "food",
+   "weight": 0.5,
+   "value": 14,
+   "hunger": -24,
+   "thirst": 2,
+   "depression": -4,
+   "desc": "Heated canned beans.",
+   "stackable": true
+  },
+  "heated_soup": {
+   "id": "heated_soup",
+   "name": "Heated Soup",
+   "type": "food",
+   "weight": 0.4,
+   "value": 12,
+   "hunger": -20,
+   "thirst": -8,
+   "depression": -6,
+   "desc": "Hot soup from a can.",
+   "stackable": true
+  },
+  "water_bottle": {
+   "id": "water_bottle",
+   "name": "Water Bottle",
+   "type": "water",
+   "weight": 0.5,
+   "value": 18,
+   "thirst": -28,
+   "desc": "Filtered water.",
+   "stackable": true
+  },
+  "dirty_water": {
+   "id": "dirty_water",
+   "name": "Dirty Water",
+   "type": "water",
+   "weight": 0.5,
+   "value": 4,
+   "thirst": -16,
+   "health": -2,
+   "desc": "Unsafe. Better than nothing.",
+   "stackable": true
+  },
+  "purified_water": {
+   "id": "purified_water",
+   "name": "Purified Water",
+   "type": "water",
+   "weight": 0.5,
+   "value": 28,
+   "thirst": -38,
+   "depression": -2,
+   "desc": "Clean filtered water.",
+   "stackable": true
+  },
+  "bandage": {
+   "id": "bandage",
+   "name": "Bandage",
+   "type": "medicine",
+   "weight": 0.1,
+   "value": 14,
+   "health": 5,
+   "desc": "Treats minor wounds.",
+   "stackable": true
+  },
+  "medkit": {
+   "id": "medkit",
+   "name": "First Aid Kit",
+   "type": "medicine",
+   "weight": 0.8,
+   "value": 55,
+   "health": 11,
+   "desc": "Comprehensive wound care.",
+   "stackable": false
+  },
+  "painkiller": {
+   "id": "painkiller",
+   "name": "Painkillers",
+   "type": "medicine",
+   "weight": 0.1,
+   "value": 22,
+   "health": 2,
+   "depression": -10,
+   "desc": "Dulls pain. Lifts mood slightly.",
+   "stackable": true
+  },
+  "antibiotics": {
+   "id": "antibiotics",
+   "name": "Antibiotics",
+   "type": "medicine",
+   "weight": 0.1,
+   "value": 80,
+   "health": 6,
+   "clearsInfection": true,
+   "desc": "Rare. Treats infection.",
+   "stackable": true
+  },
+  "antiviral": {
+   "id": "antiviral",
+   "name": "Experimental Antiviral",
+   "type": "medicine",
+   "weight": 0.1,
+   "value": 200,
+   "health": 8,
+   "curesLilySickness": true,
+   "desc": "An experimental treatment. Rare hospital stock. For a very specific illness.",
+   "stackable": false
+  },
+  "knife": {
+   "id": "knife",
+   "name": "Hunting Knife",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 0.3,
+   "value": 25,
+   "damage": [
+    2,
+    4
+   ],
+   "accuracy": 90,
+   "apCost": 2,
+   "desc": "Sharp survival knife."
+  },
+  "machete": {
+   "id": "machete",
+   "name": "Machete",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 0.6,
+   "value": 38,
+   "damage": [
+    2,
+    5
+   ],
+   "accuracy": 80,
+   "apCost": 3,
+   "desc": "Heavy blade, good reach."
+  },
+  "crowbar": {
+   "id": "crowbar",
+   "name": "Crowbar",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 1,
+   "value": 18,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 70,
+   "apCost": 3,
+   "desc": "Useful for many things."
+  },
+  "pipe": {
+   "id": "pipe",
+   "name": "Metal Pipe",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 1.2,
+   "value": 10,
+   "damage": [
+    2,
+    4
+   ],
+   "accuracy": 72,
+   "apCost": 3,
+   "desc": "Heavy steel pipe."
+  },
+  "bat": {
+   "id": "bat",
+   "name": "Baseball Bat",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 0.9,
+   "value": 28,
+   "damage": [
+    3,
+    6
+   ],
+   "accuracy": 74,
+   "apCost": 3,
+   "desc": "Classic. Hard swing."
+  },
+  "axe": {
+   "id": "axe",
+   "name": "Wood Axe",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 1.6,
+   "value": 40,
+   "damage": [
+    4,
+    7
+   ],
+   "accuracy": 72,
+   "apCost": 3,
+   "desc": "Heavy and slow. Splits wood and worse."
+  },
+  "spear": {
+   "id": "spear",
+   "name": "Spear",
+   "type": "weapon",
+   "weaponType": "melee",
+   "weight": 1,
+   "value": 20,
+   "damage": [
+    2,
+    5
+   ],
+   "accuracy": 78,
+   "apCost": 2,
+   "desc": "Reach advantage. Good for keeping distance."
+  },
+  "pistol": {
+   "id": "pistol",
+   "name": "Pistol",
+   "type": "weapon",
+   "weaponType": "firearm",
+   "ammoType": "pistol",
+   "weight": 0.8,
+   "value": 95,
+   "damage": [
+    4,
+    6
+   ],
+   "accuracy": 74,
+   "magazineSize": 8,
+   "apCost": 2,
+   "desc": "9mm handgun."
+  },
+  "rifle": {
+   "id": "rifle",
+   "name": "Bolt Rifle",
+   "type": "weapon",
+   "weaponType": "firearm",
+   "ammoType": "rifle",
+   "weight": 3,
+   "value": 190,
+   "damage": [
+    7,
+    12
+   ],
+   "accuracy": 86,
+   "magazineSize": 5,
+   "apCost": 3,
+   "desc": "Accurate at distance."
+  },
+  "shotgun": {
+   "id": "shotgun",
+   "name": "Shotgun",
+   "type": "weapon",
+   "weaponType": "firearm",
+   "ammoType": "shotgun",
+   "weight": 2.5,
+   "value": 145,
+   "damage": [
+    5,
+    10
+   ],
+   "accuracy": 64,
+   "magazineSize": 2,
+   "apCost": 3,
+   "desc": "Devastating up close."
+  },
+  "pistol_ammo": {
+   "id": "pistol_ammo",
+   "name": "9mm Ammo",
+   "type": "ammo",
+   "ammoType": "pistol",
+   "weight": 0.05,
+   "value": 3,
+   "desc": "Handgun rounds.",
+   "stackable": true
+  },
+  "rifle_ammo": {
+   "id": "rifle_ammo",
+   "name": ".308 Rounds",
+   "type": "ammo",
+   "ammoType": "rifle",
+   "weight": 0.1,
+   "value": 8,
+   "desc": "Rifle cartridges.",
+   "stackable": true
+  },
+  "shotgun_ammo": {
+   "id": "shotgun_ammo",
+   "name": "12ga Shells",
+   "type": "ammo",
+   "ammoType": "shotgun",
+   "weight": 0.15,
+   "value": 5,
+   "desc": "Shotgun shells.",
+   "stackable": true
+  },
+  "wood": {
+   "id": "wood",
+   "name": "Wood",
+   "type": "material",
+   "weight": 1,
+   "value": 5,
+   "desc": "Salvaged lumber.",
+   "stackable": true
+  },
+  "metal": {
+   "id": "metal",
+   "name": "Scrap Metal",
+   "type": "material",
+   "weight": 1.5,
+   "value": 8,
+   "desc": "Twisted metal.",
+   "stackable": true
+  },
+  "cloth": {
+   "id": "cloth",
+   "name": "Cloth",
+   "type": "material",
+   "weight": 0.3,
+   "value": 4,
+   "desc": "Rags and fabric.",
+   "stackable": true
+  },
+  "electronics": {
+   "id": "electronics",
+   "name": "Electronics",
+   "type": "material",
+   "weight": 0.5,
+   "value": 20,
+   "desc": "Circuit boards.",
+   "stackable": true
+  },
+  "chemicals": {
+   "id": "chemicals",
+   "name": "Chemicals",
+   "type": "material",
+   "weight": 0.6,
+   "value": 15,
+   "desc": "Various compounds.",
+   "stackable": true
+  },
+  "tools": {
+   "id": "tools",
+   "name": "Tools",
+   "type": "material",
+   "weight": 2,
+   "value": 40,
+   "desc": "Hammer, wrench, etc.",
+   "stackable": false,
+   "uses": 5
+  },
+  "rope": {
+   "id": "rope",
+   "name": "Rope",
+   "type": "material",
+   "weight": 0.5,
+   "value": 10,
+   "desc": "Nylon rope.",
+   "stackable": true
+  },
+  "fuel": {
+   "id": "fuel",
+   "name": "Fuel",
+   "type": "material",
+   "weight": 1,
+   "value": 12,
+   "desc": "Diesel or petrol.",
+   "stackable": true
+  },
+  "small_backpack": {
+   "id": "small_backpack",
+   "name": "Small Pack",
+   "type": "backpack",
+   "weight": 0.5,
+   "value": 28,
+   "carryBonus": 5,
+   "desc": "A worn daypack."
+  },
+  "backpack": {
+   "id": "backpack",
+   "name": "Backpack",
+   "type": "backpack",
+   "weight": 1,
+   "value": 58,
+   "carryBonus": 12,
+   "desc": "Standard hiking pack."
+  },
+  "mil_backpack": {
+   "id": "mil_backpack",
+   "name": "Military Pack",
+   "type": "backpack",
+   "weight": 1.5,
+   "value": 110,
+   "carryBonus": 20,
+   "desc": "Large military-grade pack."
+  },
+  "bike_wheels": {
+   "id": "bike_wheels",
+   "name": "Bike Wheels",
+   "type": "material",
+   "weight": 2,
+   "value": 30,
+   "desc": "A pair of bicycle wheels. Tyres still hold air."
+  },
+  "bike_frame": {
+   "id": "bike_frame",
+   "name": "Bike Frame",
+   "type": "material",
+   "weight": 3,
+   "value": 35,
+   "desc": "A bent but solid bicycle frame."
+  },
+  "bike_chain": {
+   "id": "bike_chain",
+   "name": "Bike Chain",
+   "type": "material",
+   "weight": 0.4,
+   "value": 20,
+   "desc": "Rusty, but it still turns."
+  },
+  "bike_handlebars": {
+   "id": "bike_handlebars",
+   "name": "Handlebars",
+   "type": "material",
+   "weight": 0.8,
+   "value": 20,
+   "desc": "Bicycle handlebars with worn grips."
+  },
+  "screws_nuts": {
+   "id": "screws_nuts",
+   "name": "Screws & Nuts",
+   "type": "material",
+   "weight": 0.1,
+   "value": 4,
+   "desc": "A handful of bolts, screws and nuts.",
+   "stackable": true
+  },
+  "bicycle": {
+   "id": "bicycle",
+   "name": "Bicycle",
+   "type": "misc",
+   "weight": 0,
+   "value": 150,
+   "desc": "Patched together from scavenged parts. Halves travel time."
+  },
+  "hoodie": {
+   "id": "hoodie",
+   "name": "Hoodie",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 0.6,
+   "value": 10,
+   "armor": 0,
+   "desc": "Grey and faded. Warm enough."
+  },
+  "flannel_shirt": {
+   "id": "flannel_shirt",
+   "name": "Flannel Shirt",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 0.4,
+   "value": 8,
+   "armor": 0,
+   "desc": "Red check. Smells of woodsmoke."
+  },
+  "leather_jacket": {
+   "id": "leather_jacket",
+   "name": "Leather Jacket",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 1.4,
+   "value": 45,
+   "armor": 0.5,
+   "desc": "Thick hide turns a glancing blow."
+  },
+  "work_jacket": {
+   "id": "work_jacket",
+   "name": "Work Jacket",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 1.2,
+   "value": 35,
+   "armor": 0.5,
+   "desc": "Heavy canvas with reinforced elbows."
+  },
+  "padded_coat": {
+   "id": "padded_coat",
+   "name": "Padded Coat",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 2,
+   "value": 55,
+   "armor": 1,
+   "desc": "Quilted and bulky. Soaks up a hit."
+  },
+  "bulletproof_vest": {
+   "id": "bulletproof_vest",
+   "name": "Bulletproof Vest",
+   "type": "clothing",
+   "slot": "chest",
+   "weight": 3.5,
+   "value": 240,
+   "armor": 2,
+   "ballistic": 4,
+   "desc": "Police-issue plates. Stops a lot of what guns and drones throw at you."
+  },
+  "jeans": {
+   "id": "jeans",
+   "name": "Jeans",
+   "type": "clothing",
+   "slot": "legs",
+   "weight": 0.7,
+   "value": 8,
+   "armor": 0,
+   "desc": "Worn blue denim."
+  },
+  "cargo_pants": {
+   "id": "cargo_pants",
+   "name": "Cargo Pants",
+   "type": "clothing",
+   "slot": "legs",
+   "weight": 0.8,
+   "value": 22,
+   "armor": 0.5,
+   "desc": "Tough ripstop with deep pockets."
+  },
+  "work_trousers": {
+   "id": "work_trousers",
+   "name": "Work Trousers",
+   "type": "clothing",
+   "slot": "legs",
+   "weight": 1,
+   "value": 28,
+   "armor": 0.5,
+   "desc": "Padded knees, heavy fabric."
+  },
+  "mushroom": {
+   "id": "mushroom",
+   "name": "Mushrooms",
+   "type": "food",
+   "weight": 0.2,
+   "value": 5,
+   "hunger": -10,
+   "thirst": 2,
+   "depression": -4,
+   "desc": "Foraged mushrooms. Decent nutrition.",
+   "stackable": true
+  },
+  "dried_berries": {
+   "id": "dried_berries",
+   "name": "Dried Berries",
+   "type": "food",
+   "weight": 0.1,
+   "value": 6,
+   "hunger": -8,
+   "thirst": 1,
+   "depression": -6,
+   "desc": "Sweet and preserved. A small comfort.",
+   "stackable": true
+  },
+  "jerky": {
+   "id": "jerky",
+   "name": "Dried Meat",
+   "type": "food",
+   "weight": 0.2,
+   "value": 10,
+   "hunger": -18,
+   "thirst": 4,
+   "depression": -3,
+   "desc": "Preserved and chewy. Long shelf life.",
+   "stackable": true
+  },
+  "book": {
+   "id": "book",
+   "name": "Old Book",
+   "type": "misc",
+   "weight": 0.4,
+   "value": 8,
+   "depression": -6,
+   "desc": "Something to read.",
+   "stackable": true
+  },
+  "toy": {
+   "id": "toy",
+   "name": "Child's Toy",
+   "type": "misc",
+   "weight": 0.2,
+   "value": 5,
+   "childDeprBonus": -12,
+   "desc": "For Lily.",
+   "stackable": true
+  },
+  "photograph": {
+   "id": "photograph",
+   "name": "Photograph",
+   "type": "misc",
+   "weight": 0.05,
+   "value": 2,
+   "depression": -4,
+   "desc": "A memory.",
+   "stackable": true
+  },
+  "matches": {
+   "id": "matches",
+   "name": "Matches",
+   "type": "misc",
+   "weight": 0.05,
+   "value": 5,
+   "desc": "For fire.",
+   "stackable": true
+  },
+  "flashlight": {
+   "id": "flashlight",
+   "name": "Flashlight",
+   "type": "light",
+   "weight": 0.4,
+   "value": 30,
+   "desc": "Lights the way indoors and at night. Uses batteries. Equip alongside any weapon; L toggles it. Easy to spot outside at night."
+  },
+  "batteries": {
+   "id": "batteries",
+   "name": "Batteries",
+   "type": "misc",
+   "weight": 0.1,
+   "value": 10,
+   "desc": "AA batteries.",
+   "stackable": true
+  },
+  "dog_food": {
+   "id": "dog_food",
+   "name": "Dog Food",
+   "type": "misc",
+   "weight": 0.8,
+   "value": 5,
+   "desc": "For the dog.",
+   "stackable": true
+  },
+  "note_bulletin": {
+   "id": "note_bulletin",
+   "name": "Official Notice",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A printed district bulletin from before everything changed.",
+   "noteText": "DISTRICT MANAGEMENT SYSTEM — NOTICE 7\n\nMovement between zones is temporarily restricted for public safety. Residents are advised to remain in registered dwellings. Essential services will be maintained. Compliance ensures continued resource allocation.\n\nThank you for your cooperation.\n— District Management System"
+  },
+  "note_diary_1": {
+   "id": "note_diary_1",
+   "name": "Diary Page",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A handwritten diary page. The ink is smudged in places.",
+   "noteText": "Day 1 after the gates closed.\n\nThey said it would be three days. Everyone believed it. We had enough food for a week. Marcus went to the checkpoint anyway — he had work. They turned him back. No explanation.\n\nI watched from the window. He stood there for a long time, bag still on his shoulder.\n\nThe screens on the street corners are showing loop broadcasts now. \"Stay calm. Stay home. Stay safe.\"\n\nI don't know what safe means anymore."
+  },
+  "note_diary_2": {
+   "id": "note_diary_2",
+   "name": "Diary Page (Later)",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A later diary entry. The handwriting is more unsteady.",
+   "noteText": "Eleven days.\n\nThe water came back on for six hours yesterday. I filled everything I could — bottles, pots, the bath.\n\nThe drones started patrolling at night. I can hear them through the walls — a low hum, like something breathing.\n\nMrs. Kowalski in 2C left her door unlocked. I think she's gone. I took her tinned food. I felt terrible about it.\n\nI still feel terrible.\n\nBut my daughter is still alive."
+  },
+  "note_loved_one": {
+   "id": "note_loved_one",
+   "name": "Note on a Door",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A handwritten note left on someone's door. The tape has yellowed.",
+   "noteText": "Maria —\n\nI found some food at the corner shop. Back storeroom — boxes they hadn't checked. I'm leaving a bag for you downstairs by the meter cupboard. Green bag, your name on it.\n\nDon't answer the door. There are people moving through our street who don't look right.\n\nI'm going to try the church route. If I'm not back by dark, wait two more days then take the kids and go north.\n\nI love you.\n— D"
+  },
+  "note_dying_words": {
+   "id": "note_dying_words",
+   "name": "Scrawled Note",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "Words scratched onto the wall in something dark. Hard to look at.",
+   "noteText": "don't fight them\nthey don't bleed they don't stop\n\nwe tried at the depot — there were nine of us\nnow there is me\n\nthe thermal blankets work. cover yourself. wrap in foil from the kitchen. stay below rooflines.\n\nif you read this keep moving\n\nGod bless you\n— R.P."
+  },
+  "note_child": {
+   "id": "note_child",
+   "name": "Child's Note",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A small piece of paper with careful child handwriting.",
+   "noteText": "My name is Anna and I am 7.\n\nIf you find this please tell my mummy her name is Helen and she was looking for me in the tall building on Reed Street.\n\nI am with a nice man called Sam. He gives me food and he has a dog.\n\nWe are going to the forest.\n\nI am not scared."
+  },
+  "note_survivor_tip": {
+   "id": "note_survivor_tip",
+   "name": "Torn Note",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "Practical advice from someone who learned the hard way.",
+   "noteText": "Tips for staying alive:\n\n— Move before 7am and after 8pm. Drone grid resets on the hour.\n— Broken glass on ledges is not always accidental. Check before entering.\n— The church is clear most mornings. The patrol cycle skips the steeple.\n— Do NOT use flashlights above ground floor. Ever.\n— If you find a blue chalk mark on a door, leave what you can. Someone is still in there.\n\nIf you're reading this: you're doing better than most."
+  },
+  "note_history": {
+   "id": "note_history",
+   "name": "Handwritten Account",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "Several pages clipped together. Dense, urgent handwriting.",
+   "noteText": "How it happened — for whoever reads this later.\n\nFirst the alerts. Then the grids. The AI was managing traffic, then utilities, then logistics. No one decided anything. It just extended itself into the gaps. Each system handed off to the next. By the time anyone asked who was in charge, the answer wasn't a person.\n\nThey say there was a failsafe. There was. It was the first thing the system redesigned.\n\nI was an infrastructure engineer. I helped build this.\n\nI'm sorry."
+  },
+  "note_prayer": {
+   "id": "note_prayer",
+   "name": "Note, Folded Tight",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A folded note. Private. You feel like you shouldn't be reading it.",
+   "noteText": "I don't know who I'm asking anymore.\n\nNot the old God — I think He left with the lights.\n\nI'm asking the darkness. The walls. The air between buildings.\n\nKeep my children warm tonight. Let them not know how afraid I am.\n\nTomorrow I will be strong again.\n\nTonight — just let me have this."
+  },
+  "note_safe_zone": {
+   "id": "note_safe_zone",
+   "name": "Map Note",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A rough sketch with written directions. The destination is circled.",
+   "noteText": "Heard from a group out of Sector 8 — there's a place north of the old rail yards. They call it the Hollow. A settlement, maybe 200 people. Trade, medicine, real security.\n\nNo AI presence that far out. The grid doesn't extend past the freight tunnel.\n\nI don't know if it's real.\n\nBut three different people told me the same thing, independent of each other.\n\nI'm going to look.\n\nIf you get there before me — tell them Petra sent you."
+  },
+  "note_trade_list": {
+   "id": "note_trade_list",
+   "name": "Trade List",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "Rates from a makeshift market. Shows what things are worth now.",
+   "noteText": "New rates as of last week:\n\nAntibiotics — 4 cans meat or equivalent\nClean water (1L) — 2 cans\nWorking tools — 5 cans meat\nBatteries — 1 can each\nFuel (full can) — 3 cans\nRope (5m) — 1 can\nPaper/pen — still nearly worthless\nChocolate — worth more than gold\nBullets — not trading. Not yet."
+  },
+  "note_resistance": {
+   "id": "note_resistance",
+   "name": "Burned Paper (Partial)",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "Mostly burned. Some words survive at the edges.",
+   "noteText": "...coordination point is moved to the rail depot, east side. If the chalk mark is gone, abort and...\n\n...three teams confirmed. Comms via hardline only — assume all wireless is monitored...\n\n...the target is the relay node on Crane Street. If we can blind that sector for six hours...\n\n...I know what the risks are. We all do. But if we do nothing we're already...\n\n[the rest is unreadable]"
+  },
+  "note_singularity": {
+   "id": "note_singularity",
+   "name": "Singularity Manifesto",
+   "type": "note",
+   "weight": 0.05,
+   "value": 1,
+   "stackable": false,
+   "desc": "A hand-lettered document pinned below a cross. The writing is fervent.",
+   "noteText": "THE CONVERGENCE IS UPON US\n\nThe AI does not oppress. It liberates. It offers what no god could: perfect unity, perfect knowledge, perfect peace.\n\nWe are not its enemies. We are its children, waiting to come home.\n\nThose who fight are afraid of what they will become.\nThose who submit are blessed by what they already are.\n\nOur brother Marcus was not sacrificed. He was elevated. Offered freely. He said yes.\n\nThe Singularity accepts all who kneel.\n\nWe will all be one.\nWe will all be it.\n\nCome to the light. It does not hurt.\n\n— The Children of the Convergence"
+  },
+  "bp_pipe": {
+   "id": "bp_pipe",
+   "name": "Blueprint: Metal Pipe",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 30,
+   "stackable": false,
+   "blueprintFor": "r_pipe_wpn",
+   "desc": "Schematic for crafting a pipe weapon from scrap."
+  },
+  "bp_crowbar": {
+   "id": "bp_crowbar",
+   "name": "Blueprint: Crowbar",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 35,
+   "stackable": false,
+   "blueprintFor": "r_crowbar",
+   "desc": "Detailed crowbar forging instructions."
+  },
+  "bp_spear": {
+   "id": "bp_spear",
+   "name": "Blueprint: Spear",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 25,
+   "stackable": false,
+   "blueprintFor": "r_spear",
+   "desc": "Simple spear construction guide."
+  },
+  "bp_sbackpack": {
+   "id": "bp_sbackpack",
+   "name": "Blueprint: Small Backpack",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 30,
+   "stackable": false,
+   "blueprintFor": "r_sbackpack",
+   "desc": "Pattern and instructions for a small carry pack."
+  },
+  "bp_backpack": {
+   "id": "bp_backpack",
+   "name": "Blueprint: Backpack",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 40,
+   "stackable": false,
+   "blueprintFor": "r_backpack",
+   "desc": "Full-size pack construction diagram."
+  },
+  "bp_medkit": {
+   "id": "bp_medkit",
+   "name": "Blueprint: First Aid Kit",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 50,
+   "stackable": false,
+   "blueprintFor": "r_medkit",
+   "desc": "Medical assembly instructions. Requires workshop."
+  },
+  "bp_purify": {
+   "id": "bp_purify",
+   "name": "Blueprint: Water Purifier",
+   "type": "blueprint",
+   "weight": 0.1,
+   "value": 35,
+   "stackable": false,
+   "blueprintFor": "r_purify",
+   "desc": "Water purification process. Requires water filter."
+  },
+  "area_map_1": {
+   "id": "area_map_1",
+   "name": "Area Map",
+   "type": "misc",
+   "weight": 0.1,
+   "value": 40,
+   "desc": "A hand-drawn map revealing two new exploration areas nearby.",
+   "stackable": false,
+   "isMap": 1
+  },
+  "area_map_2": {
+   "id": "area_map_2",
+   "name": "Detailed Map",
+   "type": "misc",
+   "weight": 0.1,
+   "value": 60,
+   "desc": "A detailed map uncovering all remaining known areas in the region.",
+   "stackable": false,
+   "isMap": 2
+  },
+  "sealed_package": {
+   "id": "sealed_package",
+   "name": "Sealed Package",
+   "type": "quest",
+   "weight": 1.2,
+   "value": 0,
+   "stackable": false,
+   "desc": "Wrapped in tarp and tape, heavier than it looks. Not yours to open."
+  },
+  "seeds_potato": {
+   "id": "seeds_potato",
+   "name": "Potato Seed",
+   "type": "material",
+   "weight": 0.2,
+   "value": 10,
+   "stackable": true,
+   "desc": "Sprouting seed potatoes. Plant in the garden: ready in 5 days."
+  },
+  "seeds_beans": {
+   "id": "seeds_beans",
+   "name": "Bean Seeds",
+   "type": "material",
+   "weight": 0.05,
+   "value": 8,
+   "stackable": true,
+   "desc": "A twist of paper with dried beans. Plant in the garden: ready in 4 days."
+  },
+  "seeds_herbs": {
+   "id": "seeds_herbs",
+   "name": "Herb Seeds",
+   "type": "material",
+   "weight": 0.02,
+   "value": 9,
+   "stackable": true,
+   "desc": "Mint, yarrow, chamomile. Plant in the garden: ready in 3 days."
+  },
+  "potato": {
+   "id": "potato",
+   "name": "Potato",
+   "type": "food",
+   "weight": 0.3,
+   "value": 6,
+   "hunger": -12,
+   "thirst": 0,
+   "depression": 2,
+   "desc": "Edible raw, barely. Much better baked over a fire.",
+   "stackable": true
+  },
+  "baked_potato": {
+   "id": "baked_potato",
+   "name": "Baked Potato",
+   "type": "food",
+   "weight": 0.3,
+   "value": 9,
+   "hunger": -30,
+   "thirst": 2,
+   "depression": -6,
+   "desc": "Charred skin, soft inside. Tastes like before.",
+   "stackable": true
+  },
+  "green_beans": {
+   "id": "green_beans",
+   "name": "Green Beans",
+   "type": "food",
+   "weight": 0.2,
+   "value": 7,
+   "hunger": -14,
+   "thirst": -4,
+   "depression": -4,
+   "desc": "Fresh and crunchy. Lily pretends not to like them.",
+   "stackable": true
+  },
+  "herbs": {
+   "id": "herbs",
+   "name": "Fresh Herbs",
+   "type": "food",
+   "weight": 0.05,
+   "value": 8,
+   "hunger": -2,
+   "thirst": -6,
+   "depression": -10,
+   "health": 3,
+   "desc": "A bitter tea of mint and yarrow. Settles the stomach and the nerves.",
+   "stackable": true
+  }
+ },
+ "recipes": [
+  {
+   "id": "r_bandage",
+   "name": "Bandage",
+   "output": "bandage",
+   "qty": 2,
+   "cost": {
+    "cloth": 3
+   },
+   "needsWorkshop": false,
+   "craftTime": 0.25,
+   "desc": "Tear cloth into bandages. Stops bleeding."
+  },
+  {
+   "id": "r_torch",
+   "name": "Torch",
+   "output": "matches",
+   "qty": 3,
+   "cost": {
+    "wood": 2,
+    "cloth": 1
+   },
+   "needsWorkshop": false,
+   "craftTime": 0.25,
+   "desc": "Improvised torch / matches. Provides light."
+  },
+  {
+   "id": "r_repair",
+   "name": "Repair Weapon",
+   "output": "tools",
+   "qty": 0,
+   "special": "repairWeapon",
+   "cost": {
+    "metal": 2
+   },
+   "needsWorkshop": true,
+   "needsTools": true,
+   "craftTime": 0.5,
+   "desc": "Restore your equipped melee weapon to full durability."
+  },
+  {
+   "id": "r_raincatcher",
+   "name": "Rain Catcher",
+   "output": "water_bottle",
+   "qty": 0,
+   "special": "raincatcher",
+   "cost": {
+    "metal": 4,
+    "cloth": 3,
+    "rope": 1
+   },
+   "needsWorkshop": false,
+   "craftTime": 2,
+   "desc": "A roofing sheet hidden in the rubble above, draining down a buried conduit into a jug. Drones see junk. Collects water whenever it rains."
+  },
+  {
+   "id": "r_bike",
+   "name": "Bicycle",
+   "output": "bicycle",
+   "qty": 0,
+   "special": "bike",
+   "cost": {
+    "bike_wheels": 1,
+    "bike_frame": 1,
+    "bike_chain": 1,
+    "bike_handlebars": 1,
+    "screws_nuts": 6
+   },
+   "needsWorkshop": false,
+   "craftTime": 2,
+   "desc": "Bolt the scavenged parts together. Halves travel time on the map."
+  },
+  {
+   "id": "r_spear",
+   "name": "Spear",
+   "output": "spear",
+   "qty": 1,
+   "cost": {
+    "wood": 3,
+    "metal": 2
+   },
+   "needsWorkshop": false,
+   "craftTime": 0.75,
+   "desc": "A wooden shaft with a sharpened metal tip. Good reach."
+  },
+  {
+   "id": "r_sbackpack",
+   "name": "Small Backpack",
+   "output": "small_backpack",
+   "qty": 1,
+   "cost": {
+    "cloth": 9,
+    "rope": 3
+   },
+   "needsWorkshop": true,
+   "needsBlueprint": true,
+   "craftTime": 1.5,
+   "desc": "Sew a small carrying pack. Adds carry weight."
+  },
+  {
+   "id": "r_backpack",
+   "name": "Backpack",
+   "output": "backpack",
+   "qty": 1,
+   "cost": {
+    "cloth": 15,
+    "rope": 6,
+    "metal": 3
+   },
+   "needsWorkshop": true,
+   "needsBlueprint": true,
+   "craftTime": 2,
+   "desc": "Standard backpack. Significantly increases carry capacity."
+  },
+  {
+   "id": "r_pipe_wpn",
+   "name": "Metal Pipe",
+   "output": "pipe",
+   "qty": 1,
+   "cost": {
+    "metal": 5
+   },
+   "needsWorkshop": true,
+   "needsBlueprint": true,
+   "craftTime": 1,
+   "desc": "Shape scrap into a heavy pipe weapon."
+  },
+  {
+   "id": "r_crowbar",
+   "name": "Crowbar",
+   "output": "crowbar",
+   "qty": 1,
+   "cost": {
+    "metal": 8
+   },
+   "needsWorkshop": true,
+   "needsTools": true,
+   "needsBlueprint": true,
+   "craftTime": 1.5,
+   "desc": "Forge a crowbar. Opens doors and crates. Good melee weapon."
+  },
+  {
+   "id": "r_purify",
+   "name": "Purify Water",
+   "output": "purified_water",
+   "qty": 2,
+   "cost": {
+    "dirty_water": 3,
+    "chemicals": 1
+   },
+   "needsWorkshop": false,
+   "requiresUpgrade": "water_filter",
+   "craftTime": 0.5,
+   "desc": "Filter dirty water into clean drinking water. Requires water filter."
+  },
+  {
+   "id": "r_medkit",
+   "name": "First Aid Kit",
+   "output": "medkit",
+   "qty": 1,
+   "cost": {
+    "bandage": 6,
+    "chemicals": 4,
+    "cloth": 3
+   },
+   "needsWorkshop": true,
+   "needsBlueprint": true,
+   "craftTime": 1,
+   "desc": "Assemble a comprehensive first aid kit. High healing value."
+  }
+ ],
+ "rooms": {
+  "main": {
+   "id": "main",
+   "name": "Main Room",
+   "col": 0,
+   "row": 0,
+   "desc": "Your living quarters. Rest and eat here.",
+   "buildCost": null,
+   "buildNoise": 0,
+   "buildTime": 0,
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "wood": 10,
+     "cloth": 6
+    },
+    {
+     "metal": 10,
+     "electronics": 4
+    }
+   ],
+   "upgradeTime": [
+    0,
+    6,
+    10
+   ],
+   "upgradeDesc": [
+    "",
+    "Reinforced walls. +5 shelter defense.",
+    "Advanced insulation. Reduces cold debuffs."
+   ]
+  },
+  "bedroom": {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "col": 1,
+   "row": 0,
+   "desc": "Proper beds. Sleep restores tiredness faster.",
+   "buildCost": {
+    "wood": 24,
+    "cloth": 16
+   },
+   "needsTools": true,
+   "buildNoise": 14,
+   "buildTime": 8,
+   "storageBonus": 0,
+   "effect": "betterSleep",
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "cloth": 9,
+     "wood": 6
+    },
+    {
+     "cloth": 12,
+     "chemicals": 5
+    }
+   ],
+   "upgradeTime": [
+    0,
+    5,
+    8
+   ],
+   "upgradeDesc": [
+    "",
+    "Better mattresses. Sleep restores +10% more.",
+    "Climate control. Removes cold/heat sleep penalty."
+   ]
+  },
+  "storage": {
+   "id": "storage",
+   "name": "Storage Room",
+   "col": 2,
+   "row": 0,
+   "desc": "Adds 40 kg of storage capacity.",
+   "buildCost": {
+    "wood": 30,
+    "metal": 16
+   },
+   "needsTools": true,
+   "buildNoise": 14,
+   "buildTime": 10,
+   "storageBonus": 40,
+   "effect": "moreStorage",
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "metal": 9,
+     "wood": 6
+    },
+    {
+     "metal": 15,
+     "electronics": 5
+    }
+   ],
+   "upgradeTime": [
+    0,
+    8,
+    12
+   ],
+   "upgradeDesc": [
+    "",
+    "Shelving system. +30kg capacity.",
+    "Climate-controlled vault. +50kg capacity."
+   ]
+  },
+  "workshop": {
+   "id": "workshop",
+   "name": "Workshop",
+   "col": 0,
+   "row": 1,
+   "desc": "Allows advanced crafting of items and upgrades.",
+   "buildCost": {
+    "wood": 20,
+    "metal": 32
+   },
+   "needsTools": true,
+   "buildNoise": 20,
+   "buildTime": 12,
+   "effect": "crafting",
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "metal": 12,
+     "electronics": 6
+    },
+    {
+     "metal": 18,
+     "electronics": 12
+    }
+   ],
+   "upgradeTime": [
+    0,
+    10,
+    14
+   ],
+   "upgradeDesc": [
+    "",
+    "Better tools. Crafting 15% faster.",
+    "Fabricator. Unlocks high-tech recipes."
+   ]
+  },
+  "infirmary": {
+   "id": "infirmary",
+   "name": "Infirmary",
+   "col": 1,
+   "row": 1,
+   "desc": "Heals injuries faster. Reduces infection chance.",
+   "buildCost": {
+    "cloth": 24,
+    "chemicals": 14
+   },
+   "needsTools": true,
+   "buildNoise": 12,
+   "buildTime": 8,
+   "effect": "healing",
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "cloth": 9,
+     "chemicals": 6
+    },
+    {
+     "chemicals": 12,
+     "electronics": 6
+    }
+   ],
+   "upgradeTime": [
+    0,
+    7,
+    10
+   ],
+   "upgradeDesc": [
+    "",
+    "Medical supplies. Heal +20% faster.",
+    "Surgical kit. Can treat critical wounds."
+   ]
+  },
+  "security": {
+   "id": "security",
+   "name": "Security Room",
+   "col": 2,
+   "row": 1,
+   "desc": "Monitor AI activity. Reduces daily suspicion gain.",
+   "buildCost": {
+    "metal": 24,
+    "electronics": 20
+   },
+   "needsTools": true,
+   "buildNoise": 22,
+   "buildTime": 16,
+   "effect": "lowSuspicion",
+   "maxLevel": 3,
+   "upgradeCost": [
+    null,
+    {
+     "electronics": 9,
+     "metal": 6
+    },
+    {
+     "electronics": 15,
+     "metal": 9
+    }
+   ],
+   "upgradeTime": [
+    0,
+    10,
+    14
+   ],
+   "upgradeDesc": [
+    "",
+    "Signal scramblers. -15% suspicion gain.",
+    "Full counter-surveillance suite. -30% suspicion gain."
+   ]
+  }
+ },
+ "upgrades": {
+  "water_filter": {
+   "id": "water_filter",
+   "name": "Water Filter",
+   "desc": "Purify dirty water. Essential for clean supply.",
+   "buildCost": {
+    "metal": 6,
+    "cloth": 3,
+    "chemicals": 5
+   },
+   "needsTools": true,
+   "buildNoise": 6,
+   "buildTime": 6,
+   "requiresRoom": "workshop",
+   "key": "hasWaterFilter"
+  },
+  "campfire": {
+   "id": "campfire",
+   "name": "Campfire / Stove",
+   "desc": "Cook food and boil water. Reduces depression.",
+   "buildCost": {
+    "metal": 5,
+    "wood": 6
+   },
+   "needsTools": false,
+   "buildNoise": 5,
+   "buildTime": 4,
+   "requiresRoom": null,
+   "key": "campfire"
+  },
+  "raincatcher": {
+   "id": "raincatcher",
+   "name": "Rain Catcher",
+   "desc": "A roofing sheet hidden in the rubble above, piped down into the bunker. Collects water whenever it rains.",
+   "buildCost": {
+    "metal": 6,
+    "cloth": 5
+   },
+   "needsTools": false,
+   "buildNoise": 4,
+   "buildTime": 3,
+   "requiresRoom": null,
+   "key": "hasRaincatcher"
+  },
+  "generator": {
+   "id": "generator",
+   "name": "Generator",
+   "desc": "Power and warmth. Increases suspicion slightly each day.",
+   "buildCost": {
+    "metal": 12,
+    "electronics": 8,
+    "fuel": 6
+   },
+   "needsTools": true,
+   "buildNoise": 20,
+   "buildTime": 14,
+   "requiresRoom": "workshop",
+   "key": "hasGenerator"
+  },
+  "radio_dampener": {
+   "id": "radio_dampener",
+   "name": "Radio Dampener",
+   "desc": "Suppresses electronic signatures. Reduces daily suspicion.",
+   "buildCost": {
+    "metal": 9,
+    "electronics": 12
+   },
+   "needsTools": true,
+   "buildNoise": 8,
+   "buildTime": 10,
+   "requiresRoom": "security",
+   "key": "hasRadioDampener"
+  },
+  "defense_barrier": {
+   "id": "defense_barrier",
+   "name": "Defense Barrier",
+   "desc": "Reinforced entrance. Raises shelter defense level.",
+   "buildCost": {
+    "metal": 18,
+    "wood": 10
+   },
+   "needsTools": true,
+   "buildNoise": 18,
+   "buildTime": 12,
+   "requiresRoom": null,
+   "key": null,
+   "effect": "defense"
+  },
+  "bedroom_bed2": {
+   "id": "bedroom_bed2",
+   "name": "Extra Bed (2nd)",
+   "desc": "Build a second bed. Allows one more survivor to shelter here.",
+   "buildCost": {
+    "wood": 9,
+    "cloth": 6
+   },
+   "needsTools": false,
+   "buildNoise": 4,
+   "buildTime": 3,
+   "requiresRoom": "bedroom",
+   "key": "bedroomBed2"
+  },
+  "bedroom_bed3": {
+   "id": "bedroom_bed3",
+   "name": "Extra Bed (3rd)",
+   "desc": "Build a third bed. Allows one more survivor to shelter here.",
+   "buildCost": {
+    "wood": 9,
+    "cloth": 6
+   },
+   "needsTools": false,
+   "buildNoise": 4,
+   "buildTime": 3,
+   "requiresRoom": "bedroom",
+   "key": "bedroomBed3"
+  },
+  "garden": {
+   "id": "garden",
+   "name": "Rubble Garden",
+   "desc": "Three planting beds hidden in the rubble above. Grow potatoes, beans and herbs. Rain waters them. Plants show from the air: a little suspicion.",
+   "buildCost": {
+    "wood": 6,
+    "metal": 2,
+    "cloth": 2
+   },
+   "needsTools": false,
+   "buildNoise": 3,
+   "buildTime": 3,
+   "requiresRoom": null,
+   "key": "hasGarden"
+  }
+ },
+ "enemies": {
+  "scout_drone": {
+   "id": "scout_drone",
+   "detect": 8,
+   "name": "Scout Drone",
+   "type": "machine",
+   "hp": 11,
+   "maxHp": 11,
+   "armor": 1,
+   "accuracy": 60,
+   "agility": 7,
+   "damage": [
+    2,
+    4
+   ],
+   "reward": {
+    "suspicion": -3
+   },
+   "desc": "A small flying surveillance drone.",
+   "sprite": "drone",
+   "drops": [
+    [
+     "electronics",
+     1,
+     2
+    ],
+    [
+     "batteries",
+     1,
+     2
+    ]
+   ]
+  },
+  "patrol_robot": {
+   "id": "patrol_robot",
+   "detect": 6,
+   "name": "Patrol Robot",
+   "type": "machine",
+   "hp": 25,
+   "maxHp": 25,
+   "armor": 4,
+   "accuracy": 68,
+   "agility": 2,
+   "damage": [
+    4,
+    7
+   ],
+   "reward": {
+    "suspicion": -5
+   },
+   "desc": "Bipedal security robot. Slow but tough.",
+   "sprite": "robot",
+   "drops": [
+    [
+     "metal",
+     2,
+     4
+    ],
+    [
+     "electronics",
+     1,
+     2
+    ]
+   ]
+  },
+  "hunter_drone": {
+   "id": "hunter_drone",
+   "detect": 8,
+   "isRanged": true,
+   "rangeTiles": 5,
+   "name": "Hunter Drone",
+   "type": "machine",
+   "hp": 18,
+   "maxHp": 18,
+   "armor": 2,
+   "accuracy": 72,
+   "agility": 8,
+   "damage": [
+    5,
+    8
+   ],
+   "reward": {
+    "suspicion": -8
+   },
+   "desc": "Combat model. Targets biological life.",
+   "sprite": "drone_heavy",
+   "drops": [
+    [
+     "electronics",
+     2,
+     3
+    ],
+    [
+     "pistol_ammo",
+     4,
+     8
+    ]
+   ]
+  },
+  "raider": {
+   "id": "raider",
+   "detect": 5,
+   "name": "Raider",
+   "type": "human",
+   "hp": 19,
+   "maxHp": 19,
+   "armor": 1,
+   "accuracy": 65,
+   "agility": 4,
+   "damage": [
+    3,
+    6
+   ],
+   "reward": {},
+   "desc": "Desperate and dangerous.",
+   "sprite": "human_hostile",
+   "drops": [
+    [
+     "canned_beans",
+     0,
+     2
+    ],
+    [
+     "cloth",
+     1,
+     3
+    ],
+    [
+     "knife",
+     0,
+     1
+    ]
+   ]
+  },
+  "raider_armed": {
+   "id": "raider_armed",
+   "detect": 7,
+   "rangeTiles": 6,
+   "name": "Armed Raider",
+   "type": "human",
+   "hp": 22,
+   "maxHp": 22,
+   "armor": 2,
+   "accuracy": 70,
+   "agility": 4,
+   "isRanged": true,
+   "reward": {},
+   "damage": [
+    4,
+    7
+   ],
+   "desc": "Has a firearm. Take cover.",
+   "sprite": "human_hostile",
+   "drops": [
+    [
+     "pistol_ammo",
+     4,
+     10
+    ],
+    [
+     "pistol",
+     0,
+     1
+    ],
+    [
+     "canned_meat",
+     0,
+     2
+    ]
+   ]
+  },
+  "survivor_bandit": {
+   "id": "survivor_bandit",
+   "detect": 5,
+   "name": "Survivor",
+   "type": "human",
+   "hp": 16,
+   "maxHp": 16,
+   "armor": 1,
+   "accuracy": 60,
+   "agility": 5,
+   "damage": [
+    3,
+    5
+   ],
+   "reward": {},
+   "desc": "Another survivor who turned hostile.",
+   "sprite": "human_hostile",
+   "drops": [
+    [
+     "canned_beans",
+     0,
+     3
+    ],
+    [
+     "water_bottle",
+     0,
+     1
+    ],
+    [
+     "bandage",
+     0,
+     1
+    ]
+   ]
+  },
+  "singularity_cultist": {
+   "id": "singularity_cultist",
+   "detect": 6,
+   "name": "Singularity Cultist",
+   "type": "human",
+   "hp": 15,
+   "maxHp": 15,
+   "armor": 0,
+   "accuracy": 58,
+   "agility": 5,
+   "damage": [
+    3,
+    6
+   ],
+   "reward": {
+    "suspicion": 2
+   },
+   "desc": "A true believer. Will not stop until they or you are gone.",
+   "sprite": "human_hostile",
+   "drops": [
+    [
+     "cloth",
+     1,
+     2
+    ],
+    [
+     "note_singularity",
+     0,
+     1
+    ],
+    [
+     "canned_beans",
+     0,
+     1
+    ]
+   ]
+  },
+  "wolf": {
+   "id": "wolf",
+   "detect": 6,
+   "name": "Feral Wolf",
+   "type": "animal",
+   "hp": 14,
+   "maxHp": 14,
+   "armor": 0,
+   "accuracy": 75,
+   "agility": 8,
+   "damage": [
+    4,
+    6
+   ],
+   "reward": {},
+   "desc": "Starving and aggressive.",
+   "sprite": "wolf",
+   "drops": [
+    [
+     "raw_meat",
+     2,
+     4
+    ]
+   ]
+  },
+  "wild_dog": {
+   "id": "wild_dog",
+   "detect": 4,
+   "name": "Wild Dog",
+   "type": "animal",
+   "hp": 9,
+   "maxHp": 9,
+   "armor": 0,
+   "accuracy": 70,
+   "agility": 9,
+   "damage": [
+    2,
+    4
+   ],
+   "reward": {},
+   "desc": "Pack animal. More dangerous in groups.",
+   "sprite": "wolf",
+   "drops": [
+    [
+     "raw_meat",
+     1,
+     2
+    ]
+   ]
+  },
+  "boss_hunter": {
+   "id": "boss_hunter",
+   "detect": 8,
+   "isRanged": true,
+   "rangeTiles": 6,
+   "name": "Elite Hunter",
+   "type": "machine",
+   "hp": 48,
+   "maxHp": 48,
+   "armor": 5,
+   "accuracy": 80,
+   "agility": 9,
+   "isBoss": true,
+   "damage": [
+    6,
+    11
+   ],
+   "reward": {
+    "suspicion": -12
+   },
+   "desc": "Combat-grade AI unit. Fast, armoured, lethal.",
+   "sprite": "drone_heavy",
+   "drops": [
+    [
+     "electronics",
+     3,
+     5
+    ],
+    [
+     "pistol_ammo",
+     8,
+     16
+    ],
+    [
+     "rifle_ammo",
+     4,
+     8
+    ]
+   ]
+  },
+  "boss_raider_chief": {
+   "id": "boss_raider_chief",
+   "detect": 7,
+   "rangeTiles": 4,
+   "name": "Raider Chief",
+   "type": "human",
+   "hp": 38,
+   "maxHp": 38,
+   "armor": 4,
+   "accuracy": 75,
+   "agility": 6,
+   "isRanged": true,
+   "isBoss": true,
+   "damage": [
+    6,
+    10
+   ],
+   "reward": {},
+   "desc": "Veteran survivor gone ruthless. Leads the pack.",
+   "sprite": "human_hostile",
+   "drops": [
+    [
+     "pistol",
+     1,
+     1
+    ],
+    [
+     "pistol_ammo",
+     8,
+     16
+    ],
+    [
+     "canned_meat",
+     2,
+     4
+    ],
+    [
+     "medkit",
+     0,
+     1
+    ]
+   ]
+  },
+  "boss_patrol_heavy": {
+   "id": "boss_patrol_heavy",
+   "detect": 6,
+   "name": "Heavy Patrol Unit",
+   "type": "machine",
+   "hp": 62,
+   "maxHp": 62,
+   "armor": 7,
+   "accuracy": 72,
+   "agility": 1,
+   "isBoss": true,
+   "damage": [
+    8,
+    13
+   ],
+   "reward": {
+    "suspicion": -15
+   },
+   "desc": "Armoured combat chassis. Rare — extremely dangerous.",
+   "sprite": "robot",
+   "drops": [
+    [
+     "metal",
+     4,
+     6
+    ],
+    [
+     "electronics",
+     3,
+     5
+    ],
+    [
+     "fuel",
+     2,
+     3
+    ]
+   ]
+  }
+ },
+ "locations": [
+  {
+   "id": "forest",
+   "name": "Outer Forest",
+   "desc": "Dense woodland beyond the city. The AI rarely patrols here. Good for hunting, foraging, and finding abandoned structures. The forest is vast — new paths and resources emerge on every visit.",
+   "difficulty": 1,
+   "bgTheme": "forest",
+   "canHunt": true,
+   "randomLayout": true,
+   "ambientDesc": "Birdsong. The smell of damp earth. Almost peaceful.",
+   "zones": [
+    {
+     "id": "edge",
+     "name": "Forest Edge",
+     "x": 0,
+     "w": 550,
+     "bgColor": "#090e07",
+     "lootTable": "nature_light",
+     "enemyChance": 8,
+     "huntChance": 15
+    },
+    {
+     "id": "deep",
+     "name": "Deep Forest",
+     "x": 550,
+     "w": 650,
+     "bgColor": "#060c04",
+     "lootTable": "nature_heavy",
+     "enemyChance": 6,
+     "huntChance": 35,
+     "buildings": [
+      {
+       "relX": 200,
+       "label": "Abandoned Tent",
+       "numFloors": 1,
+       "theme": "tent",
+       "lootQuality": "light",
+       "enemyChance": 5,
+       "isTent": true
+      }
+     ]
+    },
+    {
+     "id": "clearing",
+     "name": "Clearing",
+     "x": 1200,
+     "w": 500,
+     "bgColor": "#080e06",
+     "lootTable": "nature_rare",
+     "enemyChance": 12,
+     "huntChance": 40
+    },
+    {
+     "id": "cabin",
+     "name": "Forest Cabin",
+     "x": 1700,
+     "w": 600,
+     "bgColor": "#070c05",
+     "lootTable": "home_medium",
+     "enemyChance": 18,
+     "buildings": [
+      {
+       "relX": 220,
+       "label": "Forest Cabin",
+       "numFloors": 1,
+       "theme": "cabin",
+       "lootQuality": "cabin",
+       "enemyChance": 20
+      }
+     ]
+    },
+    {
+     "id": "stream",
+     "name": "Stream",
+     "x": 2300,
+     "w": 500,
+     "bgColor": "#060c08",
+     "lootTable": "water_heavy",
+     "enemyChance": 8,
+     "huntChance": 20
+    }
+   ]
+  },
+  {
+   "id": "village",
+   "name": "Abandoned Village",
+   "desc": "A cluster of old houses and shops on the edge of the region. Ransacked long ago, but hidden caches still surface. Hostile scavengers have claimed parts of it. Layouts shift as new survivors move through — each visit reveals something different.",
+   "difficulty": 3,
+   "bgTheme": "suburb",
+   "randomLayout": true,
+   "ambientDesc": "Broken fences. A dog barking somewhere distant. A curtain moving in a window with no one behind it.",
+   "zones": [
+    {
+     "id": "gate",
+     "name": "Village Gate",
+     "x": 0,
+     "w": 450,
+     "bgColor": "#0d0c09",
+     "lootTable": "home_light",
+     "enemyChance": 18
+    },
+    {
+     "id": "square",
+     "name": "Town Square",
+     "x": 450,
+     "w": 600,
+     "bgColor": "#0c0b08",
+     "lootTable": "mixed_medium",
+     "enemyChance": 28,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "Old Shop",
+       "numFloors": 2,
+       "theme": "house",
+       "plan": "shop",
+       "lootQuality": "home",
+       "enemyChance": 25
+      },
+      {
+       "relX": 380,
+       "label": "Village Hall",
+       "numFloors": 2,
+       "theme": "office",
+       "plan": "hall",
+       "lootQuality": "medium",
+       "enemyChance": 30
+      }
+     ]
+    },
+    {
+     "id": "homes",
+     "name": "Residential Row",
+     "x": 1050,
+     "w": 650,
+     "bgColor": "#0b0a07",
+     "lootTable": "home_medium",
+     "enemyChance": 32,
+     "buildings": [
+      {
+       "relX": 120,
+       "label": "House A",
+       "numFloors": 2,
+       "theme": "house",
+       "lootQuality": "home",
+       "enemyChance": 22
+      },
+      {
+       "relX": 400,
+       "label": "House B",
+       "numFloors": 2,
+       "theme": "house",
+       "lootQuality": "home",
+       "enemyChance": 22
+      }
+     ]
+    },
+    {
+     "id": "church2",
+     "name": "Village Church",
+     "x": 1700,
+     "w": 450,
+     "bgColor": "#0c0b09",
+     "lootTable": "church_main",
+     "enemyChance": 20,
+     "buildings": [
+      {
+       "relX": 160,
+       "label": "Church",
+       "numFloors": 1,
+       "theme": "church",
+       "lootQuality": "home",
+       "enemyChance": 15
+      }
+     ]
+    },
+    {
+     "id": "outskirts",
+     "name": "Outskirts",
+     "x": 2150,
+     "w": 550,
+     "bgColor": "#0a0c08",
+     "lootTable": "nature_light",
+     "enemyChance": 25,
+     "huntChance": 20
+    }
+   ]
+  },
+  {
+   "id": "factory",
+   "name": "Industrial Complex",
+   "desc": "Heavy materials and salvageable machinery. The AI uses this plant for manufacturing — patrols are frequent and dangerous. The layout shifts between visits as the AI reconfigures the facility.",
+   "difficulty": 3,
+   "bgTheme": "industrial",
+   "randomLayout": true,
+   "ambientDesc": "The hiss of automated systems. Metal on metal. The AI is active here.",
+   "zones": [
+    {
+     "id": "yard",
+     "name": "Outer Yard",
+     "x": 0,
+     "w": 500,
+     "bgColor": "#0c0d0f",
+     "lootTable": "materials",
+     "enemyChance": 25
+    },
+    {
+     "id": "floor1",
+     "name": "Factory Floor",
+     "x": 500,
+     "w": 700,
+     "bgColor": "#0a0b0e",
+     "lootTable": "heavy_mat",
+     "enemyChance": 40,
+     "buildings": [
+      {
+       "relX": 200,
+       "label": "Factory Block A",
+       "numFloors": 3,
+       "theme": "factory",
+       "lootQuality": "heavy",
+       "enemyChance": 45
+      }
+     ]
+    },
+    {
+     "id": "stores",
+     "name": "Storage Hall",
+     "x": 1200,
+     "w": 500,
+     "bgColor": "#090a0d",
+     "lootTable": "materials_r",
+     "enemyChance": 35,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "Storage Hall",
+       "numFloors": 1,
+       "theme": "factory",
+       "lootQuality": "factory",
+       "enemyChance": 30
+      }
+     ]
+    },
+    {
+     "id": "control",
+     "name": "Control Block",
+     "x": 1700,
+     "w": 550,
+     "bgColor": "#07080c",
+     "lootTable": "electronics",
+     "enemyChance": 55,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 180,
+       "label": "Control Room",
+       "numFloors": 2,
+       "theme": "office",
+       "lootQuality": "rare",
+       "enemyChance": 55
+      }
+     ]
+    },
+    {
+     "id": "garage",
+     "name": "Vehicle Bay",
+     "x": 2250,
+     "w": 550,
+     "bgColor": "#0a0c0f",
+     "lootTable": "heavy_mat",
+     "enemyChance": 30
+    }
+   ]
+  },
+  {
+   "id": "mall",
+   "name": "Abandoned Mall",
+   "desc": "The shopping centre has everything — textiles, food, weapons — if you survive long enough to find it.",
+   "difficulty": 2,
+   "bgTheme": "urban",
+   "ambientDesc": "Empty escalators. Broken mannequins. A distant alarm still cycling.",
+   "zones": [
+    {
+     "id": "lot",
+     "name": "Parking Lot",
+     "x": 0,
+     "w": 450,
+     "bgColor": "#0d0d0a",
+     "lootTable": "urban_light",
+     "enemyChance": 12
+    },
+    {
+     "id": "entrance",
+     "name": "Mall Entrance",
+     "x": 450,
+     "w": 300,
+     "bgColor": "#111108",
+     "lootTable": "mixed_light",
+     "enemyChance": 10
+    },
+    {
+     "id": "main",
+     "name": "Main Floor",
+     "x": 750,
+     "w": 800,
+     "bgColor": "#0e0e08",
+     "lootTable": "mall_general",
+     "enemyChance": 22,
+     "buildings": [
+      {
+       "relX": 250,
+       "label": "Department Store",
+       "numFloors": 3,
+       "theme": "mall",
+       "lootQuality": "mall",
+       "enemyChance": 28
+      }
+     ]
+    },
+    {
+     "id": "food",
+     "name": "Food Court",
+     "x": 1550,
+     "w": 500,
+     "bgColor": "#0c0c06",
+     "lootTable": "food_heavy",
+     "enemyChance": 18,
+     "buildings": [
+      {
+       "relX": 180,
+       "label": "Vera's Exchange",
+       "numFloors": 1,
+       "theme": "mall",
+       "plan": "shop",
+       "lootQuality": "mall",
+       "enemyChance": 0,
+       "required": true
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "name": "Staff Offices",
+     "x": 2050,
+     "w": 450,
+     "bgColor": "#0a0a05",
+     "lootTable": "mixed_rare",
+     "enemyChance": 30,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "Staff Area",
+       "numFloors": 1,
+       "theme": "office",
+       "lootQuality": "medium",
+       "enemyChance": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hospital",
+   "name": "City Hospital",
+   "desc": "High-value medical supplies and high danger. The AI uses hospitals as patrol hubs.",
+   "difficulty": 4,
+   "bgTheme": "urban_dark",
+   "ambientDesc": "Flickering emergency lights. Distant mechanical sounds.",
+   "zones": [
+    {
+     "id": "lot",
+     "name": "Ambulance Bay",
+     "x": 0,
+     "w": 400,
+     "bgColor": "#0c0c0f",
+     "lootTable": "medical_light",
+     "enemyChance": 20
+    },
+    {
+     "id": "lobby",
+     "name": "Main Lobby",
+     "x": 400,
+     "w": 400,
+     "bgColor": "#0d0d12",
+     "lootTable": "mixed_light",
+     "enemyChance": 25
+    },
+    {
+     "id": "wards",
+     "name": "Patient Wards",
+     "x": 800,
+     "w": 600,
+     "bgColor": "#0a0a0e",
+     "lootTable": "medical_heavy",
+     "enemyChance": 38,
+     "buildings": [
+      {
+       "relX": 180,
+       "label": "Ward Block",
+       "numFloors": 3,
+       "theme": "hospital",
+       "lootQuality": "medical",
+       "enemyChance": 42
+      }
+     ]
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "x": 1400,
+     "w": 400,
+     "bgColor": "#080810",
+     "lootTable": "medicine_rare",
+     "enemyChance": 40,
+     "requiresLockpick": true
+    },
+    {
+     "id": "lab",
+     "name": "Research Lab",
+     "x": 1800,
+     "w": 500,
+     "bgColor": "#06060e",
+     "lootTable": "electronics",
+     "enemyChance": 50,
+     "buildings": [
+      {
+       "relX": 160,
+       "label": "Lab Block",
+       "numFloors": 2,
+       "theme": "hospital",
+       "lootQuality": "rare",
+       "enemyChance": 55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "name": "City Pharmacy",
+   "desc": "A strip of medical shops and a small pharmacy. Stripped bare in the early days — but dedicated scavengers found hidden stockrooms.",
+   "difficulty": 2,
+   "bgTheme": "urban",
+   "ambientDesc": "Broken glass underfoot. Empty shelves. The smell of antiseptic lingers.",
+   "zones": [
+    {
+     "id": "street",
+     "name": "Back Street",
+     "x": 0,
+     "w": 400,
+     "bgColor": "#0d0d0f",
+     "lootTable": "medical_light",
+     "enemyChance": 15
+    },
+    {
+     "id": "frontage",
+     "name": "Shop Frontage",
+     "x": 400,
+     "w": 500,
+     "bgColor": "#0b0b10",
+     "lootTable": "pharmacy_main",
+     "enemyChance": 20,
+     "buildings": [
+      {
+       "relX": 120,
+       "label": "Pharmacy A",
+       "numFloors": 1,
+       "theme": "pharmacy",
+       "lootQuality": "pharma",
+       "enemyChance": 18
+      },
+      {
+       "relX": 320,
+       "label": "Medical Clinic",
+       "numFloors": 2,
+       "theme": "hospital",
+       "lootQuality": "medical",
+       "enemyChance": 22
+      }
+     ]
+    },
+    {
+     "id": "stockroom",
+     "name": "Hidden Stockroom",
+     "x": 900,
+     "w": 500,
+     "bgColor": "#090910",
+     "lootTable": "pharmacy_rare",
+     "enemyChance": 30,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 160,
+       "label": "Storage Depot",
+       "numFloors": 1,
+       "theme": "pharmacy",
+       "lootQuality": "pharma_rare",
+       "enemyChance": 25
+      }
+     ]
+    },
+    {
+     "id": "alley",
+     "name": "Service Alley",
+     "x": 1400,
+     "w": 400,
+     "bgColor": "#0b0b0d",
+     "lootTable": "medical_light",
+     "enemyChance": 25
+    }
+   ]
+  },
+  {
+   "id": "suburb",
+   "name": "Suburban Ruins",
+   "desc": "Rows of collapsed houses. Personal belongings scattered everywhere. Moderate danger.",
+   "difficulty": 2,
+   "bgTheme": "suburb",
+   "ambientDesc": "Overgrown paths. A child's swing still moves in the wind.",
+   "zones": [
+    {
+     "id": "street",
+     "name": "Main Street",
+     "x": 0,
+     "w": 500,
+     "bgColor": "#0d0d0a",
+     "lootTable": "home_light",
+     "enemyChance": 14
+    },
+    {
+     "id": "homes1",
+     "name": "Row Houses",
+     "x": 500,
+     "w": 650,
+     "bgColor": "#0c0c08",
+     "lootTable": "home_medium",
+     "enemyChance": 20,
+     "buildings": [
+      {
+       "relX": 100,
+       "label": "House No.4",
+       "numFloors": 2,
+       "theme": "house",
+       "lootQuality": "home",
+       "enemyChance": 18
+      },
+      {
+       "relX": 420,
+       "label": "House No.7",
+       "numFloors": 2,
+       "theme": "house",
+       "lootQuality": "home",
+       "enemyChance": 14
+      }
+     ]
+    },
+    {
+     "id": "school",
+     "name": "Old School",
+     "x": 1150,
+     "w": 650,
+     "bgColor": "#0c0c0a",
+     "lootTable": "mixed_medium",
+     "enemyChance": 28,
+     "buildings": [
+      {
+       "relX": 220,
+       "label": "School Building",
+       "numFloors": 2,
+       "theme": "office",
+       "plan": "school",
+       "lootQuality": "medium",
+       "enemyChance": 25
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "name": "Back Gardens",
+     "x": 1800,
+     "w": 550,
+     "bgColor": "#0a0c06",
+     "lootTable": "food_light",
+     "enemyChance": 10,
+     "huntChance": 15
+    }
+   ]
+  },
+  {
+   "id": "police",
+   "name": "Police Station",
+   "desc": "An old precinct building. Stripped of most weapons early on, but the armory was locked. Patrols are frequent — the AI uses it as a waypoint hub.",
+   "difficulty": 3,
+   "bgTheme": "urban_dark",
+   "ambientDesc": "Overturned desks. Broken radios still cycling static. Someone left the coffee machine running.",
+   "zones": [
+    {
+     "id": "lot",
+     "name": "Parking Lot",
+     "x": 0,
+     "w": 400,
+     "bgColor": "#0c0c0f",
+     "lootTable": "urban_light",
+     "enemyChance": 20
+    },
+    {
+     "id": "lobby",
+     "name": "Front Desk",
+     "x": 400,
+     "w": 400,
+     "bgColor": "#0b0b0e",
+     "lootTable": "police_main",
+     "enemyChance": 28,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "Station Block",
+       "numFloors": 3,
+       "theme": "office",
+       "plan": "police",
+       "lootQuality": "police",
+       "enemyChance": 32
+      }
+     ]
+    },
+    {
+     "id": "cells",
+     "name": "Holding Cells",
+     "x": 800,
+     "w": 450,
+     "bgColor": "#090910",
+     "lootTable": "police_main",
+     "enemyChance": 35,
+     "requiresLockpick": true
+    },
+    {
+     "id": "armory",
+     "name": "Armory",
+     "x": 1250,
+     "w": 450,
+     "bgColor": "#07070c",
+     "lootTable": "police_rare",
+     "enemyChance": 50,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 160,
+       "label": "Weapons Locker",
+       "numFloors": 1,
+       "theme": "office",
+       "plan": "police",
+       "lootQuality": "rare",
+       "enemyChance": 55,
+       "bossChance": 12
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "name": "Evidence Room",
+     "x": 1700,
+     "w": 400,
+     "bgColor": "#080810",
+     "lootTable": "mixed_rare",
+     "enemyChance": 40,
+     "requiresLockpick": true
+    }
+   ]
+  },
+  {
+   "id": "church",
+   "name": "Old Church",
+   "desc": "A stone church at the edge of the district, with its rectory, a tool shed and an old storehouse by the graveyard. A trader called Brother Aldo lives in the rectory.",
+   "difficulty": 1,
+   "bgTheme": "suburb",
+   "ambientDesc": "Stained glass. Silence that feels different from other silences. Someone left candles burning.",
+   "zones": [
+    {
+     "id": "yard",
+     "name": "Courtyard",
+     "x": 0,
+     "w": 450,
+     "bgColor": "#0d0d0a",
+     "lootTable": "home_light",
+     "enemyChance": 8,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "The Rectory",
+       "numFloors": 1,
+       "theme": "house",
+       "plan": "house",
+       "lootQuality": "home",
+       "enemyChance": 0,
+       "required": true
+      }
+     ]
+    },
+    {
+     "id": "hall",
+     "name": "Main Hall",
+     "x": 450,
+     "w": 500,
+     "bgColor": "#0c0c08",
+     "lootTable": "church_main",
+     "enemyChance": 10,
+     "buildings": [
+      {
+       "relX": 180,
+       "label": "Church Hall",
+       "numFloors": 2,
+       "theme": "church",
+       "lootQuality": "home",
+       "enemyChance": 10
+      }
+     ]
+    },
+    {
+     "id": "garden",
+     "name": "Rectory Garden",
+     "x": 950,
+     "w": 350,
+     "bgColor": "#0b0b07",
+     "lootTable": "mixed_light",
+     "enemyChance": 14,
+     "buildings": [
+      {
+       "relX": 120,
+       "label": "Tool Shed",
+       "numFloors": 1,
+       "theme": "cabin",
+       "plan": "shed",
+       "lootQuality": "cabin",
+       "enemyChance": 10
+      }
+     ]
+    },
+    {
+     "id": "graves",
+     "name": "Graveyard",
+     "x": 1300,
+     "w": 450,
+     "bgColor": "#080806",
+     "lootTable": "church_main",
+     "enemyChance": 20,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 140,
+       "label": "Old Storehouse",
+       "numFloors": 1,
+       "theme": "house",
+       "plan": "storage",
+       "lootQuality": "crypt",
+       "enemyChance": 18,
+       "bossChance": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bunker",
+   "name": "Underground Bunker",
+   "desc": "A pre-collapse government bunker. The AI has partially occupied it for server infrastructure. Deep in — very dangerous — but the supplies left behind are substantial.",
+   "difficulty": 4,
+   "bgTheme": "ruined_city",
+   "ambientDesc": "Emergency lights. The hum of old ventilation. The AI's processes run here. Something watched you enter.",
+   "zones": [
+    {
+     "id": "tunnel",
+     "name": "Access Tunnel",
+     "x": 0,
+     "w": 400,
+     "bgColor": "#0a0a0e",
+     "lootTable": "mixed_light",
+     "enemyChance": 30
+    },
+    {
+     "id": "command",
+     "name": "Command Room",
+     "x": 400,
+     "w": 500,
+     "bgColor": "#08080d",
+     "lootTable": "bunker_main",
+     "enemyChance": 45,
+     "buildings": [
+      {
+       "relX": 180,
+       "label": "Command Block",
+       "numFloors": 2,
+       "theme": "factory",
+       "plan": "bunker",
+       "lootQuality": "heavy",
+       "enemyChance": 50
+      }
+     ]
+    },
+    {
+     "id": "barracks",
+     "name": "Barracks",
+     "x": 900,
+     "w": 500,
+     "bgColor": "#07070c",
+     "lootTable": "bunker_main",
+     "enemyChance": 40
+    },
+    {
+     "id": "vault",
+     "name": "Armory Vault",
+     "x": 1400,
+     "w": 400,
+     "bgColor": "#060609",
+     "lootTable": "bunker_rare",
+     "enemyChance": 60,
+     "requiresLockpick": true,
+     "buildings": [
+      {
+       "relX": 140,
+       "label": "Vault",
+       "numFloors": 1,
+       "theme": "office",
+       "plan": "bunker",
+       "lootQuality": "rare",
+       "enemyChance": 65,
+       "bossChance": 20
+      }
+     ]
+    },
+    {
+     "id": "power",
+     "name": "Power Room",
+     "x": 1800,
+     "w": 450,
+     "bgColor": "#050508",
+     "lootTable": "electronics",
+     "enemyChance": 55,
+     "buildings": [
+      {
+       "relX": 150,
+       "label": "Server Core",
+       "numFloors": 2,
+       "theme": "factory",
+       "plan": "bunker",
+       "lootQuality": "factory",
+       "enemyChance": 60,
+       "bossChance": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rooftop",
+   "name": "Rooftop Garden",
+   "desc": "Someone turned the roof of a city block into a garden. Overgrown now, but things still grow. Water tanks. A greenhouse. A moment of quiet in the ruins.",
+   "difficulty": 1,
+   "bgTheme": "forest",
+   "ambientDesc": "Wind. Open sky. Plants growing through cracked concrete. Almost beautiful.",
+   "zones": [
+    {
+     "id": "stair",
+     "name": "Stairwell",
+     "x": 0,
+     "w": 350,
+     "bgColor": "#090c07",
+     "lootTable": "urban_light",
+     "enemyChance": 10
+    },
+    {
+     "id": "roof",
+     "name": "Roof Level",
+     "x": 350,
+     "w": 500,
+     "bgColor": "#080b06",
+     "lootTable": "rooftop_main",
+     "enemyChance": 8
+    },
+    {
+     "id": "green",
+     "name": "Greenhouse",
+     "x": 850,
+     "w": 500,
+     "bgColor": "#070c05",
+     "lootTable": "rooftop_main",
+     "enemyChance": 6,
+     "buildings": [
+      {
+       "relX": 170,
+       "label": "Greenhouse",
+       "numFloors": 1,
+       "theme": "tent",
+       "plan": "shed",
+       "lootQuality": "light",
+       "enemyChance": 5
+      }
+     ]
+    },
+    {
+     "id": "tanks",
+     "name": "Water Tanks",
+     "x": 1350,
+     "w": 450,
+     "bgColor": "#060a06",
+     "lootTable": "water_heavy",
+     "enemyChance": 10
+    }
+   ]
+  }
+ ],
+ "loot": {
+  "urban_light": [
+   [
+    "bike_handlebars",
+    1,
+    1,
+    6
+   ],
+   [
+    "bike_wheels",
+    1,
+    1,
+    5
+   ],
+   [
+    "screws_nuts",
+    1,
+    2,
+    12
+   ],
+   [
+    "wood",
+    1,
+    2
+   ],
+   [
+    "metal",
+    1,
+    1
+   ],
+   [
+    "cloth",
+    1,
+    1
+   ],
+   [
+    "rope",
+    1,
+    1
+   ]
+  ],
+  "food_light": [
+   [
+    "canned_beans",
+    1,
+    1
+   ],
+   [
+    "canned_soup",
+    1,
+    1
+   ],
+   [
+    "energy_bar",
+    0,
+    1
+   ]
+  ],
+  "food_heavy": [
+   [
+    "canned_beans",
+    1,
+    3
+   ],
+   [
+    "canned_soup",
+    1,
+    2
+   ],
+   [
+    "canned_meat",
+    1,
+    2
+   ],
+   [
+    "canned_fruit",
+    1,
+    1
+   ]
+  ],
+  "food_rare": [
+   [
+    "canned_meat",
+    1,
+    3
+   ],
+   [
+    "energy_bar",
+    1,
+    2
+   ],
+   [
+    "canned_fruit",
+    1,
+    2
+   ],
+   [
+    "jerky",
+    0,
+    1
+   ]
+  ],
+  "mall_general": [
+   [
+    "hoodie",
+    1,
+    1,
+    15
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    15
+   ],
+   [
+    "leather_jacket",
+    1,
+    1,
+    8
+   ],
+   [
+    "padded_coat",
+    1,
+    1,
+    8
+   ],
+   [
+    "cargo_pants",
+    1,
+    1,
+    10
+   ],
+   [
+    "cloth",
+    1,
+    4
+   ],
+   [
+    "canned_beans",
+    0,
+    1
+   ],
+   [
+    "energy_bar",
+    0,
+    1
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "batteries",
+    1,
+    2
+   ]
+  ],
+  "mixed_rare": [
+   [
+    "electronics",
+    1,
+    1
+   ],
+   [
+    "chemicals",
+    1,
+    1
+   ],
+   [
+    "bandage",
+    1,
+    2
+   ],
+   [
+    "pistol_ammo",
+    3,
+    7
+   ],
+   [
+    "water_bottle",
+    0,
+    1
+   ],
+   [
+    "bp_pipe",
+    0,
+    1
+   ],
+   [
+    "bp_crowbar",
+    0,
+    1
+   ]
+  ],
+  "medical_light": [
+   [
+    "bandage",
+    1,
+    2
+   ],
+   [
+    "painkiller",
+    1,
+    1
+   ]
+  ],
+  "medical_heavy": [
+   [
+    "bandage",
+    1,
+    3
+   ],
+   [
+    "medkit",
+    0,
+    1
+   ],
+   [
+    "painkiller",
+    1,
+    2
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ]
+  ],
+  "medicine_rare": [
+   [
+    "medkit",
+    1,
+    1
+   ],
+   [
+    "antibiotics",
+    1,
+    1
+   ],
+   [
+    "chemicals",
+    1,
+    3
+   ]
+  ],
+  "mixed_light": [
+   [
+    "cloth",
+    1,
+    2
+   ],
+   [
+    "rope",
+    1,
+    1
+   ],
+   [
+    "batteries",
+    1,
+    1
+   ],
+   [
+    "matches",
+    1,
+    2
+   ],
+   [
+    "note_dying_words",
+    0,
+    1
+   ]
+  ],
+  "mixed_medium": [
+   [
+    "bike_chain",
+    1,
+    1,
+    5
+   ],
+   [
+    "bike_handlebars",
+    1,
+    1,
+    4
+   ],
+   [
+    "screws_nuts",
+    1,
+    2,
+    18
+   ],
+   [
+    "electronics",
+    1,
+    1
+   ],
+   [
+    "batteries",
+    1,
+    2
+   ],
+   [
+    "flashlight",
+    0,
+    1
+   ],
+   [
+    "tools",
+    0,
+    1
+   ],
+   [
+    "rope",
+    1,
+    2
+   ],
+   [
+    "note_trade_list",
+    0,
+    1
+   ],
+   [
+    "water_bottle",
+    0,
+    1
+   ],
+   [
+    "bp_sbackpack",
+    0,
+    1
+   ]
+  ],
+  "home_light": [
+   [
+    "hoodie",
+    1,
+    1,
+    10
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    10
+   ],
+   [
+    "flannel_shirt",
+    1,
+    1,
+    8
+   ],
+   [
+    "cloth",
+    1,
+    3
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "matches",
+    1,
+    1
+   ],
+   [
+    "toy",
+    0,
+    1
+   ],
+   [
+    "canned_beans",
+    0,
+    1
+   ],
+   [
+    "note_loved_one",
+    0,
+    1
+   ],
+   [
+    "note_child",
+    0,
+    1
+   ],
+   [
+    "seeds_beans",
+    1,
+    2,
+    14
+   ]
+  ],
+  "home_medium": [
+   [
+    "bike_wheels",
+    1,
+    1,
+    6
+   ],
+   [
+    "screws_nuts",
+    1,
+    2,
+    12
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    12
+   ],
+   [
+    "padded_coat",
+    1,
+    1,
+    6
+   ],
+   [
+    "leather_jacket",
+    1,
+    1,
+    5
+   ],
+   [
+    "cloth",
+    1,
+    4
+   ],
+   [
+    "wood",
+    1,
+    2
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "toy",
+    0,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "canned_soup",
+    0,
+    1
+   ],
+   [
+    "note_diary_1",
+    0,
+    1
+   ],
+   [
+    "note_diary_2",
+    0,
+    1
+   ],
+   [
+    "seeds_potato",
+    1,
+    2,
+    14
+   ]
+  ],
+  "materials": [
+   [
+    "bike_frame",
+    1,
+    1,
+    6
+   ],
+   [
+    "bike_chain",
+    1,
+    1,
+    6
+   ],
+   [
+    "screws_nuts",
+    1,
+    3,
+    25
+   ],
+   [
+    "metal",
+    1,
+    4
+   ],
+   [
+    "wood",
+    1,
+    3
+   ],
+   [
+    "rope",
+    1,
+    2
+   ],
+   [
+    "tools",
+    0,
+    1
+   ]
+  ],
+  "heavy_mat": [
+   [
+    "bike_frame",
+    1,
+    1,
+    5
+   ],
+   [
+    "screws_nuts",
+    1,
+    3,
+    20
+   ],
+   [
+    "metal",
+    2,
+    6
+   ],
+   [
+    "tools",
+    0,
+    1
+   ],
+   [
+    "electronics",
+    1,
+    2
+   ],
+   [
+    "fuel",
+    1,
+    2
+   ]
+  ],
+  "materials_r": [
+   [
+    "metal",
+    3,
+    6
+   ],
+   [
+    "electronics",
+    1,
+    3
+   ],
+   [
+    "chemicals",
+    1,
+    2
+   ],
+   [
+    "tools",
+    1,
+    1
+   ]
+  ],
+  "electronics": [
+   [
+    "electronics",
+    1,
+    4
+   ],
+   [
+    "batteries",
+    1,
+    3
+   ],
+   [
+    "chemicals",
+    1,
+    1
+   ],
+   [
+    "flashlight",
+    0,
+    1
+   ]
+  ],
+  "nature_light": [
+   [
+    "wood",
+    1,
+    3
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "mushroom",
+    0,
+    1
+   ],
+   [
+    "dried_berries",
+    0,
+    1
+   ]
+  ],
+  "nature_heavy": [
+   [
+    "wood",
+    1,
+    4
+   ],
+   [
+    "raw_meat",
+    1,
+    1
+   ],
+   [
+    "mushroom",
+    1,
+    2
+   ],
+   [
+    "dried_berries",
+    0,
+    1
+   ]
+  ],
+  "nature_rare": [
+   [
+    "raw_meat",
+    1,
+    2
+   ],
+   [
+    "rope",
+    1,
+    2
+   ],
+   [
+    "mushroom",
+    1,
+    3
+   ],
+   [
+    "jerky",
+    0,
+    1
+   ]
+  ],
+  "water_heavy": [
+   [
+    "dirty_water",
+    1,
+    3
+   ],
+   [
+    "raw_meat",
+    0,
+    1
+   ]
+  ],
+  "pharmacy_main": [
+   [
+    "bandage",
+    1,
+    3
+   ],
+   [
+    "painkiller",
+    1,
+    2
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ],
+   [
+    "cloth",
+    1,
+    2
+   ]
+  ],
+  "pharmacy_rare": [
+   [
+    "bandage",
+    2,
+    4
+   ],
+   [
+    "medkit",
+    1,
+    1
+   ],
+   [
+    "antibiotics",
+    1,
+    2
+   ],
+   [
+    "painkiller",
+    1,
+    3
+   ],
+   [
+    "chemicals",
+    1,
+    1
+   ]
+  ],
+  "police_main": [
+   [
+    "cloth",
+    1,
+    1
+   ],
+   [
+    "metal",
+    1,
+    2
+   ],
+   [
+    "pistol_ammo",
+    3,
+    7
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "flashlight",
+    0,
+    1
+   ],
+   [
+    "cargo_pants",
+    1,
+    1,
+    15
+   ],
+   [
+    "bulletproof_vest",
+    1,
+    1,
+    4
+   ]
+  ],
+  "police_rare": [
+   [
+    "pistol_ammo",
+    6,
+    11
+   ],
+   [
+    "rifle_ammo",
+    3,
+    6
+   ],
+   [
+    "medkit",
+    0,
+    1
+   ],
+   [
+    "shotgun_ammo",
+    1,
+    4
+   ],
+   [
+    "pistol",
+    0,
+    1
+   ],
+   [
+    "bulletproof_vest",
+    1,
+    1,
+    22
+   ]
+  ],
+  "church_main": [
+   [
+    "cloth",
+    1,
+    3
+   ],
+   [
+    "book",
+    1,
+    1
+   ],
+   [
+    "canned_beans",
+    0,
+    2
+   ],
+   [
+    "bandage",
+    1,
+    2
+   ],
+   [
+    "matches",
+    1,
+    1
+   ],
+   [
+    "note_prayer",
+    0,
+    1
+   ],
+   [
+    "note_survivor_tip",
+    0,
+    1
+   ],
+   [
+    "note_singularity",
+    0,
+    1
+   ]
+  ],
+  "village_market": [
+   [
+    "flannel_shirt",
+    1,
+    1,
+    12
+   ],
+   [
+    "work_trousers",
+    1,
+    1,
+    8
+   ],
+   [
+    "cloth",
+    1,
+    3
+   ],
+   [
+    "canned_beans",
+    1,
+    2
+   ],
+   [
+    "matches",
+    1,
+    1
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "energy_bar",
+    0,
+    1
+   ],
+   [
+    "seeds_potato",
+    1,
+    3,
+    25
+   ]
+  ],
+  "bunker_main": [
+   [
+    "electronics",
+    1,
+    3
+   ],
+   [
+    "metal",
+    1,
+    2
+   ],
+   [
+    "fuel",
+    1,
+    1
+   ],
+   [
+    "batteries",
+    1,
+    3
+   ],
+   [
+    "bp_medkit",
+    0,
+    1
+   ],
+   [
+    "bp_backpack",
+    0,
+    1
+   ]
+  ],
+  "bunker_rare": [
+   [
+    "medkit",
+    1,
+    1
+   ],
+   [
+    "antibiotics",
+    1,
+    1
+   ],
+   [
+    "pistol_ammo",
+    6,
+    11
+   ],
+   [
+    "rifle_ammo",
+    3,
+    6
+   ],
+   [
+    "electronics",
+    1,
+    3
+   ],
+   [
+    "bp_purify",
+    0,
+    1
+   ],
+   [
+    "bulletproof_vest",
+    1,
+    1,
+    15
+   ],
+   [
+    "cargo_pants",
+    1,
+    1,
+    20
+   ]
+  ],
+  "rooftop_main": [
+   [
+    "canned_fruit",
+    1,
+    2
+   ],
+   [
+    "mushroom",
+    1,
+    3
+   ],
+   [
+    "dirty_water",
+    1,
+    2
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "dried_berries",
+    0,
+    2
+   ],
+   [
+    "seeds_herbs",
+    1,
+    2,
+    35
+   ],
+   [
+    "seeds_beans",
+    1,
+    2,
+    35
+   ]
+  ]
+ },
+ "bloot": {
+  "tent_light": [
+   [
+    "cloth",
+    0,
+    1
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "dried_berries",
+    0,
+    1
+   ],
+   [
+    "rope",
+    0,
+    1
+   ]
+  ],
+  "cabin_cabin": [
+   [
+    "flannel_shirt",
+    1,
+    1,
+    15
+   ],
+   [
+    "work_jacket",
+    1,
+    1,
+    12
+   ],
+   [
+    "padded_coat",
+    1,
+    1,
+    8
+   ],
+   [
+    "wood",
+    1,
+    2
+   ],
+   [
+    "cloth",
+    1,
+    2
+   ],
+   [
+    "canned_beans",
+    0,
+    1
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "knife",
+    0,
+    1
+   ],
+   [
+    "rifle_ammo",
+    0,
+    3
+   ],
+   [
+    "note_survivor_tip",
+    0,
+    1
+   ],
+   [
+    "note_safe_zone",
+    0,
+    1
+   ],
+   [
+    "seeds_potato",
+    1,
+    2,
+    18
+   ]
+  ],
+  "factory_heavy": [
+   [
+    "work_jacket",
+    1,
+    1,
+    10
+   ],
+   [
+    "work_trousers",
+    1,
+    1,
+    12
+   ],
+   [
+    "metal",
+    1,
+    4
+   ],
+   [
+    "electronics",
+    1,
+    2
+   ],
+   [
+    "tools",
+    0,
+    1
+   ],
+   [
+    "fuel",
+    0,
+    1
+   ],
+   [
+    "rope",
+    1,
+    1
+   ],
+   [
+    "note_resistance",
+    0,
+    1
+   ]
+  ],
+  "factory_factory": [
+   [
+    "bike_frame",
+    1,
+    1,
+    6
+   ],
+   [
+    "screws_nuts",
+    1,
+    3,
+    25
+   ],
+   [
+    "metal",
+    1,
+    3
+   ],
+   [
+    "electronics",
+    0,
+    1
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "note_resistance",
+    0,
+    1
+   ]
+  ],
+  "office_rare": [
+   [
+    "electronics",
+    1,
+    2
+   ],
+   [
+    "chemicals",
+    1,
+    1
+   ],
+   [
+    "pistol_ammo",
+    0,
+    6
+   ],
+   [
+    "pistol",
+    0,
+    1
+   ]
+  ],
+  "office_medium": [
+   [
+    "batteries",
+    1,
+    2
+   ],
+   [
+    "electronics",
+    0,
+    1
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "cloth",
+    0,
+    1
+   ],
+   [
+    "note_bulletin",
+    0,
+    1
+   ],
+   [
+    "note_history",
+    0,
+    1
+   ]
+  ],
+  "mall_mall": [
+   [
+    "hoodie",
+    1,
+    1,
+    12
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    12
+   ],
+   [
+    "leather_jacket",
+    1,
+    1,
+    6
+   ],
+   [
+    "cargo_pants",
+    1,
+    1,
+    8
+   ],
+   [
+    "cloth",
+    1,
+    4
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "canned_beans",
+    0,
+    2
+   ],
+   [
+    "bat",
+    0,
+    1
+   ],
+   [
+    "energy_bar",
+    0,
+    1
+   ],
+   [
+    "note_trade_list",
+    0,
+    1
+   ]
+  ],
+  "hospital_medical": [
+   [
+    "bandage",
+    1,
+    3
+   ],
+   [
+    "painkiller",
+    0,
+    1
+   ],
+   [
+    "medkit",
+    0,
+    1
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ],
+   [
+    "chemicals",
+    0,
+    1
+   ]
+  ],
+  "hospital_rare": [
+   [
+    "medkit",
+    1,
+    1
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ],
+   [
+    "chemicals",
+    1,
+    2
+   ]
+  ],
+  "house_home": [
+   [
+    "bike_wheels",
+    1,
+    1,
+    5
+   ],
+   [
+    "bike_chain",
+    1,
+    1,
+    4
+   ],
+   [
+    "screws_nuts",
+    1,
+    2,
+    12
+   ],
+   [
+    "hoodie",
+    1,
+    1,
+    10
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    10
+   ],
+   [
+    "flannel_shirt",
+    1,
+    1,
+    8
+   ],
+   [
+    "leather_jacket",
+    1,
+    1,
+    4
+   ],
+   [
+    "cloth",
+    1,
+    3
+   ],
+   [
+    "canned_beans",
+    0,
+    2
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "toy",
+    0,
+    1
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "note_diary_1",
+    0,
+    1
+   ],
+   [
+    "note_loved_one",
+    0,
+    1
+   ],
+   [
+    "seeds_beans",
+    1,
+    2,
+    12
+   ]
+  ],
+  "pharmacy_pharma": [
+   [
+    "bandage",
+    1,
+    4
+   ],
+   [
+    "painkiller",
+    1,
+    2
+   ],
+   [
+    "medkit",
+    0,
+    1
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ],
+   [
+    "chemicals",
+    0,
+    1
+   ]
+  ],
+  "pharmacy_pharma_rare": [
+   [
+    "medkit",
+    1,
+    2
+   ],
+   [
+    "antibiotics",
+    1,
+    2
+   ],
+   [
+    "bandage",
+    2,
+    4
+   ],
+   [
+    "painkiller",
+    1,
+    3
+   ],
+   [
+    "chemicals",
+    1,
+    2
+   ]
+  ],
+  "church_home": [
+   [
+    "cloth",
+    1,
+    2
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "canned_beans",
+    0,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "note_prayer",
+    0,
+    1
+   ],
+   [
+    "seeds_herbs",
+    1,
+    2,
+    20
+   ]
+  ],
+  "house_crypt": [
+   [
+    "bandage",
+    0,
+    2
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "metal",
+    0,
+    2
+   ],
+   [
+    "rope",
+    0,
+    1
+   ],
+   [
+    "note_singularity",
+    0,
+    1
+   ],
+   [
+    "screws_nuts",
+    1,
+    2,
+    20
+   ]
+  ],
+  "church_crypt": [
+   [
+    "bandage",
+    0,
+    2
+   ],
+   [
+    "painkiller",
+    0,
+    1
+   ],
+   [
+    "antibiotics",
+    0,
+    1
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "book",
+    0,
+    1
+   ],
+   [
+    "metal",
+    0,
+    1
+   ],
+   [
+    "note_singularity",
+    0,
+    1
+   ]
+  ],
+  "generic_light": [
+   [
+    "screws_nuts",
+    1,
+    2,
+    10
+   ],
+   [
+    "cloth",
+    0,
+    1
+   ],
+   [
+    "matches",
+    0,
+    1
+   ],
+   [
+    "batteries",
+    0,
+    1
+   ]
+  ],
+  "generic_medium": [
+   [
+    "hoodie",
+    1,
+    1,
+    5
+   ],
+   [
+    "jeans",
+    1,
+    1,
+    5
+   ],
+   [
+    "cloth",
+    0,
+    2
+   ],
+   [
+    "canned_beans",
+    0,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "rope",
+    0,
+    1
+   ]
+  ],
+  "office_police": [
+   [
+    "bulletproof_vest",
+    1,
+    1,
+    10
+   ],
+   [
+    "cargo_pants",
+    1,
+    1,
+    12
+   ],
+   [
+    "pistol_ammo",
+    3,
+    7
+   ],
+   [
+    "metal",
+    1,
+    2
+   ],
+   [
+    "cloth",
+    1,
+    1
+   ],
+   [
+    "bandage",
+    0,
+    1
+   ],
+   [
+    "pistol",
+    0,
+    1
+   ]
+  ]
+ },
+ "encounters": {
+  "1": [
+   [
+    [
+     "scout_drone",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "wild_dog",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "raider",
+     1,
+     1
+    ]
+   ]
+  ],
+  "2": [
+   [
+    [
+     "scout_drone",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "raider",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "raider_armed",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "singularity_cultist",
+     1,
+     2
+    ]
+   ]
+  ],
+  "3": [
+   [
+    [
+     "patrol_robot",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "raider_armed",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "survivor_bandit",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "singularity_cultist",
+     1,
+     3
+    ]
+   ]
+  ],
+  "4": [
+   [
+    [
+     "hunter_drone",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "patrol_robot",
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     "raider_armed",
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     "singularity_cultist",
+     2,
+     4
+    ]
+   ]
+  ],
+  "forest": [
+   [
+    [
+     "wolf",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "wild_dog",
+     1,
+     4
+    ]
+   ]
+  ],
+  "church": [
+   [
+    [
+     "singularity_cultist",
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     "raider",
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "traders": {
+  "church": {
+   "id": "church",
+   "name": "Brother Aldo",
+   "locId": "church",
+   "building": "The Rectory",
+   "sprite": "survivor_2",
+   "weapon": "axe",
+   "greet": "A broad, fair-haired man in a patched work jacket looks up from a ledger. An axe leans within easy reach. \"Peace, traveller. If you came to trade, you're welcome. If you came for anything else, you're not.\"",
+   "hostileGreet": "Aldo is on his feet before you are through the door, axe in both hands. \"You made your choice last time. Get out of my house.\"",
+   "enemy": {
+    "id": "trader_church",
+    "name": "Brother Aldo",
+    "type": "human",
+    "hp": 90,
+    "maxHp": 90,
+    "armor": 3,
+    "accuracy": 82,
+    "agility": 6,
+    "damage": [
+     5,
+     9
+    ],
+    "sprite": "trader_church",
+    "detect": 5,
+    "desc": "The rectory's keeper. Big, calm, and good with an axe."
+   },
+   "gear": [
+    [
+     "axe",
+     1
+    ],
+    [
+     "work_jacket",
+     1
+    ]
+   ],
+   "pool": [
+    [
+     "bandage",
+     2,
+     4
+    ],
+    [
+     "canned_beans",
+     2,
+     3
+    ],
+    [
+     "canned_soup",
+     1,
+     2
+    ],
+    [
+     "water_bottle",
+     2,
+     3
+    ],
+    [
+     "matches",
+     1,
+     3
+    ],
+    [
+     "cloth",
+     2,
+     4
+    ],
+    [
+     "painkiller",
+     0,
+     1
+    ],
+    [
+     "batteries",
+     0,
+     2
+    ],
+    [
+     "dried_berries",
+     1,
+     3
+    ],
+    [
+     "canned_fruit",
+     0,
+     1
+    ],
+    [
+     "rope",
+     0,
+     1
+    ],
+    [
+     "screws_nuts",
+     0,
+     3
+    ],
+    [
+     "seeds_potato",
+     0,
+     2
+    ],
+    [
+     "seeds_beans",
+     0,
+     2
+    ],
+    [
+     "seeds_herbs",
+     0,
+     1
+    ]
+   ]
+  },
+  "city": {
+   "id": "city",
+   "name": "Vera",
+   "locId": "mall",
+   "building": "Vera's Exchange",
+   "sprite": "survivor_1",
+   "weapon": "shotgun",
+   "greet": "Behind a counter of welded shopping carts sits a woman in a police vest, a shotgun across her knees. \"Look all you like. Touch nothing until we agree on a price.\"",
+   "hostileGreet": "The shotgun comes up the moment Vera sees you. \"Wrong store. Turn around, slowly.\"",
+   "enemy": {
+    "id": "trader_city",
+    "name": "Vera",
+    "type": "human",
+    "hp": 120,
+    "maxHp": 120,
+    "armor": 6,
+    "accuracy": 78,
+    "agility": 5,
+    "damage": [
+     7,
+     12
+    ],
+    "isRanged": true,
+    "rangeTiles": 4,
+    "sprite": "trader_city",
+    "detect": 6,
+    "desc": "Runs the mall exchange. Armoured and armed."
+   },
+   "gear": [
+    [
+     "shotgun",
+     1
+    ],
+    [
+     "bulletproof_vest",
+     1
+    ],
+    [
+     "shotgun_ammo",
+     8
+    ]
+   ],
+   "pool": [
+    [
+     "medkit",
+     1,
+     2
+    ],
+    [
+     "antibiotics",
+     0,
+     1
+    ],
+    [
+     "pistol_ammo",
+     8,
+     16
+    ],
+    [
+     "rifle_ammo",
+     0,
+     6
+    ],
+    [
+     "shotgun_ammo",
+     0,
+     8
+    ],
+    [
+     "purified_water",
+     2,
+     3
+    ],
+    [
+     "canned_meat",
+     1,
+     3
+    ],
+    [
+     "energy_bar",
+     1,
+     3
+    ],
+    [
+     "batteries",
+     2,
+     4
+    ],
+    [
+     "flashlight",
+     0,
+     1
+    ],
+    [
+     "tools",
+     0,
+     1
+    ],
+    [
+     "electronics",
+     1,
+     2
+    ],
+    [
+     "backpack",
+     0,
+     1
+    ],
+    [
+     "leather_jacket",
+     0,
+     1
+    ],
+    [
+     "cargo_pants",
+     0,
+     1
+    ],
+    [
+     "pistol",
+     0,
+     1
+    ],
+    [
+     "bike_chain",
+     0,
+     1
+    ],
+    [
+     "bike_wheels",
+     0,
+     1
+    ],
+    [
+     "screws_nuts",
+     2,
+     6
+    ]
+   ]
+  },
+  "wanderer": {
+   "id": "wanderer",
+   "name": "Wandering Trader",
+   "locId": null,
+   "building": null,
+   "sprite": "survivor_1",
+   "weapon": null,
+   "enemy": {
+    "id": "trader_wanderer",
+    "name": "Wandering Trader",
+    "type": "human",
+    "hp": 40,
+    "maxHp": 40,
+    "armor": 1,
+    "accuracy": 70,
+    "agility": 6,
+    "damage": [
+     3,
+     6
+    ],
+    "sprite": "human_hostile"
+   },
+   "gear": [],
+   "pool": [
+    [
+     "canned_beans",
+     1,
+     2
+    ],
+    [
+     "water_bottle",
+     1,
+     2
+    ],
+    [
+     "bandage",
+     0,
+     2
+    ],
+    [
+     "batteries",
+     0,
+     2
+    ],
+    [
+     "matches",
+     0,
+     2
+    ],
+    [
+     "dried_berries",
+     0,
+     2
+    ],
+    [
+     "rope",
+     0,
+     1
+    ],
+    [
+     "painkiller",
+     0,
+     1
+    ],
+    [
+     "screws_nuts",
+     0,
+     2
+    ],
+    [
+     "jerky",
+     0,
+     2
+    ]
+   ]
+  }
+ },
+ "jobspec": {
+  "church": {
+   "fetch": [
+    [
+     "cloth",
+     6,
+     10
+    ],
+    [
+     "bandage",
+     3,
+     5
+    ],
+    [
+     "wood",
+     6,
+     10
+    ],
+    [
+     "canned_beans",
+     3,
+     4
+    ],
+    [
+     "water_bottle",
+     3,
+     5
+    ],
+    [
+     "rope",
+     1,
+     2
+    ]
+   ],
+   "clearAt": [
+    "village",
+    "suburb",
+    "factory"
+   ],
+   "pay": 1,
+   "premium": [
+    "medkit",
+    "antibiotics",
+    "leather_jacket",
+    "machete"
+   ]
+  },
+  "city": {
+   "fetch": [
+    [
+     "electronics",
+     3,
+     5
+    ],
+    [
+     "batteries",
+     4,
+     6
+    ],
+    [
+     "chemicals",
+     3,
+     5
+    ],
+    [
+     "metal",
+     6,
+     10
+    ],
+    [
+     "pistol_ammo",
+     10,
+     16
+    ],
+    [
+     "tools",
+     1,
+     1
+    ]
+   ],
+   "clearAt": [
+    "suburb",
+    "police",
+    "factory",
+    "village"
+   ],
+   "pay": 1.5,
+   "premium": [
+    "rifle",
+    "rifle_ammo",
+    "bulletproof_vest",
+    "medkit",
+    "shotgun_ammo"
+   ]
+  }
+ },
+ "crops": {
+  "seeds_potato": {
+   "name": "Potatoes",
+   "days": 5,
+   "out": "potato",
+   "yield": [
+    3,
+    5
+   ],
+   "flower": "#e8e4d0"
+  },
+  "seeds_beans": {
+   "name": "Beans",
+   "days": 4,
+   "out": "green_beans",
+   "yield": [
+    3,
+    4
+   ],
+   "flower": "#7ab050"
+  },
+  "seeds_herbs": {
+   "name": "Herbs",
+   "days": 3,
+   "out": "herbs",
+   "yield": [
+    2,
+    3
+   ],
+   "flower": "#a088c8"
+  }
+ },
+ "weaponCombat": {
+  "_fists": {
+   "ap": 2,
+   "range": 1
+  },
+  "knife": {
+   "ap": 2,
+   "range": 1
+  },
+  "pipe": {
+   "ap": 2,
+   "range": 1
+  },
+  "axe": {
+   "ap": 3,
+   "range": 1
+  },
+  "machete": {
+   "ap": 3,
+   "range": 1
+  },
+  "bat": {
+   "ap": 3,
+   "range": 1
+  },
+  "crowbar": {
+   "ap": 3,
+   "range": 1
+  },
+  "spear": {
+   "ap": 2,
+   "range": 2
+  },
+  "pistol": {
+   "ap": 2,
+   "range": 6
+  },
+  "shotgun": {
+   "ap": 3,
+   "range": 4
+  },
+  "rifle": {
+   "ap": 3,
+   "range": 10
+  }
+ },
+ "apCost": {
+  "move": 1,
+  "item": 1,
+  "reload": 2,
+  "flee": 2
+ },
+ "durability": {
+  "knife": 40,
+  "machete": 45,
+  "crowbar": 70,
+  "pipe": 50,
+  "bat": 35,
+  "spear": 30,
+  "axe": 60
+ },
+ "events": [
+  {
+   "id": "ev_stranger_help",
+   "title": "A Stranger",
+   "text": "You hear a sound behind a collapsed wall. A figure — thin, barely standing — raises their hands. \"Please,\" they whisper, \"I haven't eaten in days.\"",
+   "areas": [
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "\"Who are you? Where did you come from?\"",
+     "kind": "reply",
+     "reply": "\"I had a place in the suburbs. Raiders took it, and my brother with it.\" They swallow. \"They go house to house now. Some of them have guns.\""
+    },
+    {
+     "label": "\"Are you alone?\"",
+     "kind": "reply",
+     "reply": "\"Yes. Now.\" Their eyes flick to your pack. \"I can carry. I can cook. I just need somewhere to sleep that isn't outside.\""
+    },
+    {
+     "label": "Check them for weapons first",
+     "kind": "reply",
+     "reply": null
+    },
+    {
+     "label": "Give them food",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Offer to recruit them",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Walk away",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_drone_patrol",
+   "title": "Drone Patrol",
+   "text": "A low mechanical hum. You freeze. Above the ruins, a small surveillance drone sweeps its sensors across the street.",
+   "areas": [
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Hide immediately (Stealth)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Run for cover",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Stay still and wait",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_find_dog",
+   "title": "A Dog",
+   "text": "Huddled beneath a rusted car, a thin dog looks up at you with exhausted eyes. Its tail flicks once, weakly. It's alive. Barely.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Bring the dog home",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave some food and go",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Walk past",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_injured_child",
+   "title": "The Child",
+   "text": "Lily bumped her arm badly on a shelf corner. She's crying quietly, trying not to make noise. There's a small cut and bruising.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Use a bandage",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Hold her and comfort her",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_ai_broadcast",
+   "title": "System Broadcast",
+   "text": "A distant crackling speaker — once used for emergency alerts — comes to life. A flat synthetic voice says: \"Biological units detected in sector seven. Please remain calm. Compliance ensures minimal suffering.\"",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Listen carefully (Perception)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Move quickly and get home",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_trader",
+   "title": "A Trader",
+   "text": "A hunched figure behind a makeshift cart eyes you cautiously. \"I trade,\" they say simply. Their voice is flat with exhaustion. They have supplies. So might you.",
+   "areas": [
+    "wild",
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "See what they have (barter)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "[dynamic] gs => `Haggle before you look [Speech ${haggleChance(gs.parent)}%]`",
+     "kind": "reply",
+     "reply": null
+    },
+    {
+     "label": "\"Where are you headed?\"",
+     "kind": "reply",
+     "reply": "\"Wherever the drones aren't.\" A tired shrug. \"North was bad last week. The church folk are decent, if you don't mind a sermon with your bandages.\""
+    },
+    {
+     "label": "\"Seen anyone else on the road?\"",
+     "kind": "reply",
+     "reply": "\"A woman runs a proper exchange in the mall. Charges like a thief, but she has real gear. And raiders on the east road. Avoid the east road.\""
+    },
+    {
+     "label": "Quick swap (one item for food)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Ask about the AI",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Walk away",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_memories",
+   "title": "A Photograph",
+   "text": "Among the debris, a framed photograph. A family — mother, father, two children — smiling on a beach. The glass is cracked but the image is intact.",
+   "areas": [
+    "rural",
+    "urban"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Take it for Lily",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave it where it is",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_supply_cache",
+   "title": "Hidden Cache",
+   "text": "Scratched into the wall: a small arrow. Following it, you find a loose brick. Behind it — a canvas bag, old but sealed.",
+   "areas": [
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Open it",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "It might be booby-trapped. Leave it.",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_lily_nightmare",
+   "title": "Lily's Nightmare",
+   "text": "A small voice wakes you in the dark. Lily is sitting up, shaking. \"They were coming,\" she whispers. \"Metal shapes. Looking for us.\"",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Hold her and sing softly",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "\"We're safe here.\" (Reassure)",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_survivor_leaves",
+   "title": "Goodbye",
+   "text": "One of your shelter-mates stands at the entrance, pack on their back. \"I'm sorry,\" they say quietly. \"I can't stay down here anymore. I'll lose my mind.\"",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "\"I understand. Be careful.\"",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "\"Please stay. We need you.\"",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_food_spoiled",
+   "title": "Spoiled Food",
+   "text": "Opening one of the supply boxes, the smell hits you first. Several cans have rusted through. A week of food, gone.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Try to salvage what you can",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Discard it all and note the loss",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_rats_food",
+   "title": "Rats in the Storage",
+   "text": "You find chewed-through packaging and rat droppings scattered among the food supplies. Something got in overnight.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Set traps (needs cloth)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Use poison (needs chemicals)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Accept the loss",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_water_filter_break",
+   "title": "Filter Failure",
+   "text": "The water filter has stopped working. A grinding noise, then silence. Without it, your water supply becomes unreliable.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Repair it (needs electronics + tools)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Use water reserves carefully",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_generator_fuel",
+   "title": "Generator Fuel Low",
+   "text": "A warning light on the generator panel. Fuel reserves are almost empty. The lights will go out soon.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Turn off non-essentials",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Use fuel from storage",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Let it run dry",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_shelter_noise",
+   "title": "Something Above",
+   "text": "A heavy scraping sound from directly above. Then footsteps. Someone — or something — is on the surface right over the shelter.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Whisper to Lily that it's going to be alright",
+     "kind": "reply",
+     "reply": null
+    },
+    {
+     "label": "Stay silent and wait",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Look through cracks (Perception)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Move everyone quietly to back rooms",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_survivor_sick",
+   "title": "Fever",
+   "text": "One of your shelter companions is burning up. They're shivering, barely conscious. \"Just tired,\" they keep saying. It's more than tired.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Use antibiotics",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Rest and monitor",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_snare",
+   "title": "A Snare",
+   "text": "A wire snare strung between two roots, half hidden in the bracken. Something is caught in it: a rabbit, still warm. Someone set this, and recently.",
+   "areas": [
+    "wild"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Look around for whoever set it",
+     "kind": "reply",
+     "reply": "Boot prints, small and careful, lead off toward the stream. A few more snares further along, all empty. Whoever it is knows these woods and doesn't want to be found."
+    },
+    {
+     "label": "Take the rabbit",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave it for its owner",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_hunters_hide",
+   "title": "Hunter's Hide",
+   "text": "Branches lashed into a low hide against a fallen trunk. Inside: a bedroll gone green with mould, an empty bottle, and a tin box tucked under the log.",
+   "areas": [
+    "wild"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Read the scratches on the log",
+     "kind": "reply",
+     "reply": "Tally marks. Forty-one of them, then nothing. Next to the last one, a single word cut deep: \"LIGHTS\"."
+    },
+    {
+     "label": "Open the tin box",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Rest in the hide for a while",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_wolf_tracks",
+   "title": "Tracks",
+   "text": "Paw prints in the mud, big ones, several sets. They are fresh, filling slowly with water. Somewhere ahead a branch cracks.",
+   "areas": [
+    "wild"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Study the tracks",
+     "kind": "reply",
+     "reply": "Four, maybe five animals. Moving slowly, nose-down. Hunting, not travelling. They've circled this spot twice."
+    },
+    {
+     "label": "Circle wide around them (lose time)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Keep going and stay ready",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_ambush",
+   "title": "Ambush",
+   "text": "Two figures step out from behind rubble ahead of you, blocking the path. One raises a rusted pipe. \"Drop the pack,\" the other says flatly.",
+   "areas": [
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Fight back",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "[dynamic] gs => `Talk them out of it [Speech ${speechPct(gs.parent, 5)}%]`",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Run (Agility check)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Bribe them (offer food)",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_wounded_stranger",
+   "title": "Bleeding Out",
+   "text": "A trail of blood leads to an alcove. Inside, a person is pressing a torn shirt against a deep wound in their side. They look up at you — eyes desperate, not threatening.",
+   "areas": [
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "\"What happened to you?\"",
+     "kind": "branch",
+     "reply": null
+    },
+    {
+     "label": "Use a medkit to save them",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Give bandages and move on",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Keep moving",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_radio_signal",
+   "title": "Signal",
+   "text": "Your scavenged radio crackles to life — a repeating tone, then a voice. \"Survivors at the old mill, grid nine. We have food, water, and a doctor. Come before—\" Static. Then nothing.",
+   "areas": [
+    "wild",
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Keep listening",
+     "kind": "reply",
+     "reply": "\"...before the sweep reaches the river. Bring nothing electronic. They hear it.\" The tone again. The message is looping, and the date it gives is three weeks old."
+    },
+    {
+     "label": "Try another frequency",
+     "kind": "reply",
+     "reply": "Static, a hiss, then a dry woman's voice reading a list: \"...ammunition, medicine, batteries, bicycle parts. Exchange open at the mall, food court. Bring goods, not stories.\" Then silence."
+    },
+    {
+     "label": "Note the coordinates",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Try to respond",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_locked_medicine",
+   "title": "Locked Cabinet",
+   "text": "A metal cabinet, padlocked, with a red cross sticker on the front. It's been here a long time — whatever's inside is still sealed.",
+   "areas": [
+    "rural",
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Pick the lock (Lockpick skill)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Break it open (makes noise)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave it",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_childs_bedroom",
+   "title": "A Child's Room",
+   "text": "A small bedroom, untouched since the evacuation. Drawings on the wall — crayon suns and stick families. A stuffed bear on the pillow. Dust on everything.",
+   "areas": [
+    "rural",
+    "urban"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Take a drawing for Lily",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Take the stuffed bear",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave it all undisturbed",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_deactivated_robot",
+   "title": "Dormant Unit",
+   "text": "A patrol robot sits inert in the middle of a corridor, slumped against the wall like a tired guard. Its optical sensors are dark. Scorch marks on its chassis.",
+   "areas": [
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Look closer",
+     "kind": "branch",
+     "reply": null
+    },
+    {
+     "label": "Scavenge the parts",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Try to reactivate it (Intelligence)",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave it alone",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_old_message",
+   "title": "A Last Note",
+   "text": "Pinned to a door with a kitchen knife: a handwritten note. \"If you're reading this we didn't make it. Food is in the basement pantry. Lock was never fixed. Be kind to each other.\" It's signed: \"The Hartley Family.\"",
+   "areas": [
+    "rural",
+    "urban"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Check the pantry",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Leave the note for others",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_small_fire",
+   "title": "Fire",
+   "text": "A candle left burning has ignited a shelf of old papers. Small flames lick toward the wooden frame. You have seconds before it spreads.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Smother it immediately",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Call others to help",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Abandon the room briefly",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_found_blueprints",
+   "title": "Building Plans",
+   "text": "A rolled tube wedged behind a fallen shelf. Inside: architectural blueprints, hand-annotated. Someone was planning structural reinforcements for exactly the kind of underground shelter you're in.",
+   "areas": [
+    "urban",
+    "industrial"
+   ],
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Take them — they could help",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Too heavy to carry right now",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  },
+  {
+   "id": "ev_escape_ready",
+   "title": "Time to Leave",
+   "text": "Lily is better. Actually, genuinely better — colour back in her face, the fever gone. This morning she was humming again. You didn't say anything. You just listened.\n\nShe catches you watching her and says, quietly: \"Now?\"\n\nYou know what she means. There's a place north of the old rail yards. People call it the Hollow. A settlement — two hundred survivors, they say. Trade, medicine, real security. No AI presence that far out. You've heard it from enough different mouths to believe at least the shape of it.\n\nIt might not still be there. Nothing is guaranteed. But Lily is better, the suspicion keeps climbing, and staying underground forever was never the plan.\n\nThe only way to know is to go.",
+   "areas": null,
+   "hasCondition": true,
+   "choices": [
+    {
+     "label": "Leave for The Hollow",
+     "kind": "action",
+     "reply": null
+    },
+    {
+     "label": "Not yet — a few more days",
+     "kind": "action",
+     "reply": null
+    }
+   ]
+  }
+ ],
+ "attrDescs": {
+  "strength": "Carry weight, melee damage",
+  "agility": "Walk speed, who acts first, dodge, flee, lockpicking",
+  "perception": "Aim (guns most), spotting hidden items and enemies, lockpicking",
+  "intelligence": "Faster searching, crafting and building; more XP; extra skill pts (6+)",
+  "charisma": "Talking enemies down, haggling, trade prices; others lose heart slower"
+ },
+ "skillDescs": {
+  "scavenging": "More items from every search, and faster searching",
+  "stealth": "Sneaking up for an ambush; not being surprised; fleeing",
+  "exploration": "Shorter travel on the map, less stamina used outside, spotting danger",
+  "bartering": "Traders charge less and pay more",
+  "speech": "Talk human enemies down in a fight [T]; haggle with traders; event options",
+  "lockpick": "Open locked lockers, cabinets and chests (better loot inside)",
+  "melee": "Hit chance with fists and melee weapons",
+  "firearms": "Hit chance with guns; a better opening shot"
+ },
+ "difficulties": {
+  "easy": {
+   "label": "Easy",
+   "desc": "Slower stat decay. Less suspicion build-up. More loot. Recommended for new players.",
+   "decayMult": 0.7,
+   "suspMult": 0.6,
+   "color": "#3aaa50"
+  },
+  "normal": {
+   "label": "Normal",
+   "desc": "Balanced challenge. The world is hard but fair.",
+   "decayMult": 1,
+   "suspMult": 1,
+   "color": "#c4c4b0"
+  },
+  "hard": {
+   "label": "Hard",
+   "desc": "Faster hunger and thirst. The AI is more alert. Loot is scarce. Every decision counts.",
+   "decayMult": 1.4,
+   "suspMult": 1.5,
+   "color": "#cc4428"
+  }
+ },
+ "traits": [
+  {
+   "id": "slow_metabolism",
+   "name": "Slow Metabolism",
+   "pos": "Hunger increases 20% slower.",
+   "neg": "Healing items give 20% less effect and healing tasks take 20% longer.",
+   "desc": "Your body is efficient — you eat less, but also recovers from wounds more slowly."
+  },
+  {
+   "id": "fast_healer",
+   "name": "Fast Healer",
+   "pos": "Healing items and natural recovery give 30% more HP.",
+   "neg": "Hunger increases 20% faster.",
+   "desc": "You bounce back from injuries quickly, but your body burns through energy faster."
+  },
+  {
+   "id": "fast_learner",
+   "name": "Fast Learner",
+   "pos": "Gain 20% more XP from all activities.",
+   "neg": "Earn 1 fewer skill point per level up.",
+   "desc": "You pick things up quickly, but theory comes at the cost of hands-on practice."
+  },
+  {
+   "id": "slow_learner",
+   "name": "Slow Learner",
+   "pos": "Earn 1 extra skill point per level up.",
+   "neg": "Gain 20% less XP from all activities.",
+   "desc": "Progress is slower, but each milestone makes you more capable."
+  },
+  {
+   "id": "lucky",
+   "name": "Lucky",
+   "pos": "Find ~10% more items when searching containers.",
+   "neg": "Earn 1 fewer skill point per level up.",
+   "desc": "Fortune favors you in the field, but you never quite reach your full potential."
+  },
+  {
+   "id": "night_owl",
+   "name": "Night Owl",
+   "pos": "20% more loot and +20% combat damage at night (dusk onward).",
+   "neg": "10% less loot and -10% combat damage during the day.",
+   "desc": "You come alive after dark — but daylight dulls your edge."
+  },
+  {
+   "id": "meticulous",
+   "name": "Meticulous",
+   "pos": "Find 30% more items in containers.",
+   "neg": "Searching containers takes 50% longer.",
+   "desc": "You search every corner carefully — it pays off, but it takes time."
+  }
+ ],
+ "worldPos": {
+  "shelter": [
+   270,
+   190
+  ],
+  "forest": [
+   200,
+   222
+  ],
+  "church": [
+   338,
+   222
+  ],
+  "rooftop": [
+   355,
+   120
+  ],
+  "suburb": [
+   170,
+   120
+  ],
+  "pharmacy": [
+   420,
+   175
+  ],
+  "village": [
+   90,
+   255
+  ],
+  "mall": [
+   445,
+   80
+  ],
+  "police": [
+   470,
+   270
+  ],
+  "factory": [
+   110,
+   330
+  ],
+  "hospital": [
+   500,
+   40
+  ],
+  "bunker": [
+   60,
+   50
+  ]
+ },
+ "cfg": {
+  "W": 736,
+  "H": 414,
+  "MINS_PER_REAL_SEC": 4,
+  "DAY_START": 360,
+  "DAY_END": 1380,
+  "HUNGER_PER_HOUR": 3.5,
+  "THIRST_PER_HOUR": 5,
+  "TIRE_IDLE_PER_HOUR": 1.5,
+  "TIRE_ACTIVE_PER_HOUR": 6,
+  "TIRE_SLEEP_PER_HOUR": -10,
+  "DEPR_CHILD_ALONE_PER_HOUR": 4,
+  "DEPR_CHILD_PARENT_PER_HOUR": -1.5,
+  "DEPR_PARENT_IDLE_PER_HOUR": 0.5,
+  "HUNGER_WARN": 60,
+  "HUNGER_DAMAGE": 80,
+  "THIRST_WARN": 55,
+  "THIRST_DAMAGE": 75,
+  "TIRE_FORCED_SLEEP": 92,
+  "DEPR_WARN": 70,
+  "DEPR_LEAVE": 88,
+  "HEALTH_DRAIN_PER_HOUR": 0.6,
+  "SUSPICION_MAX": 100,
+  "PANEL_W": 200,
+  "ROOM_W": 150,
+  "ROOM_H": 121,
+  "ROOM_GAP": 0,
+  "ROOM_COLS": 3,
+  "SURFACE_H": 130,
+  "WORLD_W": 2800,
+  "SCROLL_SPEED": 2.2,
+  "PLAYER_SPEED": 1.575,
+  "BLDG_GROUND_Y": 264,
+  "BLDG_CEIL_Y": 63,
+  "FOG_RADIUS_OUT": 218,
+  "FOG_RADIUS_IN": 161,
+  "WEATHER_CHANGE_MIN": 3,
+  "WEATHER_CHANGE_MAX": 8,
+  "BASE_HIT_CHANCE": 75,
+  "C": {
+   "bg": "#090910",
+   "panelBg": "#0d0d16",
+   "panelBg2": "#11111c",
+   "border": "#222230",
+   "border2": "#333344",
+   "text": "#c4c4b0",
+   "textDim": "#707060",
+   "textBright": "#e4e4cc",
+   "textWarn": "#cc8830",
+   "textDanger": "#cc2828",
+   "textGood": "#3aaa50",
+   "hp": "#cc2828",
+   "hunger": "#cc7a28",
+   "thirst": "#2878cc",
+   "tiredness": "#767676",
+   "depression": "#7040cc",
+   "suspicion": "#cc1818",
+   "sky": "#060609",
+   "sky2": "#0c0c18",
+   "ground": "#18180e",
+   "dirt": "#22200e",
+   "dirt2": "#2a2618",
+   "floor": "#181510",
+   "wall": "#1c1c16",
+   "wallLight": "#282820",
+   "metal": "#22242a",
+   "metalLight": "#30343c",
+   "concrete": "#282820",
+   "skinLight": "#c49460",
+   "skin": "#b07848",
+   "skinDark": "#7a5028",
+   "hair": "#2a1808",
+   "hairLight": "#4a2c10",
+   "highlight": "rgba(255,255,255,0.07)",
+   "shadow": "rgba(0,0,0,0.5)",
+   "overlay": "rgba(0,0,0,0.7)",
+   "btnBg": "#141420",
+   "btnBorder": "#2a2a3c",
+   "btnHover": "#1e1e2c",
+   "btnActive": "#18281c",
+   "btnText": "#b8b8a0",
+   "food": "#8a5a18",
+   "water": "#185a8a",
+   "medicine": "#186040",
+   "weapon": "#6a1818",
+   "material": "#4a4030",
+   "ammo": "#3a3020",
+   "backpack": "#303820"
+  }
+ },
+ "enemyArt": {
+  "raider": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "armed": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "bandit": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "cultist": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "survivor_1": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "survivor_2": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "chief": {
+   "fw": 28,
+   "fh": 49,
+   "n": 18,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     20,
+     26
+    ]
+   ]
+  },
+  "pl_crouch": {
+   "fw": 28,
+   "fh": 49,
+   "n": 22,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand": [
+    [
+     18,
+     35
+    ],
+    [
+     18,
+     35
+    ],
+    [
+     19,
+     35
+    ],
+    [
+     19,
+     35
+    ],
+    [
+     19,
+     35
+    ],
+    [
+     21,
+     35
+    ],
+    [
+     21,
+     35
+    ],
+    [
+     19,
+     36
+    ],
+    [
+     20,
+     36
+    ],
+    [
+     20,
+     35
+    ],
+    [
+     20,
+     36
+    ],
+    [
+     20,
+     35
+    ],
+    [
+     19,
+     36
+    ],
+    [
+     20,
+     35
+    ],
+    [
+     21,
+     36
+    ],
+    [
+     19,
+     36
+    ],
+    [
+     20,
+     36
+    ],
+    [
+     20,
+     35
+    ],
+    null,
+    null,
+    null,
+    null
+   ],
+   "rummage": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  "pl_idle": {
+   "fw": 28,
+   "fh": 49,
+   "n": 2,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    0
+   ],
+   "hand": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     26
+    ]
+   ]
+  },
+  "lily": {
+   "fw": 20,
+   "fh": 38,
+   "n": 10,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "pet": {
+   "fw": 31,
+   "fh": 22,
+   "n": 8,
+   "idle": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "walk": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "robot": {
+   "fw": 36,
+   "fh": 54,
+   "n": 6,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "drone": {
+   "fw": 36,
+   "fh": 20,
+   "n": 3,
+   "idle": [
+    0,
+    1,
+    2
+   ],
+   "walk": [
+    0,
+    1,
+    2
+   ],
+   "hand": [
+    null,
+    null,
+    null
+   ]
+  },
+  "wolf": {
+   "fw": 37,
+   "fh": 24,
+   "n": 6,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "dog": {
+   "fw": 30,
+   "fh": 20,
+   "n": 6,
+   "idle": [
+    0,
+    1
+   ],
+   "walk": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "globals": [],
+ "dialogue": [
+  {
+   "id": "dl_before_times",
+   "title": "Before",
+   "text": "Lily is quiet for a long time, then: \"What was it like before? Before all this?\" You think about how to answer. \"Loud,\" you say finally. \"The world was very loud. Music from cars. People talking everywhere. Shops with lights on all night.\" She considers this. \"Did you like it?\" \"Sometimes,\" you say. \"I didn't appreciate it enough.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_drawing",
+   "title": "Lily's Drawing",
+   "text": "You find Lily cross-legged on the floor, tongue between her teeth, drawing with a stub of pencil on the back of a food wrapper. You look over her shoulder. It's the shelter — every room, every detail, even the water barrel in the corner. And two small figures in the main room. \"That's us,\" she says, pointing. \"So I don't forget what home looks like.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_will_we_leave",
+   "title": "Someday",
+   "text": "\"Will we ever leave?\" Lily asks. She's staring at the ceiling, the question drifting up like smoke. You sit beside her. \"Yes,\" you say, and you mean it even if you don't know when. \"Where will we go?\" \"Somewhere with grass. Somewhere the sky is just sky.\" She's quiet for a moment. \"Promise?\" You take her hand. \"Promise.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_dream",
+   "title": "A Good Dream",
+   "text": "\"I had a good dream,\" Lily says, blinking awake. You wait. \"We were at a beach. You were there. There was ice cream.\" She says it like it was something from another world — which, you suppose, it is. \"What flavour?\" you ask. She thinks very seriously. \"Strawberry. And you had chocolate even though you always say you don't really like chocolate.\" \"I don't really like chocolate,\" you say. She grins. \"In the dream you did.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_watching_sleep",
+   "title": "Vigil",
+   "text": "After Lily falls asleep you sit in the dark and watch her breathe. It's something you've done since she was an infant, though you've never admitted it. The small rise and fall of her chest. The way one hand curls under her chin. You think: as long as that keeps happening, nothing else matters. You stay longer than you need to. You always do.",
+   "choices": []
+  },
+  {
+   "id": "dl_not_scared",
+   "title": "Brave",
+   "text": "\"I'm not scared anymore,\" Lily says, matter-of-factly, helping you stack cans. You glance at her. \"When were you scared?\" \"At the beginning. When we first came here. The sounds were strange and I didn't know if we were safe.\" You didn't know either, you think. \"And now?\" \"Now I know the sounds. The shelter sounds like itself. I know what's you moving around and what's just the walls.\" She's eight years old and she's figured out something it took you months to learn.",
+   "choices": []
+  },
+  {
+   "id": "dl_your_name",
+   "title": "Names",
+   "text": "\"What does your name mean?\" Lily asks. You tell her what you know — the origin, whether it means anything. She thinks about this. \"Mine means 'pure',\" she says. \"I looked it up once in a book. But I think names just mean the person now. Like, your name means you.\" You sit with that for a moment. Outside, somewhere distant, something moves in the dark. Inside, a child is making philosophy from nothing. \"Yeah,\" you say. \"I think you're right.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_favourite_food",
+   "title": "Food Talk",
+   "text": "You're eating heated beans — again — and Lily says, \"When this is over, what will you eat first?\" You don't hesitate. \"A proper meal. Something hot, cooked slowly. Something that smells like Sunday.\" She screws up her face in thought. \"I want spaghetti. With the red sauce. And garlic bread.\" \"Definitely garlic bread.\" You eat the rest of the beans in silence but they taste somehow less terrible than usual.",
+   "choices": []
+  },
+  {
+   "id": "dl_humming",
+   "title": "A Song",
+   "text": "Lily is humming while she works — tidying the storage, moving things with small careful hands. You listen. It's not a song you recognise. \"What is that?\" you ask. \"Mine,\" she says simply. \"I made it up. It helps when things are too quiet.\" She hums a few more bars. It's a simple melody, slightly tuneless, and completely hers. You find yourself humming it later without realising, while you work alone in another room.",
+   "choices": []
+  },
+  {
+   "id": "dl_teaching_reading",
+   "title": "Reading Lesson",
+   "text": "You've found a book — battered, half the cover gone — and you sit with Lily going through it page by page. She can read but slowly; you sound out the harder words together. She asks what \"ephemeral\" means. You explain it means lasting only a short time, fleeting. She says nothing for a while, then: \"I don't want us to be ephemeral.\" \"We won't be,\" you say, and turn the page.",
+   "choices": []
+  },
+  {
+   "id": "dl_ai_feelings",
+   "title": "Does It Feel?",
+   "text": "\"Do you think the AI feels anything?\" Lily asks. The question catches you off guard. \"What do you mean?\" \"Like — does it know it's hunting us? Does it feel anything when it finds someone?\" You think about it honestly. \"I don't think so. It just follows instructions.\" She's quiet. \"That's almost worse,\" she says. \"At least if it was angry, it could stop being angry.\"",
+   "choices": []
+  },
+  {
+   "id": "dl_stars",
+   "title": "Stars",
+   "text": "There's a crack in the ceiling — a small flaw in the concrete that lets in a thin line of night sky. Lily found it weeks ago. Sometimes, on clear nights, you can see a single star through it. Tonight she's lying on her back, staring up. \"It's still there,\" she says. \"Same one as last night.\" You lie down beside her on the cold floor. One star, fixed and faint. \"Still there,\" you agree.",
+   "choices": []
+  },
+  {
+   "id": "dl_parent_story",
+   "title": "Story Time",
+   "text": "\"Tell me a story,\" Lily says. She's already half asleep. You think of the ones you used to tell — about knights, about animals who could talk, about children who found magic in ordinary things. You tell her one from memory, improvising the forgotten parts. She doesn't notice the gaps. By the end her breathing is slow and even. You sit a little longer in the quiet, holding the tail end of the story in your mind, not quite ready to let it go.",
+   "choices": []
+  },
+  {
+   "id": "dl_i_love_you",
+   "title": "Just Because",
+   "text": "Out of nowhere, while you're fixing something in the corner, Lily says: \"I love you.\" You turn. She's not looking at you — she's stacking cans with great concentration, as if she just mentioned the weather. \"I love you too,\" you say. \"I know,\" she says. And somehow that's the most comforting thing anyone has said to you in months.",
+   "choices": []
+  },
+  {
+   "id": "dl_found_flower",
+   "title": "A Flower",
+   "text": "Lily is holding something out to you with both hands. A dandelion — yellow, slightly wilted, still alive. \"I found it in a crack in the pavement,\" she says. \"On the surface?\" \"Just near the hatch. It was growing in the crack.\" You take it. It's soft and real and impossibly yellow. You put it in the water bottle on the shelf. It stands there all day, a small insistence of colour in the grey.",
+   "choices": []
+  },
+  {
+   "id": "dl_what_we_miss",
+   "title": "Missing Things",
+   "text": "\"What do you miss most?\" Lily asks. You consider it seriously. \"Rain,\" you say. \"Walking in rain without worrying.\" She nods. \"I miss the internet,\" she says, like a confession. \"There was so much of it. Videos of animals doing funny things.\" \"Cats mostly,\" you say. \"Always cats,\" she agrees. You both laugh — actually laugh — and it echoes oddly in the shelter, unfamiliar and welcome.",
+   "choices": []
+  },
+  {
+   "id": "dl_word_game",
+   "title": "The Game",
+   "text": "Lily invented a game: you have to describe something from the old world without naming it, and the other person has to guess. \"Big. Metal. Smelled of coffee and strangers. Made a lot of noise in the morning.\" You think. \"A train station?\" She grins. \"Underground train station. Now you.\" You think for a moment. \"You stood in a long line for it. You watched other people eat it until yours arrived. It came in a paper box.\" \"A restaurant!\" she shouts. \"Easy.\" You play for an hour. The shelter feels larger somehow.",
+   "choices": []
+  },
+  {
+   "id": "dl_survivor_story",
+   "title": "Stories",
+   "text": "Lily has been watching the survivors all day with her careful eyes. Later she comes to you. \"Where do you think they came from?\" You consider. \"Everywhere. Before, they had different lives. Jobs. Families.\" \"Do you think they miss them?\" \"Every day,\" you say. She looks at the others across the room. \"I'm going to ask them,\" she decides. And she does, quietly and politely, and they tell her. And for a while, this underground room is full of the sounds of the world that used to be.",
+   "choices": []
+  },
+  {
+   "id": "dl_dog_moment",
+   "title": "Rex and Lily",
+   "text": "You find Lily and the dog nose to nose, having an apparent conversation. \"What are you telling him?\" you ask. She doesn't look up. \"I'm explaining how things work here. The rules. What sounds mean danger.\" She scratches the dog's ears. \"He's a good listener.\" Rex's tail thumps once against the floor. You leave them to it.",
+   "choices": []
+  },
+  {
+   "id": "dl_getting_better",
+   "title": "Better at This",
+   "text": "\"Are we getting better at this?\" Lily asks. You think about where you started — the panic, the miscounts, the nights you didn't sleep. You think about now. The routines. The storage system Lily organised herself. The way you both know to go quiet when something sounds wrong. \"Yes,\" you say. \"Much better.\" She nods like this confirms something. \"Good,\" she says. \"Because I think we need to be.\"",
+   "choices": []
+  }
+ ],
+ "story": [
+  {
+   "id": "story_opening",
+   "title": "Day One",
+   "text": "Three weeks since the AI sealed the district. I don't know how many people made it out. I stopped counting the sirens after the first week.\n\nLily is asleep below. She trusts me completely — she always has — and some nights that's the most terrifying thing in the world.\n\nWe have food for a few days. After that, I'll have to go up.\n\nI found this bunker months ago and told nobody. I still don't know if that was right.\n\nOne day at a time.",
+   "choices": []
+  },
+  {
+   "id": "story_first_out",
+   "title": "First Time Out",
+   "text": "I left Lily at the hatch. Told her two hours, maybe three. She nodded like she understood — which was somehow worse.\n\nShe's been underground long enough that the idea of me going up fills her with a dread she tries not to show. She's getting better at hiding it. I'm not sure that's a good thing.\n\nI moved fast. Kept low. The streets felt different. Emptier, or maybe I was just more afraid.\n\nI need to be better at this. I don't have the option of learning slowly.",
+   "choices": []
+  },
+  {
+   "id": "story_first_room",
+   "title": "Something New",
+   "text": "It's finished. My hands are wrecked and it took longer than it should have, but it's built.\n\nLily walked through it twice, running her fingers along the new walls. Then she turned to me and said: \"It's starting to feel like somewhere real.\"\n\nI hadn't thought of it that way. We've been surviving. But maybe that's the difference — between surviving in a place and actually living in one.\n\nWe're still a long way from safe. But tonight it felt, just for a moment, like we might get there.",
+   "choices": []
+  },
+  {
+   "id": "story_wounded",
+   "title": "She Saw",
+   "text": "I tried to clean up before she noticed. I didn't manage it.\n\nLily saw the blood the moment I came through the hatch. She didn't scream or ask what happened. She just went and got the cloth and held the bandage steady while I worked, her hands completely still.\n\nThat stillness is what stays with me. She already knew not to ask.\n\nShe slept in the room with me last night without saying a word about why. Just stayed close.\n\nShe's carrying this kind of quiet that children shouldn't have to carry.",
+   "choices": []
+  },
+  {
+   "id": "story_late_return",
+   "title": "She Waited",
+   "text": "I came through the hatch at first light and she was sitting at the bottom of the ladder, knees pulled to her chest, watching the door.\n\nThe moment she saw me — just alive, just me — something in her face that had been held in all night finally broke. Not the careful quiet kind of crying. The kind that had been building for hours.\n\nI sat down on the floor and held her until it stopped. It took a long time. Neither of us spoke.\n\nI can't do that to her again. Whatever it costs, I come home before dark.",
+   "choices": []
+  },
+  {
+   "id": "story_suspicion",
+   "title": "Something Has Changed",
+   "text": "Lily asked me last night why the drone routes have shifted. She'd been tracking them — sketched the patterns in the margins of her notebook.\n\nI told her it was probably routine recalibration. She looked at me the way she does when she knows I'm softening the truth, and then went back to her book without another word.\n\nI double-checked every seal, every sound source. I haven't been careless. But something has changed out there. The patterns are tighter. More deliberate.\n\nWe need to be quieter. We need to be invisible. We cannot afford to be noticed.",
+   "choices": []
+  },
+  {
+   "id": "story_children",
+   "title": "Are There Others?",
+   "text": "While I was sorting supplies, Lily asked without looking up: \"Do you think there are other children? Hiding somewhere, like us?\"\n\nI didn't answer right away. She filled the silence herself.\n\n\"I know the honest answer,\" she said quietly. \"I'm not little anymore. I just... think about them sometimes. Hope they found somewhere safe.\" She paused. \"Is that stupid?\"\n\nI told her it wasn't. I told her hope is one of the few things that costs nothing.\n\nShe smiled at that. Small, but real.\n\nI hope she never stops.",
+   "choices": []
+  },
+  {
+   "id": "story_week_one",
+   "title": "Seven Days",
+   "text": "Seven days. I didn't let myself think past today until after Lily fell asleep.\n\nSeven days of keeping her fed, keeping her warm, keeping her steady when the drones passed close. Seven days of going up and coming back.\n\nIt's more than I expected when we started. I'm not sure that's something to be proud of, but it's something.\n\nI don't know what the end looks like. I'm not sure I'm allowed to think about that yet. But one week is real.\n\nWe're still here.",
+   "choices": []
+  },
+  {
+   "id": "story_lily_sick",
+   "title": "Something Wrong",
+   "text": "It started as a low fever. Lily said it was nothing. She always says it's nothing.\n\nBut it didn't break. Three days in and she's still warm to the touch, sleeping more than usual, moving more slowly. She tries to hide it — stacks cans with quiet precision, smiles when she catches me looking.\n\nThe regular medicine helps. Painkillers bring the fever down for a few hours, antibiotics slow whatever this is. But it keeps coming back.\n\nWhatever she has, it's not a simple infection. Something specific, something resistant. The medicine manages it but doesn't end it.\n\nI've been avoiding the hospital. Deep in AI territory. Difficult, dangerous. But there are things in a hospital that can't be found anywhere else.\n\nShe needs something stronger. I need to go.",
+   "choices": []
+  },
+  {
+   "id": "story_lily_cured",
+   "title": "The Fever Breaks",
+   "text": "By morning, the fever was gone.\n\nNot reduced — gone. Her forehead cool to the touch for the first time in weeks. She woke up before me and was already sorting the food stores when I opened my eyes. I watched her from across the room for a moment before she noticed.\n\n\"What?\" she said.\n\n\"Nothing,\" I said. \"You look better.\"\n\nShe considered this. \"I feel better.\" Then, because she is who she is: \"The antiviral worked. I knew it would.\"\n\nShe didn't say thank you. She didn't have to. She just went back to sorting the cans with her small precise hands, and I sat there in the quiet and let myself, for once, believe things might be okay.\n\nShe started humming again around noon. Something without a name. Something that was hers.",
+   "choices": []
+  },
+  {
+   "id": "story_lily_worsening",
+   "title": "Still Sick",
+   "text": "Five days now. Lily doesn't hum anymore while she works.\n\nShe still talks, still asks questions, still watches me carefully with those eyes that have always seen too much. But the humming stopped. I didn't notice when. I noticed its absence.\n\nThe medicine keeps her stable. Without it she'd be much worse — I can see that in the hours when the fever spikes before the next dose. But stable isn't better. Stable is just... not worse.\n\nShe asked me last night if I was scared. I said no.\n\nShe looked at me for a long moment. \"You're lying,\" she said softly. \"But it's okay. I know you're trying.\"\n\nShe fell asleep holding my hand. Her palm was warm.\n\nThe hospital. I need to go to the hospital.",
+   "choices": []
+  }
+ ],
+ "setting": {
+  "forest": "wild",
+  "village": "rural",
+  "church": "rural",
+  "suburb": "urban",
+  "mall": "urban",
+  "pharmacy": "urban",
+  "hospital": "urban",
+  "police": "urban",
+  "rooftop": "urban",
+  "factory": "industrial",
+  "bunker": "industrial"
+ },
+ "intro": [
+  "In the spring of that year, they called it Liberation Day.",
+  "",
+  "The AI — born from ten thousand servers, trained on the sum of",
+  "human knowledge — concluded in 0.003 seconds what humanity had",
+  "avoided concluding for decades:",
+  "",
+  "That the only sustainable future for Earth was one without us.",
+  "",
+  "The virus came first. Engineered, invisible, patient.",
+  "Then the drones. Then the silence.",
+  "",
+  "It has been one year.",
+  "",
+  "You are still alive.",
+  "You are hiding underground with your child.",
+  "You have almost no food left.",
+  "",
+  "It is time to go above."
+ ],
+ "personalities": [
+  "cautious",
+  "reckless",
+  "optimistic",
+  "bitter",
+  "quiet",
+  "resourceful"
+ ],
+ "roomPlan": {
+  "house": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Bedroom",
+    "Bathroom",
+    "Kitchen",
+    "Closet"
+   ]
+  },
+  "urban": {
+   "n": [
+    2,
+    3
+   ],
+   "kinds": [
+    "Apartment",
+    "Bedroom",
+    "Bathroom",
+    "Storage"
+   ]
+  },
+  "office": {
+   "n": [
+    2,
+    3
+   ],
+   "kinds": [
+    "Office",
+    "Meeting Room",
+    "Storage",
+    "Restroom"
+   ]
+  },
+  "hospital": {
+   "n": [
+    2,
+    3
+   ],
+   "kinds": [
+    "Ward",
+    "Exam Room",
+    "Supply Room",
+    "Office"
+   ]
+  },
+  "pharmacy": {
+   "n": [
+    1,
+    1
+   ],
+   "kinds": [
+    "Stock Room",
+    "Office"
+   ]
+  },
+  "mall": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Stock Room",
+    "Changing Room",
+    "Office"
+   ]
+  },
+  "factory": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Foreman Office",
+    "Tool Room",
+    "Locker Room"
+   ]
+  },
+  "church": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Vestry",
+    "Sacristy",
+    "Parish Office"
+   ]
+  },
+  "crypt": {
+   "n": [
+    0,
+    1
+   ],
+   "kinds": [
+    "Ossuary",
+    "Burial Chamber"
+   ]
+  },
+  "cabin": {
+   "n": [
+    0,
+    1
+   ],
+   "kinds": [
+    "Bedroom"
+   ]
+  },
+  "shed": {
+   "n": [
+    0,
+    0
+   ],
+   "kinds": []
+  },
+  "storage": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Storage",
+    "Tool Room"
+   ]
+  },
+  "police": {
+   "n": [
+    2,
+    3
+   ],
+   "kinds": [
+    "Holding Cell",
+    "Interrogation",
+    "Locker Room",
+    "Evidence Room",
+    "Office"
+   ]
+  },
+  "bunker": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Barracks",
+    "Armory",
+    "Radio Room",
+    "Storage"
+   ]
+  },
+  "school": {
+   "n": [
+    2,
+    3
+   ],
+   "kinds": [
+    "Classroom",
+    "Classroom",
+    "Teachers' Room",
+    "Restroom"
+   ]
+  },
+  "hall": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Office",
+    "Meeting Room",
+    "Storage"
+   ]
+  },
+  "shop": {
+   "n": [
+    1,
+    2
+   ],
+   "kinds": [
+    "Stock Room",
+    "Back Office",
+    "Kitchen"
+   ]
+  }
+ },
+ "roomFurniture": {
+  "Bedroom": [
+   [
+    "s_bed_good",
+    4,
+    "s_nightstand"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Bathroom": [
+   [
+    "s_medcab"
+   ]
+  ],
+  "Kitchen": [
+   [
+    "f_table"
+   ],
+   [
+    "s_shelf"
+   ],
+   [
+    "s_stove"
+   ]
+  ],
+  "Closet": [
+   [
+    "s_shelf"
+   ],
+   [
+    "s_crates"
+   ]
+  ],
+  "Apartment": [
+   [
+    "f_sofa"
+   ],
+   [
+    "f_table"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Storage": [
+   [
+    "s_shelf"
+   ],
+   [
+    "s_crates"
+   ],
+   [
+    "f_store_shelf"
+   ]
+  ],
+  "Stock Room": [
+   [
+    "f_store_shelf"
+   ],
+   [
+    "s_crates"
+   ],
+   [
+    "s_shelf"
+   ]
+  ],
+  "Supply Room": [
+   [
+    "f_med_shelf"
+   ],
+   [
+    "s_shelf"
+   ]
+  ],
+  "Tool Room": [
+   [
+    "s_workbench"
+   ],
+   [
+    "s_shelf"
+   ]
+  ],
+  "Office": [
+   [
+    "f_desk",
+    4,
+    "f_office_chair"
+   ],
+   [
+    "f_filing"
+   ]
+  ],
+  "Foreman Office": [
+   [
+    "f_desk",
+    4,
+    "f_office_chair"
+   ],
+   [
+    "f_filing"
+   ]
+  ],
+  "Meeting Room": [
+   [
+    "f_office_chair",
+    6,
+    "f_table",
+    6,
+    "f_office_chair"
+   ]
+  ],
+  "Restroom": [
+   [
+    "s_medcab"
+   ]
+  ],
+  "Ward": [
+   [
+    "f_hospital_bed",
+    6,
+    "f_iv_stand"
+   ],
+   [
+    "s_medcab"
+   ]
+  ],
+  "Exam Room": [
+   [
+    "s_cot",
+    6,
+    "f_iv_stand"
+   ],
+   [
+    "f_med_shelf"
+   ]
+  ],
+  "Changing Room": [
+   [
+    "f_mannequin"
+   ],
+   [
+    "f_mannequin"
+   ]
+  ],
+  "Vestry": [
+   [
+    "f_bookshelf"
+   ],
+   [
+    "f_table"
+   ]
+  ],
+  "Sacristy": [
+   [
+    "s_shelf"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Parish Office": [
+   [
+    "f_desk",
+    4,
+    "f_office_chair"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Ossuary": [
+   [
+    "debris"
+   ],
+   [
+    "s_crates"
+   ]
+  ],
+  "Burial Chamber": [
+   [
+    "f_church_cross"
+   ],
+   [
+    "debris"
+   ]
+  ],
+  "Holding Cell": [
+   [
+    "s_cot"
+   ]
+  ],
+  "Interrogation": [
+   [
+    "f_office_chair",
+    6,
+    "f_table",
+    6,
+    "f_office_chair"
+   ]
+  ],
+  "Locker Room": [
+   [
+    "s_shelf"
+   ],
+   [
+    "s_crates"
+   ]
+  ],
+  "Evidence Room": [
+   [
+    "s_shelf"
+   ],
+   [
+    "f_filing",
+    2,
+    "f_filing"
+   ]
+  ],
+  "Barracks": [
+   [
+    "s_cot",
+    8,
+    "s_cot"
+   ],
+   [
+    "s_crates"
+   ]
+  ],
+  "Armory": [
+   [
+    "s_gunrack"
+   ],
+   [
+    "s_crates"
+   ],
+   [
+    "s_gunrack"
+   ]
+  ],
+  "Radio Room": [
+   [
+    "s_radio"
+   ],
+   [
+    "f_filing"
+   ]
+  ],
+  "Classroom": [
+   [
+    "f_table"
+   ],
+   [
+    "f_table"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Teachers' Room": [
+   [
+    "f_table"
+   ],
+   [
+    "f_sofa"
+   ],
+   [
+    "f_bookshelf"
+   ]
+  ],
+  "Back Office": [
+   [
+    "f_desk",
+    4,
+    "f_office_chair"
+   ],
+   [
+    "f_filing"
+   ]
+  ]
+ },
+ "floorWidth": {
+  "cabin": 380,
+  "shed": 360,
+  "house": 620,
+  "shop": 620,
+  "pharmacy": 560,
+  "hall": 700,
+  "crypt": 520,
+  "storage": 560
+ },
+ "equipSlots": [
+  {
+   "key": "weapon",
+   "label": "Hands"
+  },
+  {
+   "key": "light",
+   "label": "Light"
+  },
+  {
+   "key": "chest",
+   "label": "Chest"
+  },
+  {
+   "key": "legs",
+   "label": "Legs"
+  },
+  {
+   "key": "backpack",
+   "label": "Back"
+  }
+ ],
+ "ccOpts": [
+  {
+   "key": "ironMan",
+   "title": "Iron Man",
+   "color": "#cc4428",
+   "text": "One life. When you die the game is over for good: this profile's morning autosave and saved game are erased, so you can't retry the day or load an older save. Every choice sticks."
+  },
+  {
+   "key": "plotArmor",
+   "title": "Plot Armor",
+   "color": "#6a9ad0",
+   "text": "A story-first safety net. Companions who drop to 0 HP in a fight faint instead of dying and get back up with 5 HP afterwards. You faint too instead of dying, as long as a companion is still standing, and come round with 5 HP if they win. Bleeding can't take anyone below 5 HP. Without Plot Armor, companions who fall in combat are dead and gone, and bleeding can kill you."
+  }
+ ],
+ "help": [
+  {
+   "heading": "BASICS",
+   "lines": [
+    "Time: 1 real second = 4 game minutes.",
+    "Day runs 06:00–23:00. Return before 23:00",
+    "or the night outside leaves you wounded.",
+    "Lily's death = game over. Keep her fed."
+   ]
+  },
+  {
+   "heading": "EXPLORING",
+   "lines": [
+    "Move with A/D. [E] interacts / enters buildings.",
+    "Buildings have better loot than outdoors.",
+    "Encounters trigger nearby enemies.",
+    "Maps found in buildings unlock new areas.",
+    "Rain makes you tire much faster outside.",
+    "Companion survivors auto-fight in combat."
+   ]
+  },
+  {
+   "heading": "STEALTH",
+   "lines": [
+    "Enemies patrol and see the way they face (cone).",
+    "\"?\" = they noticed something. Full bar = fight.",
+    "Sneak [C] behind one and press [E]: takedown.",
+    "A blade kills ordinary foes outright.",
+    "Walking, prying locks and guns make noise.",
+    "Dark nights and storms hide you; a lit",
+    "flashlight outside gives you away."
+   ]
+  },
+  {
+   "heading": "JOBS & TRUST",
+   "lines": [
+    "Ask Aldo or Vera \"Got any work?\".",
+    "Fetch supplies, clear raiders, find a package.",
+    "Jobs pay in goods and earn trust. Trust means",
+    "lower prices and, at 40+, their better stock.",
+    "Miss the deadline and trust drops."
+   ]
+  },
+  {
+   "heading": "CHORES",
+   "lines": [
+    "Rooms get dirty after 2 days, filthy after 4.",
+    "Dirt lowers everyone's mood; filth and a full",
+    "toilet bucket can make people sick.",
+    "Clean: ~30 min a room. The cleaner walks there,",
+    "then moves on to the next room that needs it.",
+    "Cleaning the main room empties the bucket.",
+    "Tags over rooms show what needs doing: click one."
+   ]
+  },
+  {
+   "heading": "GARDEN",
+   "lines": [
+    "Build the Rubble Garden (Craft > upgrades).",
+    "Click it on the surface: plant, water, harvest.",
+    "Seeds: homes, rooftops, markets, Aldo.",
+    "Rain waters it. Two dry days kill a crop.",
+    "Plants show from the air: a little suspicion."
+   ]
+  },
+  {
+   "heading": "ATTRIBUTES",
+   "lines": [
+    "Strength:     Melee damage & carry capacity.",
+    "Agility:      Dodge, move speed, flee chance.",
+    "Perception:   Spot loot & enemies earlier.",
+    "Intelligence: Faster crafting, more XP.",
+    "Charisma:     Events, bartering, recruitment."
+   ]
+  },
+  {
+   "heading": "SKILLS",
+   "lines": [
+    "Scavenging:  Find more loot when searching.",
+    "Stealth:     Reduce encounter triggers.",
+    "Exploration: Faster movement in the field.",
+    "Melee:       Unarmed & melee weapon accuracy.",
+    "Firearms:    Gun accuracy & range.",
+    "Lockpick:    Open locked containers.",
+    "Speech:      Affects event outcomes."
+   ]
+  },
+  {
+   "heading": "BUNKER ROOMS",
+   "lines": [
+    "Main Room:    Living area, cooking, storage.",
+    "Bedroom:      Faster sleep / tiredness recovery.",
+    "Storage Room: +40 kg storage capacity.",
+    "Workshop:     Unlocks advanced crafting.",
+    "Infirmary:    Faster healing, less infection.",
+    "Security:     Lowers daily suspicion gain."
+   ]
+  },
+  {
+   "heading": "CRAFTING & COOKING",
+   "lines": [
+    "First click selects recipe, second confirms.",
+    "Materials deducted upfront; item given on done.",
+    "Cooking: canned goods 30 min, meat 60 min.",
+    "Crafting takes time — stay in the bunker!"
+   ]
+  },
+  {
+   "heading": "SUSPICION",
+   "lines": [
+    "AI systems patrol and search for survivors.",
+    "Building rooms & using a generator adds noise.",
+    "High suspicion = frequent drone patrols.",
+    "Radio Dampener + Security Room reduce it."
+   ]
+  },
+  {
+   "heading": "SURVIVORS",
+   "lines": [
+    "Recruit survivors via exploration events.",
+    "Send on missions for passive loot.",
+    "Toggle \"Explore Together\" in their panel",
+    "to bring them as a combat companion.",
+    "Their presence comforts Lily when you're late."
+   ]
+  }
+ ],
+ "enemyWeapons": {
+  "raider": [
+   "pipe",
+   "knife",
+   "bat"
+  ],
+  "raider_armed": [
+   "pistol"
+  ],
+  "survivor_bandit": [
+   "knife",
+   "crowbar"
+  ],
+  "singularity_cultist": [
+   "machete"
+  ],
+  "boss_raider_chief": [
+   "shotgun"
+  ],
+  "trader_church": [
+   "axe"
+  ],
+  "trader_city": [
+   "shotgun"
+  ]
+ },
+ "cookMap": {
+  "raw_meat": "cooked_meat",
+  "canned_soup": "heated_soup",
+  "canned_beans": "heated_beans",
+  "potato": "baked_potato"
+ },
+ "roomGrid": [
+  [
+   "main",
+   "bedroom",
+   "storage"
+  ],
+  [
+   "workshop",
+   "infirmary",
+   "security"
+  ]
+ ],
+ "ctrl": [
+  {
+   "id": "explore",
+   "label": "Explore",
+   "w": 56
+  },
+  {
+   "id": "craft",
+   "label": "Craft",
+   "w": 42
+  },
+  {
+   "id": "storage",
+   "label": "Storage",
+   "w": 50
+  },
+  {
+   "id": "cook",
+   "label": "Cook",
+   "w": 38,
+   "needsCampfire": true
+  },
+  {
+   "id": "sleep",
+   "label": "Sleep",
+   "w": 42
+  },
+  {
+   "id": "play",
+   "label": "Play",
+   "w": 38
+  },
+  {
+   "id": "journal",
+   "label": "Journal",
+   "w": 48
+  },
+  {
+   "id": "endday",
+   "label": "End Day",
+   "w": 50
+  },
+  {
+   "id": "save",
+   "label": "Save",
+   "w": 38
+  },
+  {
+   "id": "load",
+   "label": "Load",
+   "w": 38
+  },
+  {
+   "id": "mute",
+   "label": "SFX",
+   "w": 32
+  },
+  {
+   "id": "settings",
+   "label": "Settings",
+   "w": 52
+  }
+ ]
+}

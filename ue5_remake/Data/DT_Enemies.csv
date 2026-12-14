@@ -1,0 +1,13 @@
+Name,DisplayName,Kind,MaxHP,Armor,Accuracy,Agility,DamageMin,DamageMax,DetectTiles,bRanged,RangeTiles,bBoss,SuspicionOnKill,VisualKey,HeldWeapons,Description
+scout_drone,Scout Drone,Machine,11,1,60,7,2,4,8,False,1,False,-3,drone,(),A small flying surveillance drone.
+patrol_robot,Patrol Robot,Machine,25,4,68,2,4,7,6,False,1,False,-5,robot,(),Bipedal security robot. Slow but tough.
+hunter_drone,Hunter Drone,Machine,18,2,72,8,5,8,8,True,5,False,-8,drone_heavy,(),Combat model. Targets biological life.
+raider,Raider,Human,19,1,65,4,3,6,5,False,1,False,0,human_hostile,"(pipe,knife,bat)",Desperate and dangerous.
+raider_armed,Armed Raider,Human,22,2,70,4,4,7,7,True,6,False,0,human_hostile,(pistol),Has a firearm. Take cover.
+survivor_bandit,Survivor,Human,16,1,60,5,3,5,5,False,1,False,0,human_hostile,"(knife,crowbar)",Another survivor who turned hostile.
+singularity_cultist,Singularity Cultist,Human,15,0,58,5,3,6,6,False,1,False,2,human_hostile,(machete),A true believer. Will not stop until they or you are gone.
+wolf,Feral Wolf,Animal,14,0,75,8,4,6,6,False,1,False,0,wolf,(),Starving and aggressive.
+wild_dog,Wild Dog,Animal,9,0,70,9,2,4,4,False,1,False,0,wolf,(),Pack animal. More dangerous in groups.
+boss_hunter,Elite Hunter,Machine,48,5,80,9,6,11,8,True,6,True,-12,drone_heavy,(),"Combat-grade AI unit. Fast, armoured, lethal."
+boss_raider_chief,Raider Chief,Human,38,4,75,6,6,10,7,True,4,True,0,human_hostile,(shotgun),Veteran survivor gone ruthless. Leads the pack.
+boss_patrol_heavy,Heavy Patrol Unit,Machine,62,7,72,1,8,13,6,False,1,True,-15,robot,(),Armoured combat chassis. Rare — extremely dangerous.

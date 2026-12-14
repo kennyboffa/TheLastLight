@@ -1,0 +1,52 @@
+Name,Location,DisplayName,StartX,Width,LootTable,EnemyChancePct,HuntChancePct,bRequiresLockpick
+forest_edge,forest,Forest Edge,0,550,nature_light,8,15,False
+forest_deep,forest,Deep Forest,550,650,nature_heavy,6,35,False
+forest_clearing,forest,Clearing,1200,500,nature_rare,12,40,False
+forest_cabin,forest,Forest Cabin,1700,600,home_medium,18,0,False
+forest_stream,forest,Stream,2300,500,water_heavy,8,20,False
+village_gate,village,Village Gate,0,450,home_light,18,0,False
+village_square,village,Town Square,450,600,mixed_medium,28,0,False
+village_homes,village,Residential Row,1050,650,home_medium,32,0,False
+village_church2,village,Village Church,1700,450,church_main,20,0,False
+village_outskirts,village,Outskirts,2150,550,nature_light,25,20,False
+factory_yard,factory,Outer Yard,0,500,materials,25,0,False
+factory_floor1,factory,Factory Floor,500,700,heavy_mat,40,0,False
+factory_stores,factory,Storage Hall,1200,500,materials_r,35,0,False
+factory_control,factory,Control Block,1700,550,electronics,55,0,True
+factory_garage,factory,Vehicle Bay,2250,550,heavy_mat,30,0,False
+mall_lot,mall,Parking Lot,0,450,urban_light,12,0,False
+mall_entrance,mall,Mall Entrance,450,300,mixed_light,10,0,False
+mall_main,mall,Main Floor,750,800,mall_general,22,0,False
+mall_food,mall,Food Court,1550,500,food_heavy,18,0,False
+mall_back,mall,Staff Offices,2050,450,mixed_rare,30,0,True
+hospital_lot,hospital,Ambulance Bay,0,400,medical_light,20,0,False
+hospital_lobby,hospital,Main Lobby,400,400,mixed_light,25,0,False
+hospital_wards,hospital,Patient Wards,800,600,medical_heavy,38,0,False
+hospital_pharmacy,hospital,Pharmacy,1400,400,medicine_rare,40,0,True
+hospital_lab,hospital,Research Lab,1800,500,electronics,50,0,False
+pharmacy_street,pharmacy,Back Street,0,400,medical_light,15,0,False
+pharmacy_frontage,pharmacy,Shop Frontage,400,500,pharmacy_main,20,0,False
+pharmacy_stockroom,pharmacy,Hidden Stockroom,900,500,pharmacy_rare,30,0,True
+pharmacy_alley,pharmacy,Service Alley,1400,400,medical_light,25,0,False
+suburb_street,suburb,Main Street,0,500,home_light,14,0,False
+suburb_homes1,suburb,Row Houses,500,650,home_medium,20,0,False
+suburb_school,suburb,Old School,1150,650,mixed_medium,28,0,False
+suburb_back,suburb,Back Gardens,1800,550,food_light,10,15,False
+police_lot,police,Parking Lot,0,400,urban_light,20,0,False
+police_lobby,police,Front Desk,400,400,police_main,28,0,False
+police_cells,police,Holding Cells,800,450,police_main,35,0,True
+police_armory,police,Armory,1250,450,police_rare,50,0,True
+police_evidence,police,Evidence Room,1700,400,mixed_rare,40,0,True
+church_yard,church,Courtyard,0,450,home_light,8,0,False
+church_hall,church,Main Hall,450,500,church_main,10,0,False
+church_garden,church,Rectory Garden,950,350,mixed_light,14,0,False
+church_graves,church,Graveyard,1300,450,church_main,20,0,True
+bunker_tunnel,bunker,Access Tunnel,0,400,mixed_light,30,0,False
+bunker_command,bunker,Command Room,400,500,bunker_main,45,0,False
+bunker_barracks,bunker,Barracks,900,500,bunker_main,40,0,False
+bunker_vault,bunker,Armory Vault,1400,400,bunker_rare,60,0,True
+bunker_power,bunker,Power Room,1800,450,electronics,55,0,False
+rooftop_stair,rooftop,Stairwell,0,350,urban_light,10,0,False
+rooftop_roof,rooftop,Roof Level,350,500,rooftop_main,8,0,False
+rooftop_green,rooftop,Greenhouse,850,500,rooftop_main,6,0,False
+rooftop_tanks,rooftop,Water Tanks,1350,450,water_heavy,10,0,False

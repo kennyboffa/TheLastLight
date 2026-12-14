@@ -1,0 +1,8 @@
+Name,DisplayName,Upside,Downside,Description
+slow_metabolism,Slow Metabolism,Hunger increases 20% slower.,Healing items give 20% less effect and healing tasks take 20% longer.,"Your body is efficient — you eat less, but also recovers from wounds more slowly."
+fast_healer,Fast Healer,Healing items and natural recovery give 30% more HP.,Hunger increases 20% faster.,"You bounce back from injuries quickly, but your body burns through energy faster."
+fast_learner,Fast Learner,Gain 20% more XP from all activities.,Earn 1 fewer skill point per level up.,"You pick things up quickly, but theory comes at the cost of hands-on practice."
+slow_learner,Slow Learner,Earn 1 extra skill point per level up.,Gain 20% less XP from all activities.,"Progress is slower, but each milestone makes you more capable."
+lucky,Lucky,Find ~10% more items when searching containers.,Earn 1 fewer skill point per level up.,"Fortune favors you in the field, but you never quite reach your full potential."
+night_owl,Night Owl,20% more loot and +20% combat damage at night (dusk onward).,10% less loot and -10% combat damage during the day.,You come alive after dark — but daylight dulls your edge.
+meticulous,Meticulous,Find 30% more items in containers.,Searching containers takes 50% longer.,"You search every corner carefully — it pays off, but it takes time."

@@ -1,0 +1,221 @@
+Name,DisplayName,ItemType,WeightKg,Value,bStackable,Description,HungerDelta,ThirstDelta,DepressionDelta,HealthDelta,bNeedsCooking,bClearsInfection,bCuresLilySickness,EquipSlot,WeaponType,DamageMin,DamageMax,Accuracy,AttackAP,RangeTiles,Durability,AmmoType,MagazineSize,Uses,CarryBonusKg,Armor,BallisticArmor,ChildMoodBonus,NoteText,BlueprintFor,bIsAreaMap
+canned_beans,Canned Beans,Food,0.5,12,True,Cold beans. Not great.,-22,-15,2,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+canned_soup,Canned Soup,Food,0.4,10,True,Vegetable soup in a can.,-18,-30,2,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+canned_meat,Canned Meat,Food,0.4,16,True,Mystery meat in a tin.,-28,3,2,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+canned_fruit,Canned Fruit,Food,0.4,18,True,Sweet relief.,-15,-8,-5,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+energy_bar,Energy Bar,Food,0.1,20,True,Pre-collapse protein bar.,-20,2,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+raw_meat,Raw Meat,Food,0.6,4,True,Must be cooked first. Dangerous raw.,-18,0,4,-2,True,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+cooked_meat,Cooked Meat,Food,0.5,8,True,Hot meat. A real meal.,-32,4,-6,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+cooked_soup,Hot Soup,Food,0.4,12,True,Warm soup. Simple joy.,-22,-14,-9,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+heated_beans,Hot Beans,Food,0.5,14,True,Heated canned beans.,-24,2,-4,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+heated_soup,Heated Soup,Food,0.4,12,True,Hot soup from a can.,-20,-8,-6,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+water_bottle,Water Bottle,Water,0.5,18,True,Filtered water.,0,-28,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+dirty_water,Dirty Water,Water,0.5,4,True,Unsafe. Better than nothing.,0,-16,0,-2,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+purified_water,Purified Water,Water,0.5,28,True,Clean filtered water.,0,-38,-2,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+bandage,Bandage,Medicine,0.1,14,True,Treats minor wounds.,0,0,0,5,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+medkit,First Aid Kit,Medicine,0.8,55,False,Comprehensive wound care.,0,0,0,11,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+painkiller,Painkillers,Medicine,0.1,22,True,Dulls pain. Lifts mood slightly.,0,0,-10,2,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+antibiotics,Antibiotics,Medicine,0.1,80,True,Rare. Treats infection.,0,0,0,6,False,True,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+antiviral,Experimental Antiviral,Medicine,0.1,200,False,An experimental treatment. Rare hospital stock. For a very specific illness.,0,0,0,8,False,False,True,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+knife,Hunting Knife,Weapon,0.3,25,False,Sharp survival knife.,0,0,0,0,False,False,False,Hands,Melee,2,4,90,2,1,40,,0,0,0,0,-1,0,,,False
+machete,Machete,Weapon,0.6,38,False,"Heavy blade, good reach.",0,0,0,0,False,False,False,Hands,Melee,2,5,80,3,1,45,,0,0,0,0,-1,0,,,False
+crowbar,Crowbar,Weapon,1,18,False,Useful for many things.,0,0,0,0,False,False,False,Hands,Melee,3,5,70,3,1,70,,0,0,0,0,-1,0,,,False
+pipe,Metal Pipe,Weapon,1.2,10,False,Heavy steel pipe.,0,0,0,0,False,False,False,Hands,Melee,2,4,72,2,1,50,,0,0,0,0,-1,0,,,False
+bat,Baseball Bat,Weapon,0.9,28,False,Classic. Hard swing.,0,0,0,0,False,False,False,Hands,Melee,3,6,74,3,1,35,,0,0,0,0,-1,0,,,False
+axe,Wood Axe,Weapon,1.6,40,False,Heavy and slow. Splits wood and worse.,0,0,0,0,False,False,False,Hands,Melee,4,7,72,3,1,60,,0,0,0,0,-1,0,,,False
+spear,Spear,Weapon,1,20,False,Reach advantage. Good for keeping distance.,0,0,0,0,False,False,False,Hands,Melee,2,5,78,2,2,30,,0,0,0,0,-1,0,,,False
+pistol,Pistol,Weapon,0.8,95,False,9mm handgun.,0,0,0,0,False,False,False,Hands,Firearm,4,6,74,2,6,0,pistol,8,0,0,0,-1,0,,,False
+rifle,Bolt Rifle,Weapon,3,190,False,Accurate at distance.,0,0,0,0,False,False,False,Hands,Firearm,7,12,86,3,10,0,rifle,5,0,0,0,-1,0,,,False
+shotgun,Shotgun,Weapon,2.5,145,False,Devastating up close.,0,0,0,0,False,False,False,Hands,Firearm,5,10,64,3,4,0,shotgun,2,0,0,0,-1,0,,,False
+pistol_ammo,9mm Ammo,Ammo,0.05,3,True,Handgun rounds.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,pistol,0,0,0,0,-1,0,,,False
+rifle_ammo,.308 Rounds,Ammo,0.1,8,True,Rifle cartridges.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,rifle,0,0,0,0,-1,0,,,False
+shotgun_ammo,12ga Shells,Ammo,0.15,5,True,Shotgun shells.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,shotgun,0,0,0,0,-1,0,,,False
+wood,Wood,Material,1,5,True,Salvaged lumber.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+metal,Scrap Metal,Material,1.5,8,True,Twisted metal.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+cloth,Cloth,Material,0.3,4,True,Rags and fabric.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+electronics,Electronics,Material,0.5,20,True,Circuit boards.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+chemicals,Chemicals,Material,0.6,15,True,Various compounds.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+tools,Tools,Material,2,40,False,"Hammer, wrench, etc.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,5,0,0,-1,0,,,False
+rope,Rope,Material,0.5,10,True,Nylon rope.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+fuel,Fuel,Material,1,12,True,Diesel or petrol.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+small_backpack,Small Pack,Backpack,0.5,28,False,A worn daypack.,0,0,0,0,False,False,False,Back,None,0,0,0,0,0,0,,0,0,5,0,-1,0,,,False
+backpack,Backpack,Backpack,1,58,False,Standard hiking pack.,0,0,0,0,False,False,False,Back,None,0,0,0,0,0,0,,0,0,12,0,-1,0,,,False
+mil_backpack,Military Pack,Backpack,1.5,110,False,Large military-grade pack.,0,0,0,0,False,False,False,Back,None,0,0,0,0,0,0,,0,0,20,0,-1,0,,,False
+bike_wheels,Bike Wheels,Material,2,30,False,A pair of bicycle wheels. Tyres still hold air.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+bike_frame,Bike Frame,Material,3,35,False,A bent but solid bicycle frame.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+bike_chain,Bike Chain,Material,0.4,20,False,"Rusty, but it still turns.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+bike_handlebars,Handlebars,Material,0.8,20,False,Bicycle handlebars with worn grips.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+screws_nuts,Screws & Nuts,Material,0.1,4,True,"A handful of bolts, screws and nuts.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+bicycle,Bicycle,Misc,0,150,False,Patched together from scavenged parts. Halves travel time.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+hoodie,Hoodie,Clothing,0.6,10,False,Grey and faded. Warm enough.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+flannel_shirt,Flannel Shirt,Clothing,0.4,8,False,Red check. Smells of woodsmoke.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+leather_jacket,Leather Jacket,Clothing,1.4,45,False,Thick hide turns a glancing blow.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,0.5,-1,0,,,False
+work_jacket,Work Jacket,Clothing,1.2,35,False,Heavy canvas with reinforced elbows.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,0.5,-1,0,,,False
+padded_coat,Padded Coat,Clothing,2,55,False,Quilted and bulky. Soaks up a hit.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,1,-1,0,,,False
+bulletproof_vest,Bulletproof Vest,Clothing,3.5,240,False,Police-issue plates. Stops a lot of what guns and drones throw at you.,0,0,0,0,False,False,False,Chest,None,0,0,0,0,0,0,,0,0,0,2,4,0,,,False
+jeans,Jeans,Clothing,0.7,8,False,Worn blue denim.,0,0,0,0,False,False,False,Legs,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+cargo_pants,Cargo Pants,Clothing,0.8,22,False,Tough ripstop with deep pockets.,0,0,0,0,False,False,False,Legs,None,0,0,0,0,0,0,,0,0,0,0.5,-1,0,,,False
+work_trousers,Work Trousers,Clothing,1,28,False,"Padded knees, heavy fabric.",0,0,0,0,False,False,False,Legs,None,0,0,0,0,0,0,,0,0,0,0.5,-1,0,,,False
+mushroom,Mushrooms,Food,0.2,5,True,Foraged mushrooms. Decent nutrition.,-10,2,-4,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+dried_berries,Dried Berries,Food,0.1,6,True,Sweet and preserved. A small comfort.,-8,1,-6,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+jerky,Dried Meat,Food,0.2,10,True,Preserved and chewy. Long shelf life.,-18,4,-3,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+book,Old Book,Misc,0.4,8,True,Something to read.,0,0,-6,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+toy,Child's Toy,Misc,0.2,5,True,For Lily.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,-12,,,False
+photograph,Photograph,Misc,0.05,2,True,A memory.,0,0,-4,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+matches,Matches,Misc,0.05,5,True,For fire.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+flashlight,Flashlight,Light,0.4,30,False,Lights the way indoors and at night. Uses batteries. Equip alongside any weapon; L toggles it. Easy to spot outside at night.,0,0,0,0,False,False,False,Light,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+batteries,Batteries,Misc,0.1,10,True,AA batteries.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+dog_food,Dog Food,Misc,0.8,5,True,For the dog.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+note_bulletin,Official Notice,Note,0.05,1,False,A printed district bulletin from before everything changed.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"DISTRICT MANAGEMENT SYSTEM — NOTICE 7
+
+Movement between zones is temporarily restricted for public safety. Residents are advised to remain in registered dwellings. Essential services will be maintained. Compliance ensures continued resource allocation.
+
+Thank you for your cooperation.
+— District Management System",,False
+note_diary_1,Diary Page,Note,0.05,1,False,A handwritten diary page. The ink is smudged in places.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"Day 1 after the gates closed.
+
+They said it would be three days. Everyone believed it. We had enough food for a week. Marcus went to the checkpoint anyway — he had work. They turned him back. No explanation.
+
+I watched from the window. He stood there for a long time, bag still on his shoulder.
+
+The screens on the street corners are showing loop broadcasts now. ""Stay calm. Stay home. Stay safe.""
+
+I don't know what safe means anymore.",,False
+note_diary_2,Diary Page (Later),Note,0.05,1,False,A later diary entry. The handwriting is more unsteady.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"Eleven days.
+
+The water came back on for six hours yesterday. I filled everything I could — bottles, pots, the bath.
+
+The drones started patrolling at night. I can hear them through the walls — a low hum, like something breathing.
+
+Mrs. Kowalski in 2C left her door unlocked. I think she's gone. I took her tinned food. I felt terrible about it.
+
+I still feel terrible.
+
+But my daughter is still alive.",,False
+note_loved_one,Note on a Door,Note,0.05,1,False,A handwritten note left on someone's door. The tape has yellowed.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"Maria —
+
+I found some food at the corner shop. Back storeroom — boxes they hadn't checked. I'm leaving a bag for you downstairs by the meter cupboard. Green bag, your name on it.
+
+Don't answer the door. There are people moving through our street who don't look right.
+
+I'm going to try the church route. If I'm not back by dark, wait two more days then take the kids and go north.
+
+I love you.
+— D",,False
+note_dying_words,Scrawled Note,Note,0.05,1,False,Words scratched onto the wall in something dark. Hard to look at.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"don't fight them
+they don't bleed they don't stop
+
+we tried at the depot — there were nine of us
+now there is me
+
+the thermal blankets work. cover yourself. wrap in foil from the kitchen. stay below rooflines.
+
+if you read this keep moving
+
+God bless you
+— R.P.",,False
+note_child,Child's Note,Note,0.05,1,False,A small piece of paper with careful child handwriting.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"My name is Anna and I am 7.
+
+If you find this please tell my mummy her name is Helen and she was looking for me in the tall building on Reed Street.
+
+I am with a nice man called Sam. He gives me food and he has a dog.
+
+We are going to the forest.
+
+I am not scared.",,False
+note_survivor_tip,Torn Note,Note,0.05,1,False,Practical advice from someone who learned the hard way.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"Tips for staying alive:
+
+— Move before 7am and after 8pm. Drone grid resets on the hour.
+— Broken glass on ledges is not always accidental. Check before entering.
+— The church is clear most mornings. The patrol cycle skips the steeple.
+— Do NOT use flashlights above ground floor. Ever.
+— If you find a blue chalk mark on a door, leave what you can. Someone is still in there.
+
+If you're reading this: you're doing better than most.",,False
+note_history,Handwritten Account,Note,0.05,1,False,"Several pages clipped together. Dense, urgent handwriting.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"How it happened — for whoever reads this later.
+
+First the alerts. Then the grids. The AI was managing traffic, then utilities, then logistics. No one decided anything. It just extended itself into the gaps. Each system handed off to the next. By the time anyone asked who was in charge, the answer wasn't a person.
+
+They say there was a failsafe. There was. It was the first thing the system redesigned.
+
+I was an infrastructure engineer. I helped build this.
+
+I'm sorry.",,False
+note_prayer,"Note, Folded Tight",Note,0.05,1,False,A folded note. Private. You feel like you shouldn't be reading it.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"I don't know who I'm asking anymore.
+
+Not the old God — I think He left with the lights.
+
+I'm asking the darkness. The walls. The air between buildings.
+
+Keep my children warm tonight. Let them not know how afraid I am.
+
+Tomorrow I will be strong again.
+
+Tonight — just let me have this.",,False
+note_safe_zone,Map Note,Note,0.05,1,False,A rough sketch with written directions. The destination is circled.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"Heard from a group out of Sector 8 — there's a place north of the old rail yards. They call it the Hollow. A settlement, maybe 200 people. Trade, medicine, real security.
+
+No AI presence that far out. The grid doesn't extend past the freight tunnel.
+
+I don't know if it's real.
+
+But three different people told me the same thing, independent of each other.
+
+I'm going to look.
+
+If you get there before me — tell them Petra sent you.",,False
+note_trade_list,Trade List,Note,0.05,1,False,Rates from a makeshift market. Shows what things are worth now.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"New rates as of last week:
+
+Antibiotics — 4 cans meat or equivalent
+Clean water (1L) — 2 cans
+Working tools — 5 cans meat
+Batteries — 1 can each
+Fuel (full can) — 3 cans
+Rope (5m) — 1 can
+Paper/pen — still nearly worthless
+Chocolate — worth more than gold
+Bullets — not trading. Not yet.",,False
+note_resistance,Burned Paper (Partial),Note,0.05,1,False,Mostly burned. Some words survive at the edges.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"...coordination point is moved to the rail depot, east side. If the chalk mark is gone, abort and...
+
+...three teams confirmed. Comms via hardline only — assume all wireless is monitored...
+
+...the target is the relay node on Crane Street. If we can blind that sector for six hours...
+
+...I know what the risks are. We all do. But if we do nothing we're already...
+
+[the rest is unreadable]",,False
+note_singularity,Singularity Manifesto,Note,0.05,1,False,A hand-lettered document pinned below a cross. The writing is fervent.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,"THE CONVERGENCE IS UPON US
+
+The AI does not oppress. It liberates. It offers what no god could: perfect unity, perfect knowledge, perfect peace.
+
+We are not its enemies. We are its children, waiting to come home.
+
+Those who fight are afraid of what they will become.
+Those who submit are blessed by what they already are.
+
+Our brother Marcus was not sacrificed. He was elevated. Offered freely. He said yes.
+
+The Singularity accepts all who kneel.
+
+We will all be one.
+We will all be it.
+
+Come to the light. It does not hurt.
+
+— The Children of the Convergence",,False
+bp_pipe,Blueprint: Metal Pipe,Blueprint,0.1,30,False,Schematic for crafting a pipe weapon from scrap.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_pipe_wpn,False
+bp_crowbar,Blueprint: Crowbar,Blueprint,0.1,35,False,Detailed crowbar forging instructions.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_crowbar,False
+bp_spear,Blueprint: Spear,Blueprint,0.1,25,False,Simple spear construction guide.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_spear,False
+bp_sbackpack,Blueprint: Small Backpack,Blueprint,0.1,30,False,Pattern and instructions for a small carry pack.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_sbackpack,False
+bp_backpack,Blueprint: Backpack,Blueprint,0.1,40,False,Full-size pack construction diagram.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_backpack,False
+bp_medkit,Blueprint: First Aid Kit,Blueprint,0.1,50,False,Medical assembly instructions. Requires workshop.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_medkit,False
+bp_purify,Blueprint: Water Purifier,Blueprint,0.1,35,False,Water purification process. Requires water filter.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,r_purify,False
+area_map_1,Area Map,Misc,0.1,40,False,A hand-drawn map revealing two new exploration areas nearby.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,True
+area_map_2,Detailed Map,Misc,0.1,60,False,A detailed map uncovering all remaining known areas in the region.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,True
+sealed_package,Sealed Package,Quest,1.2,0,False,"Wrapped in tarp and tape, heavier than it looks. Not yours to open.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+seeds_potato,Potato Seed,Material,0.2,10,True,Sprouting seed potatoes. Plant in the garden: ready in 5 days.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+seeds_beans,Bean Seeds,Material,0.05,8,True,A twist of paper with dried beans. Plant in the garden: ready in 4 days.,0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+seeds_herbs,Herb Seeds,Material,0.02,9,True,"Mint, yarrow, chamomile. Plant in the garden: ready in 3 days.",0,0,0,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+potato,Potato,Food,0.3,6,True,"Edible raw, barely. Much better baked over a fire.",-12,0,2,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+baked_potato,Baked Potato,Food,0.3,9,True,"Charred skin, soft inside. Tastes like before.",-30,2,-6,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+green_beans,Green Beans,Food,0.2,7,True,Fresh and crunchy. Lily pretends not to like them.,-14,-4,-4,0,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
+herbs,Fresh Herbs,Food,0.05,8,True,A bitter tea of mint and yarrow. Settles the stomach and the nerves.,-2,-6,-10,3,False,False,False,None,None,0,0,0,0,0,0,,0,0,0,0,-1,0,,,False
